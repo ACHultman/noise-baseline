@@ -19,8 +19,12 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.15"
       - run: pipx install uv==0.10.9
-      - run: uv sync --locked
+      # The interpreter from setup-python, not one uv downloads.
+      - run: uv sync --locked --no-managed-python
       - run: uv run ruff check .
       # On recorded fixtures. The test that re-runs the analysis on the full download is skipped here.
       - run: uv run pytest
@@ -35,8 +39,12 @@ jobs:
         with:
           node-version: 24
           cache: npm
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.15"
       - run: pipx install uv==0.10.9
-      - run: uv sync --locked
+      # The interpreter from setup-python, not one uv downloads.
+      - run: uv sync --locked --no-managed-python
       # npm ci runs the prepare script, which builds the MCP server.
       - run: npm ci
       - run: npm run vendor:check
