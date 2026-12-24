@@ -10,12 +10,12 @@ const ready = async (page, hash = "") => {
   await expect(page.locator("html")).toHaveAttribute("data-ready", "true");
 };
 
-test.beforeEach(async ({ page }) => {
+test.beforeEach(async ({ page, baseURL }) => {
   page.errors = [];
   page.external = [];
   page.on("console", (m) => m.type() === "error" && page.errors.push(m.text()));
   page.on("pageerror", (e) => page.errors.push(String(e)));
-  page.on("request", (r) => !r.url().startsWith("http://127.0.0.1:4391/") && page.external.push(r.url()));
+  page.on("request", (r) => !r.url().startsWith(new URL(baseURL).origin + "/") && page.external.push(r.url()));
 });
 
 test.afterEach(async ({ page }) => {

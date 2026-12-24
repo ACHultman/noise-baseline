@@ -96,6 +96,8 @@ npm ci && npx playwright install
 npm run mcp:check                    # MCP server: lint, types, 88 tests, packed-install smoke test
 npm run test:e2e                     # explorer in three engines, axe, SQL against DuckDB
 npm run serve                        # the site at http://127.0.0.1:4391/
+SITE_URL=https://achultman.github.io/noise-baseline/ npm run test:e2e   # the same tests on the deployed site
+npm run check:live                   # requests, bytes and timing of the deployed site
 ```
 
 `data/raw/` and the row-level table in `data/build/` are not committed. The published tables in `site/data/` are, with their checksums in `site/data/manifest.json`. Column meanings are in [docs/data-dictionary.md](docs/data-dictionary.md).
