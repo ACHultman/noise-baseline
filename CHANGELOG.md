@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- The manifest records a checksum of each table's rows. The weekly refresh compares those, so it commits only when the data changed and not when the same rows were encoded differently on another machine.
+
 ## 0.1.0 (2026-12-24)
 
 First release.

@@ -151,4 +151,8 @@ def test_findings_regenerate_from_the_cached_downloads(tmp_path):
     result = pipeline.run(ROOT, Fetcher(ROOT / "data" / "raw", transport=no_network), site_dir=tmp_path / "site", write_docs=False)
     findings, manifest = _committed()
     assert result["findings"] == findings
-    assert [(t["name"], t["sha256"]) for t in result["manifest"]["tables"]] == [(t["name"], t["sha256"]) for t in manifest["tables"]]
+    # Compared by content. The committed files may have been written on another machine.
+    digests = {t["name"]: t["rows_sha256"] for t in result["manifest"]["tables"]}
+    con = duckdb.connect()
+    for entry in manifest["tables"]:
+        assert aggregate.rows_digest(con, f"'{DATA / entry['file']}'") == entry["rows_sha256"] == digests[entry["name"]], entry["name"]

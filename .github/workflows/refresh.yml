@@ -51,12 +51,14 @@ jobs:
       - name: Commit if the data changed
         id: commit
         run: |
-          git add site/data site/report.html REPORT.md README.md docs/data-dictionary.md
-          if git diff --cached --quiet -- site/data/*.parquet site/data/findings.json; then
+          # Compare what the tables say, not their bytes or the retrieval times in the manifest.
+          digests() { node -e 'const m = JSON.parse(require("fs").readFileSync(0, "utf8")); console.log(m.tables.map((t) => t.name + " " + t.rows_sha256).join("\n"))'; }
+          if [ "$(git show HEAD:site/data/manifest.json | digests)" = "$(digests < site/data/manifest.json)" ] && git diff --quiet -- site/data/findings.json; then
             echo "The published tables are unchanged."
             echo "changed=false" >> "$GITHUB_OUTPUT"
             exit 0
           fi
+          git add site/data site/report.html REPORT.md README.md docs/data-dictionary.md
           through=$(node -p "require('./site/data/manifest.json').data_through")
           git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
             commit -m "Refresh data through $through"

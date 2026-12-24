@@ -8,6 +8,7 @@ removed, and those copies are the only request data that leaves the machine.
 from __future__ import annotations
 
 import csv
+import hashlib
 import json
 from dataclasses import dataclass
 from pathlib import Path
@@ -274,6 +275,14 @@ def suppress(con: duckdb.DuckDBPyConnection, table: Table, min_cell: int = MIN_C
     return target
 
 
+def rows_digest(con: duckdb.DuckDBPyConnection, relation: str) -> str:
+    """A checksum of a table's contents that does not depend on how Parquet wrote them."""
+    digest = hashlib.sha256()
+    for row in con.execute(f"select * from {relation} order by all").fetchall():
+        digest.update(json.dumps(row, default=str).encode() + b"\n")
+    return digest.hexdigest()
+
+
 def publish(con: duckdb.DuckDBPyConnection, out_dir: Path, min_cell: int = MIN_CELL) -> list[dict]:
     """Write every table to Parquet with the minimum cell rule applied. Returns manifest entries."""
     out_dir.mkdir(parents=True, exist_ok=True)
@@ -306,6 +315,8 @@ def publish(con: duckdb.DuckDBPyConnection, out_dir: Path, min_cell: int = MIN_C
                 "rows_withheld": withheld,
                 "bytes": path.stat().st_size,
                 "sha256": sha256_file(path),
+                # Of the rows, not the file: the same rows encode to different bytes on different machines.
+                "rows_sha256": rows_digest(con, target),
                 "columns": [{"name": n, "type": t, "description": d} for n, (t, d) in table.columns.items()],
             }
         )
