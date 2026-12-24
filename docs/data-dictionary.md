@@ -7,7 +7,7 @@ the row is kept, `n` is null and `suppressed` is true. A cell with no requests h
 
 ## `area_year.parquet`
 
-Requests by category, local area and year. 2,643 rows, 118 with a count withheld, 9,032 bytes.
+Requests by category, local area and year. 2,643 rows, 118 with a count withheld, 8,991 bytes.
 
 | Column | Type | Meaning |
 | --- | --- | --- |
@@ -19,7 +19,7 @@ Requests by category, local area and year. 2,643 rows, 118 with a count withheld
 
 ## `area_year_daypart.parquet`
 
-Requests by category, local area, year and part of the day. 9,344 rows, 3,491 with a count withheld, 22,957 bytes.
+Requests by category, local area, year and part of the day. 9,344 rows, 3,491 with a count withheld, 22,861 bytes.
 
 | Column | Type | Meaning |
 | --- | --- | --- |
@@ -32,7 +32,7 @@ Requests by category, local area, year and part of the day. 9,344 rows, 3,491 wi
 
 ## `city_year_channel.parquet`
 
-City-wide requests by category, year and channel. 456 rows, 77 with a count withheld, 3,081 bytes.
+City-wide requests by category, year and channel. 456 rows, 77 with a count withheld, 3,080 bytes.
 
 | Column | Type | Meaning |
 | --- | --- | --- |
@@ -44,7 +44,7 @@ City-wide requests by category, year and channel. 456 rows, 77 with a count with
 
 ## `city_year_month.parquet`
 
-City-wide requests by category, year and month. 1,349 rows, 8 with a count withheld, 5,354 bytes.
+City-wide requests by category, year and month. 1,349 rows, 8 with a count withheld, 5,301 bytes.
 
 | Column | Type | Meaning |
 | --- | --- | --- |
@@ -56,7 +56,7 @@ City-wide requests by category, year and month. 1,349 rows, 8 with a count withh
 
 ## `city_month_channel.parquet`
 
-City-wide requests by category, month and channel. 4,365 rows, 1,159 with a count withheld, 12,956 bytes.
+City-wide requests by category, month and channel. 4,365 rows, 1,159 with a count withheld, 12,910 bytes.
 
 | Column | Type | Meaning |
 | --- | --- | --- |
@@ -69,7 +69,7 @@ City-wide requests by category, month and channel. 4,365 rows, 1,159 with a coun
 
 ## `city_year_hour.parquet`
 
-City-wide requests by category, year, hour of day and channel. 6,723 rows, 2,250 with a count withheld, 20,392 bytes.
+City-wide requests by category, year, hour of day and channel. 6,723 rows, 2,250 with a count withheld, 20,362 bytes.
 
 | Column | Type | Meaning |
 | --- | --- | --- |
@@ -82,7 +82,7 @@ City-wide requests by category, year, hour of day and channel. 6,723 rows, 2,250
 
 ## `city_year_dow.parquet`
 
-City-wide requests by category, year, day of week and part of the day. 2,983 rows, 281 with a count withheld, 9,910 bytes.
+City-wide requests by category, year, day of week and part of the day. 2,983 rows, 281 with a count withheld, 9,894 bytes.
 
 | Column | Type | Meaning |
 | --- | --- | --- |
@@ -95,7 +95,7 @@ City-wide requests by category, year, day of week and part of the day. 2,983 row
 
 ## `area_era_hour.parquet`
 
-Requests by category, local area and hour of day, pooled over two eras. 6,280 rows, 1,613 with a count withheld, 18,044 bytes.
+Requests by category, local area and hour of day, pooled over two eras. 6,280 rows, 1,613 with a count withheld, 18,074 bytes.
 
 | Column | Type | Meaning |
 | --- | --- | --- |
@@ -108,7 +108,7 @@ Requests by category, local area and hour of day, pooled over two eras. 6,280 ro
 
 ## `type_year.parquet`
 
-City-wide requests by the city's own service request type and year. 2,983 rows, 207 with a count withheld, 18,853 bytes.
+City-wide requests by the city's own service request type and year. 2,983 rows, 207 with a count withheld, 18,858 bytes.
 
 | Column | Type | Meaning |
 | --- | --- | --- |
@@ -120,7 +120,7 @@ City-wide requests by the city's own service request type and year. 2,983 rows, 
 
 ## `noise_type_month_channel.parquet`
 
-City-wide requests under each of the two noise types, by month and channel. 1,021 rows, 262 with a count withheld, 4,502 bytes.
+City-wide requests under each of the two noise types, by month and channel. 1,021 rows, 262 with a count withheld, 4,439 bytes.
 
 | Column | Type | Meaning |
 | --- | --- | --- |
@@ -133,7 +133,7 @@ City-wide requests under each of the two noise types, by month and channel. 1,02
 
 ## `area_facts.parquet`
 
-One row per local area: 2021 census figures built from dissemination areas, and counts of licensed premises. 22 rows, 19 with a count withheld, 3,267 bytes.
+One row per local area: 2021 census figures built from dissemination areas, and counts of licensed premises. 22 rows, 19 with a count withheld, 3,268 bytes.
 
 | Column | Type | Meaning |
 | --- | --- | --- |
@@ -152,7 +152,7 @@ One row per local area: 2021 census figures built from dissemination areas, and 
 
 ## `area_year_permits.parquet`
 
-Building permits issued, by local area and year. 220 rows, 20 with a count withheld, 2,643 bytes.
+Building permits issued, by local area and year. 220 rows, 20 with a count withheld, 2,608 bytes.
 
 | Column | Type | Meaning |
 | --- | --- | --- |
