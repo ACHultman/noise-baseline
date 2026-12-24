@@ -1,0 +1,1431 @@
+{
+ "data_through": "2026-12-23",
+ "first_full_year": 2011,
+ "last_complete_year": 2025,
+ "min_cell": 10,
+ "yearly": [
+  {
+   "year": 2011,
+   "general": 1293,
+   "construction": 0,
+   "noise": 1293,
+   "noise_phone_email": 1291,
+   "noise_online": 0,
+   "noise_night": null,
+   "noise_no_area": 21,
+   "all_requests": 96231,
+   "all_online": 0,
+   "all_no_area": 5019,
+   "complete": true,
+   "noise_per_1000_requests": 13.44,
+   "noise_online_share": 0.0,
+   "noise_night_share": null,
+   "noise_no_area_share": 0.0162,
+   "all_online_share": 0.0,
+   "all_no_area_share": 0.0522
+  },
+  {
+   "year": 2012,
+   "general": 1401,
+   "construction": 0,
+   "noise": 1401,
+   "noise_phone_email": 1401,
+   "noise_online": 0,
+   "noise_night": null,
+   "noise_no_area": null,
+   "all_requests": 106981,
+   "all_online": 148,
+   "all_no_area": 5544,
+   "complete": true,
+   "noise_per_1000_requests": 13.1,
+   "noise_online_share": 0.0,
+   "noise_night_share": null,
+   "noise_no_area_share": null,
+   "all_online_share": 0.0014,
+   "all_no_area_share": 0.0518
+  },
+  {
+   "year": 2013,
+   "general": 1955,
+   "construction": 0,
+   "noise": 1955,
+   "noise_phone_email": 1955,
+   "noise_online": 0,
+   "noise_night": null,
+   "noise_no_area": null,
+   "all_requests": 140819,
+   "all_online": 0,
+   "all_no_area": 5827,
+   "complete": true,
+   "noise_per_1000_requests": 13.88,
+   "noise_online_share": 0.0,
+   "noise_night_share": null,
+   "noise_no_area_share": null,
+   "all_online_share": 0.0,
+   "all_no_area_share": 0.0414
+  },
+  {
+   "year": 2014,
+   "general": 2098,
+   "construction": 0,
+   "noise": 2098,
+   "noise_phone_email": 2098,
+   "noise_online": 0,
+   "noise_night": null,
+   "noise_no_area": null,
+   "all_requests": 137303,
+   "all_online": 165,
+   "all_no_area": 5429,
+   "complete": true,
+   "noise_per_1000_requests": 15.28,
+   "noise_online_share": 0.0,
+   "noise_night_share": null,
+   "noise_no_area_share": null,
+   "all_online_share": 0.0012,
+   "all_no_area_share": 0.0395
+  },
+  {
+   "year": 2015,
+   "general": 2269,
+   "construction": 0,
+   "noise": 2269,
+   "noise_phone_email": 2267,
+   "noise_online": 0,
+   "noise_night": null,
+   "noise_no_area": null,
+   "all_requests": 160749,
+   "all_online": 6654,
+   "all_no_area": 8050,
+   "complete": true,
+   "noise_per_1000_requests": 14.12,
+   "noise_online_share": 0.0,
+   "noise_night_share": null,
+   "noise_no_area_share": null,
+   "all_online_share": 0.0414,
+   "all_no_area_share": 0.0501
+  },
+  {
+   "year": 2016,
+   "general": 2482,
+   "construction": 146,
+   "noise": 2628,
+   "noise_phone_email": 2616,
+   "noise_online": 0,
+   "noise_night": null,
+   "noise_no_area": null,
+   "all_requests": 189526,
+   "all_online": 24772,
+   "all_no_area": 12103,
+   "complete": true,
+   "noise_per_1000_requests": 13.87,
+   "noise_online_share": 0.0,
+   "noise_night_share": null,
+   "noise_no_area_share": null,
+   "all_online_share": 0.1307,
+   "all_no_area_share": 0.0639
+  },
+  {
+   "year": 2017,
+   "general": 2423,
+   "construction": 1135,
+   "noise": 3558,
+   "noise_phone_email": 2616,
+   "noise_online": 935,
+   "noise_night": 404,
+   "noise_no_area": 34,
+   "all_requests": 203087,
+   "all_online": 53713,
+   "all_no_area": 19401,
+   "complete": true,
+   "noise_per_1000_requests": 17.52,
+   "noise_online_share": 0.2628,
+   "noise_night_share": 0.1135,
+   "noise_no_area_share": 0.0096,
+   "all_online_share": 0.2645,
+   "all_no_area_share": 0.0955
+  },
+  {
+   "year": 2018,
+   "general": 4144,
+   "construction": 1085,
+   "noise": 5229,
+   "noise_phone_email": 1864,
+   "noise_online": 3348,
+   "noise_night": 1164,
+   "noise_no_area": 232,
+   "all_requests": 204156,
+   "all_online": 74937,
+   "all_no_area": 23621,
+   "complete": true,
+   "noise_per_1000_requests": 25.61,
+   "noise_online_share": 0.6403,
+   "noise_night_share": 0.2226,
+   "noise_no_area_share": 0.0444,
+   "all_online_share": 0.3671,
+   "all_no_area_share": 0.1157
+  },
+  {
+   "year": 2019,
+   "general": 3855,
+   "construction": 1441,
+   "noise": 5296,
+   "noise_phone_email": 1673,
+   "noise_online": 3610,
+   "noise_night": 1387,
+   "noise_no_area": 55,
+   "all_requests": 214972,
+   "all_online": 97888,
+   "all_no_area": 25579,
+   "complete": true,
+   "noise_per_1000_requests": 24.64,
+   "noise_online_share": 0.6816,
+   "noise_night_share": 0.2619,
+   "noise_no_area_share": 0.0104,
+   "all_online_share": 0.4554,
+   "all_no_area_share": 0.119
+  },
+  {
+   "year": 2020,
+   "general": 4640,
+   "construction": 1991,
+   "noise": 6631,
+   "noise_phone_email": 1720,
+   "noise_online": 4866,
+   "noise_night": 1665,
+   "noise_no_area": 461,
+   "all_requests": 247451,
+   "all_online": 126536,
+   "all_no_area": 49039,
+   "complete": true,
+   "noise_per_1000_requests": 26.8,
+   "noise_online_share": 0.7338,
+   "noise_night_share": 0.2511,
+   "noise_no_area_share": 0.0695,
+   "all_online_share": 0.5114,
+   "all_no_area_share": 0.1982
+  },
+  {
+   "year": 2021,
+   "general": 4947,
+   "construction": 1397,
+   "noise": 6344,
+   "noise_phone_email": 1265,
+   "noise_online": 5052,
+   "noise_night": 2073,
+   "noise_no_area": 720,
+   "all_requests": 253010,
+   "all_online": 145100,
+   "all_no_area": 49615,
+   "complete": true,
+   "noise_per_1000_requests": 25.07,
+   "noise_online_share": 0.7963,
+   "noise_night_share": 0.3268,
+   "noise_no_area_share": 0.1135,
+   "all_online_share": 0.5735,
+   "all_no_area_share": 0.1961
+  },
+  {
+   "year": 2022,
+   "general": 4702,
+   "construction": 1545,
+   "noise": 6247,
+   "noise_phone_email": 1318,
+   "noise_online": 4890,
+   "noise_night": 2001,
+   "noise_no_area": 650,
+   "all_requests": 283839,
+   "all_online": 178114,
+   "all_no_area": 63521,
+   "complete": true,
+   "noise_per_1000_requests": 22.01,
+   "noise_online_share": 0.7828,
+   "noise_night_share": 0.3203,
+   "noise_no_area_share": 0.104,
+   "all_online_share": 0.6275,
+   "all_no_area_share": 0.2238
+  },
+  {
+   "year": 2023,
+   "general": 4651,
+   "construction": 1956,
+   "noise": 6607,
+   "noise_phone_email": 1334,
+   "noise_online": 5260,
+   "noise_night": 1963,
+   "noise_no_area": 182,
+   "all_requests": 267128,
+   "all_online": 167123,
+   "all_no_area": 58206,
+   "complete": true,
+   "noise_per_1000_requests": 24.73,
+   "noise_online_share": 0.7961,
+   "noise_night_share": 0.2971,
+   "noise_no_area_share": 0.0275,
+   "all_online_share": 0.6256,
+   "all_no_area_share": 0.2179
+  },
+  {
+   "year": 2024,
+   "general": 5143,
+   "construction": 876,
+   "noise": 6019,
+   "noise_phone_email": 1242,
+   "noise_online": 4764,
+   "noise_night": 1680,
+   "noise_no_area": 66,
+   "all_requests": 271017,
+   "all_online": 160754,
+   "all_no_area": 58370,
+   "complete": true,
+   "noise_per_1000_requests": 22.21,
+   "noise_online_share": 0.7915,
+   "noise_night_share": 0.2791,
+   "noise_no_area_share": 0.011,
+   "all_online_share": 0.5932,
+   "all_no_area_share": 0.2154
+  },
+  {
+   "year": 2025,
+   "general": 5302,
+   "construction": 554,
+   "noise": 5856,
+   "noise_phone_email": 1001,
+   "noise_online": 4849,
+   "noise_night": 1577,
+   "noise_no_area": 74,
+   "all_requests": 272565,
+   "all_online": 170474,
+   "all_no_area": 59527,
+   "complete": true,
+   "noise_per_1000_requests": 21.48,
+   "noise_online_share": 0.828,
+   "noise_night_share": 0.2693,
+   "noise_no_area_share": 0.0126,
+   "all_online_share": 0.6254,
+   "all_no_area_share": 0.2184
+  },
+  {
+   "year": 2026,
+   "general": 5029,
+   "construction": 641,
+   "noise": 5670,
+   "noise_phone_email": 1071,
+   "noise_online": 4594,
+   "noise_night": 1618,
+   "noise_no_area": 92,
+   "all_requests": 262583,
+   "all_online": 179591,
+   "all_no_area": 50698,
+   "complete": false,
+   "noise_per_1000_requests": 21.59,
+   "noise_online_share": 0.8102,
+   "noise_night_share": 0.2854,
+   "noise_no_area_share": 0.0162,
+   "all_online_share": 0.6839,
+   "all_no_area_share": 0.1931
+  }
+ ],
+ "headline": {
+  "noise_first": 1293,
+  "noise_last": 5856,
+  "noise_ratio": 4.5,
+  "all_ratio": 2.8,
+  "noise_per_1000_first": 13.44,
+  "noise_per_1000_last": 21.48,
+  "noise_peak_year": 2020,
+  "noise_peak": 6631
+ },
+ "channel": {
+  "first_web_month": "2017-07",
+  "first_app_month": "2017-07",
+  "general_2017": 2423,
+  "general_2018": 4144,
+  "general_change_2017_2018": 0.7103,
+  "noise_2016": 2628,
+  "noise_2017": 3558,
+  "noise_2018": 5229,
+  "noise_2019": 5296,
+  "noise_change_2016_2019": 1.0152,
+  "noise_change_2017_2018": 0.4696,
+  "phone_email_2016": 2616,
+  "phone_email_2019": 1673,
+  "phone_email_change_2016_2019": -0.3605,
+  "online_2019": 3610,
+  "online_share_2019": 0.6816,
+  "night_2016": null,
+  "night_2019": 1387,
+  "night_share_2016": null,
+  "night_share_2019": 0.2619,
+  "night_share_of_rise": 0.52,
+  "all_requests_change_2016_2019": 0.1343,
+  "phone_night_requests_all_years": 150,
+  "phone_night_share_all_years": 0.0059,
+  "online_night_share_all_years": 0.3653
+ },
+ "relabel": {
+  "construction_first_month": "2016-10",
+  "general_2023": 4651,
+  "general_2024": 5143,
+  "general_change": 0.1058,
+  "construction_2023": 1956,
+  "construction_2024": 876,
+  "construction_change": -0.5521,
+  "noise_2023": 6607,
+  "noise_2024": 6019,
+  "noise_change": -0.089,
+  "construction_online_apr_2024": 86,
+  "construction_online_may_2024": 10,
+  "construction_phone_apr_2024": 40,
+  "construction_phone_may_2024": 33,
+  "general_online_may_dec_2023": 3060,
+  "general_online_may_dec_2024": 3503,
+  "construction_online_may_dec_2023": 1057,
+  "construction_online_may_dec_2024": 94,
+  "both_online_may_dec_2023": 4117,
+  "both_online_may_dec_2024": 3597,
+  "both_online_may_dec_change": -0.1263,
+  "general_phone_summer_2016": 742,
+  "general_phone_summer_2017": 396,
+  "general_phone_summer_change": -0.4663,
+  "construction_phone_summer_2017": 280,
+  "both_phone_summer_change": -0.0889
+ },
+ "hours": {
+  "window": [
+   2018,
+   2025
+  ],
+  "phone_peak_hour": 9,
+  "online_peak_hour": 23,
+  "phone_night_share": 0.0083,
+  "online_night_share": 0.3661,
+  "online_share_22_to_01": 0.2461,
+  "night_share_early": 0.0025,
+  "night_share_late": 0.2815,
+  "early_window": [
+   2011,
+   2016
+  ],
+  "early_night_requests": 29,
+  "early_requests": 11644,
+  "phone_first_busy_hour": 7,
+  "phone_last_busy_hour": 21
+ },
+ "seasons": {
+  "window": [
+   2018,
+   2025
+  ],
+  "by_month": [
+   {
+    "month": 1,
+    "name": "January",
+    "n": 2406,
+    "share": 0.0499
+   },
+   {
+    "month": 2,
+    "name": "February",
+    "n": 2239,
+    "share": 0.0464
+   },
+   {
+    "month": 3,
+    "name": "March",
+    "n": 3028,
+    "share": 0.0628
+   },
+   {
+    "month": 4,
+    "name": "April",
+    "n": 3635,
+    "share": 0.0754
+   },
+   {
+    "month": 5,
+    "name": "May",
+    "n": 5134,
+    "share": 0.1065
+   },
+   {
+    "month": 6,
+    "name": "June",
+    "n": 5419,
+    "share": 0.1124
+   },
+   {
+    "month": 7,
+    "name": "July",
+    "n": 6261,
+    "share": 0.1298
+   },
+   {
+    "month": 8,
+    "name": "August",
+    "n": 5797,
+    "share": 0.1202
+   },
+   {
+    "month": 9,
+    "name": "September",
+    "n": 4774,
+    "share": 0.099
+   },
+   {
+    "month": 10,
+    "name": "October",
+    "n": 3876,
+    "share": 0.0804
+   },
+   {
+    "month": 11,
+    "name": "November",
+    "n": 3057,
+    "share": 0.0634
+   },
+   {
+    "month": 12,
+    "name": "December",
+    "n": 2603,
+    "share": 0.054
+   }
+  ],
+  "by_dow": [
+   {
+    "dow": 1,
+    "name": "Monday",
+    "n": 6505,
+    "share": 0.1349
+   },
+   {
+    "dow": 2,
+    "name": "Tuesday",
+    "n": 6037,
+    "share": 0.1252
+   },
+   {
+    "dow": 3,
+    "name": "Wednesday",
+    "n": 6011,
+    "share": 0.1246
+   },
+   {
+    "dow": 4,
+    "name": "Thursday",
+    "n": 6187,
+    "share": 0.1283
+   },
+   {
+    "dow": 5,
+    "name": "Friday",
+    "n": 6807,
+    "share": 0.1411
+   },
+   {
+    "dow": 6,
+    "name": "Saturday",
+    "n": 8787,
+    "share": 0.1822
+   },
+   {
+    "dow": 7,
+    "name": "Sunday",
+    "n": 7895,
+    "share": 0.1637
+   }
+  ],
+  "peak_month": "July",
+  "trough_month": "January",
+  "peak_to_trough": 2.6,
+  "weekend_share": 0.3459,
+  "weekend_share_if_even": 0.2857,
+  "busiest_day": "Saturday",
+  "noise_change_2019_2020": 0.2521,
+  "all_change_2019_2020": 0.1511
+ },
+ "areas": {
+  "window": [
+   2023,
+   2025
+  ],
+  "rows": [
+   {
+    "area": "Arbutus Ridge",
+    "noise": 270,
+    "population": 15083,
+    "per_1000_residents": 5.97,
+    "per_1000_other": 21.6,
+    "other_per_1000_residents": 277.0,
+    "rank_raw": 18,
+    "rank_per_resident": 16,
+    "rank_per_other": 15
+   },
+   {
+    "area": "Downtown",
+    "noise": 2854,
+    "population": 69829,
+    "per_1000_residents": 13.62,
+    "per_1000_other": 46.8,
+    "other_per_1000_residents": 291.0,
+    "rank_raw": 1,
+    "rank_per_resident": 3,
+    "rank_per_other": 2
+   },
+   {
+    "area": "Dunbar-Southlands",
+    "noise": 371,
+    "population": 22233,
+    "per_1000_residents": 5.56,
+    "per_1000_other": 17.7,
+    "other_per_1000_residents": 314.0,
+    "rank_raw": 17,
+    "rank_per_resident": 18,
+    "rank_per_other": 19
+   },
+   {
+    "area": "Fairview",
+    "noise": 1101,
+    "population": 33969,
+    "per_1000_residents": 10.8,
+    "per_1000_other": 42.7,
+    "other_per_1000_residents": 253.0,
+    "rank_raw": 7,
+    "rank_per_resident": 7,
+    "rank_per_other": 3
+   },
+   {
+    "area": "Grandview-Woodland",
+    "noise": 1160,
+    "population": 28730,
+    "per_1000_residents": 13.46,
+    "per_1000_other": 32.3,
+    "other_per_1000_residents": 417.0,
+    "rank_raw": 5,
+    "rank_per_resident": 4,
+    "rank_per_other": 7
+   },
+   {
+    "area": "Hastings-Sunrise",
+    "noise": 709,
+    "population": 35461,
+    "per_1000_residents": 6.66,
+    "per_1000_other": 21.3,
+    "other_per_1000_residents": 313.0,
+    "rank_raw": 10,
+    "rank_per_resident": 13,
+    "rank_per_other": 16
+   },
+   {
+    "area": "Kensington-Cedar Cottage",
+    "noise": 1142,
+    "population": 50159,
+    "per_1000_residents": 7.59,
+    "per_1000_other": 23.7,
+    "other_per_1000_residents": 320.0,
+    "rank_raw": 6,
+    "rank_per_resident": 11,
+    "rank_per_other": 11
+   },
+   {
+    "area": "Kerrisdale",
+    "noise": 247,
+    "population": 15572,
+    "per_1000_residents": 5.29,
+    "per_1000_other": 17.7,
+    "other_per_1000_residents": 299.0,
+    "rank_raw": 20,
+    "rank_per_resident": 19,
+    "rank_per_other": 20
+   },
+   {
+    "area": "Killarney",
+    "noise": 483,
+    "population": 32167,
+    "per_1000_residents": 5.01,
+    "per_1000_other": 27.7,
+    "other_per_1000_residents": 181.0,
+    "rank_raw": 13,
+    "rank_per_resident": 21,
+    "rank_per_other": 9
+   },
+   {
+    "area": "Kitsilano",
+    "noise": 1485,
+    "population": 44481,
+    "per_1000_residents": 11.13,
+    "per_1000_other": 37.4,
+    "other_per_1000_residents": 297.0,
+    "rank_raw": 3,
+    "rank_per_resident": 6,
+    "rank_per_other": 5
+   },
+   {
+    "area": "Marpole",
+    "noise": 476,
+    "population": 27245,
+    "per_1000_residents": 5.82,
+    "per_1000_other": 22.8,
+    "other_per_1000_residents": 255.0,
+    "rank_raw": 14,
+    "rank_per_resident": 17,
+    "rank_per_other": 13
+   },
+   {
+    "area": "Mount Pleasant",
+    "noise": 1292,
+    "population": 37091,
+    "per_1000_residents": 11.61,
+    "per_1000_other": 38.9,
+    "other_per_1000_residents": 299.0,
+    "rank_raw": 4,
+    "rank_per_resident": 5,
+    "rank_per_other": 4
+   },
+   {
+    "area": "Oakridge",
+    "noise": 428,
+    "population": 14071,
+    "per_1000_residents": 10.14,
+    "per_1000_other": 33.2,
+    "other_per_1000_residents": 305.0,
+    "rank_raw": 15,
+    "rank_per_resident": 8,
+    "rank_per_other": 6
+   },
+   {
+    "area": "Renfrew-Collingwood",
+    "noise": 828,
+    "population": 53673,
+    "per_1000_residents": 5.14,
+    "per_1000_other": 21.2,
+    "other_per_1000_residents": 243.0,
+    "rank_raw": 8,
+    "rank_per_resident": 20,
+    "rank_per_other": 17
+   },
+   {
+    "area": "Riley Park",
+    "noise": 666,
+    "population": 23682,
+    "per_1000_residents": 9.37,
+    "per_1000_other": 24.4,
+    "other_per_1000_residents": 384.0,
+    "rank_raw": 12,
+    "rank_per_resident": 9,
+    "rank_per_other": 10
+   },
+   {
+    "area": "Shaughnessy",
+    "noise": 162,
+    "population": 8034,
+    "per_1000_residents": 6.72,
+    "per_1000_other": 14.8,
+    "other_per_1000_residents": 454.0,
+    "rank_raw": 22,
+    "rank_per_resident": 12,
+    "rank_per_other": 22
+   },
+   {
+    "area": "South Cambie",
+    "noise": 241,
+    "population": 9846,
+    "per_1000_residents": 8.16,
+    "per_1000_other": 23.6,
+    "other_per_1000_residents": 346.0,
+    "rank_raw": 21,
+    "rank_per_resident": 10,
+    "rank_per_other": 12
+   },
+   {
+    "area": "Strathcona",
+    "noise": 712,
+    "population": 13783,
+    "per_1000_residents": 17.22,
+    "per_1000_other": 29.7,
+    "other_per_1000_residents": 579.0,
+    "rank_raw": 9,
+    "rank_per_resident": 1,
+    "rank_per_other": 8
+   },
+   {
+    "area": "Sunset",
+    "noise": 669,
+    "population": 37186,
+    "per_1000_residents": 6.0,
+    "per_1000_other": 22.5,
+    "other_per_1000_residents": 266.0,
+    "rank_raw": 11,
+    "rank_per_resident": 15,
+    "rank_per_other": 14
+   },
+   {
+    "area": "Victoria-Fraserview",
+    "noise": 410,
+    "population": 31095,
+    "per_1000_residents": 4.4,
+    "per_1000_other": 19.1,
+    "other_per_1000_residents": 230.0,
+    "rank_raw": 16,
+    "rank_per_resident": 22,
+    "rank_per_other": 18
+   },
+   {
+    "area": "West End",
+    "noise": 2197,
+    "population": 46513,
+    "per_1000_residents": 15.74,
+    "per_1000_other": 83.8,
+    "other_per_1000_residents": 188.0,
+    "rank_raw": 2,
+    "rank_per_resident": 2,
+    "rank_per_other": 1
+   },
+   {
+    "area": "West Point Grey",
+    "noise": 257,
+    "population": 12886,
+    "per_1000_residents": 6.65,
+    "per_1000_other": 16.4,
+    "other_per_1000_residents": 404.0,
+    "rank_raw": 19,
+    "rank_per_resident": 14,
+    "rank_per_other": 21
+   }
+  ],
+  "city_per_1000_residents": 9.13,
+  "city_per_1000_other": 31.3,
+  "city_other_per_1000_residents": 292.0,
+  "noise_without_area": 322,
+  "noise_without_area_share": 0.0174,
+  "top_raw": {
+   "area": "Downtown",
+   "noise": 2854,
+   "population": 69829,
+   "per_1000_residents": 13.62,
+   "per_1000_other": 46.8,
+   "other_per_1000_residents": 291.0,
+   "rank_raw": 1,
+   "rank_per_resident": 3,
+   "rank_per_other": 2
+  },
+  "top_rate": {
+   "area": "Strathcona",
+   "noise": 712,
+   "population": 13783,
+   "per_1000_residents": 17.22,
+   "per_1000_other": 29.7,
+   "other_per_1000_residents": 579.0,
+   "rank_raw": 9,
+   "rank_per_resident": 1,
+   "rank_per_other": 8
+  },
+  "mover": {
+   "area": "Killarney",
+   "noise": 483,
+   "population": 32167,
+   "per_1000_residents": 5.01,
+   "per_1000_other": 27.7,
+   "other_per_1000_residents": 181.0,
+   "rank_raw": 13,
+   "rank_per_resident": 21,
+   "rank_per_other": 9
+  },
+  "top_other": {
+   "area": "Strathcona",
+   "noise": 712,
+   "population": 13783,
+   "per_1000_residents": 17.22,
+   "per_1000_other": 29.7,
+   "other_per_1000_residents": 579.0,
+   "rank_raw": 9,
+   "rank_per_resident": 1,
+   "rank_per_other": 8
+  },
+  "riser": {
+   "area": "South Cambie",
+   "noise": 241,
+   "population": 9846,
+   "per_1000_residents": 8.16,
+   "per_1000_other": 23.6,
+   "other_per_1000_residents": 346.0,
+   "rank_raw": 21,
+   "rank_per_resident": 10,
+   "rank_per_other": 12
+  },
+  "faller": {
+   "area": "Renfrew-Collingwood",
+   "noise": 828,
+   "population": 53673,
+   "per_1000_residents": 5.14,
+   "per_1000_other": 21.2,
+   "other_per_1000_residents": 243.0,
+   "rank_raw": 8,
+   "rank_per_resident": 20,
+   "rank_per_other": 17
+  },
+  "rate_max_over_min": 3.9,
+  "per_other_max_over_median": 3.5,
+  "rank_correlation_resident_vs_other": 0.75
+ },
+ "models": {
+  "window": [
+   2018,
+   2025
+  ],
+  "observations": 176,
+  "areas": 22,
+  "years": 8,
+  "alpha_null": 0.1887,
+  "alpha_proxy": 0.1562,
+  "alpha_main": 0.0459,
+  "alpha_full": 0.0396,
+  "explained_proxy": 0.172,
+  "explained_main": 0.757,
+  "explained_full": 0.79,
+  "aic": {
+   "null": 2089.8,
+   "proxy": 2057.3,
+   "main": 1854.9,
+   "full": 1838.4
+  },
+  "proxy_only": {
+   "term": "log_other_rate",
+   "label": "Other requests per resident, per doubling",
+   "irr": 1.513,
+   "low": 0.981,
+   "high": 2.333,
+   "p": 0.0612
+  },
+  "main": {
+   "log_other_rate": {
+    "term": "log_other_rate",
+    "label": "Other requests per resident, per doubling",
+    "irr": 1.563,
+    "low": 1.287,
+    "high": 1.899,
+    "p": 0.0
+   },
+   "apartment_10": {
+    "term": "apartment_10",
+    "label": "Share of dwellings in apartment buildings, per 10 points",
+    "irr": 1.125,
+    "low": 1.089,
+    "high": 1.164,
+    "p": 0.0
+   }
+  },
+  "full": [
+   {
+    "term": "log_other_rate",
+    "label": "Other requests per resident, per doubling",
+    "irr": 1.581,
+    "low": 1.255,
+    "high": 1.991,
+    "p": 0.0001
+   },
+   {
+    "term": "apartment_10",
+    "label": "Share of dwellings in apartment buildings, per 10 points",
+    "irr": 1.045,
+    "low": 0.971,
+    "high": 1.126,
+    "p": 0.241
+   },
+   {
+    "term": "renter_10",
+    "label": "Share of households renting, per 10 points",
+    "irr": 1.029,
+    "low": 0.917,
+    "high": 1.154,
+    "p": 0.6284
+   },
+   {
+    "term": "log_hospitality_rate",
+    "label": "Restaurants, bars and venues per resident, per doubling",
+    "irr": 1.038,
+    "low": 0.881,
+    "high": 1.223,
+    "p": 0.6537
+   },
+   {
+    "term": "log_heavy_permit_rate",
+    "label": "New-building and demolition permits per dwelling, per doubling",
+    "irr": 0.93,
+    "low": 0.858,
+    "high": 1.009,
+    "p": 0.0794
+   }
+  ],
+  "full_significant_terms": [
+   "log_other_rate"
+  ],
+  "correlation_apartment_renter": 0.87,
+  "correlation_apartment_hospitality": 0.81,
+  "correlation_apartment_heavy_permits": -0.91,
+  "robust_poisson": {
+   "log_other_rate": {
+    "term": "log_other_rate",
+    "label": "Other requests per resident, per doubling",
+    "irr": 1.404,
+    "low": 1.108,
+    "high": 1.779,
+    "p": 0.005
+   },
+   "apartment_10": {
+    "term": "apartment_10",
+    "label": "Share of dwellings in apartment buildings, per 10 points",
+    "irr": 1.136,
+    "low": 1.098,
+    "high": 1.176,
+    "p": 0.0
+   }
+  },
+  "robust_dwellings": {
+   "log_other_rate": {
+    "term": "log_other_rate",
+    "label": "Other requests per resident, per doubling",
+    "irr": 1.501,
+    "low": 1.267,
+    "high": 1.779,
+    "p": 0.0
+   },
+   "apartment_10": {
+    "term": "apartment_10",
+    "label": "Share of dwellings in apartment buildings, per 10 points",
+    "irr": 1.096,
+    "low": 1.072,
+    "high": 1.121,
+    "p": 0.0
+   }
+  },
+  "robust_recent": {
+   "log_other_rate": {
+    "term": "log_other_rate",
+    "label": "Other requests per resident, per doubling",
+    "irr": 1.485,
+    "low": 1.241,
+    "high": 1.776,
+    "p": 0.0
+   },
+   "apartment_10": {
+    "term": "apartment_10",
+    "label": "Share of dwellings in apartment buildings, per 10 points",
+    "irr": 1.13,
+    "low": 1.1,
+    "high": 1.161,
+    "p": 0.0
+   }
+  },
+  "robust_leave_one_out": {
+   "log_other_rate": {
+    "min": 1.526,
+    "min_without": "Marpole",
+    "max": 1.747,
+    "max_without": "West End"
+   },
+   "apartment_10": {
+    "min": 1.102,
+    "min_without": "West End",
+    "max": 1.134,
+    "max_without": "Dunbar-Southlands"
+   }
+  },
+  "observed_over_expected": [
+   {
+    "area": "Arbutus Ridge",
+    "observed": 739,
+    "expected": 781.0,
+    "ratio": 0.95
+   },
+   {
+    "area": "Downtown",
+    "observed": 7801,
+    "expected": 8242.0,
+    "ratio": 0.95
+   },
+   {
+    "area": "Dunbar-Southlands",
+    "observed": 1061,
+    "expected": 847.0,
+    "ratio": 1.25
+   },
+   {
+    "area": "Fairview",
+    "observed": 2677,
+    "expected": 3087.0,
+    "ratio": 0.87
+   },
+   {
+    "area": "Grandview-Woodland",
+    "observed": 2717,
+    "expected": 2618.0,
+    "ratio": 1.04
+   },
+   {
+    "area": "Hastings-Sunrise",
+    "observed": 1693,
+    "expected": 1597.0,
+    "ratio": 1.06
+   },
+   {
+    "area": "Kensington-Cedar Cottage",
+    "observed": 2644,
+    "expected": 2478.0,
+    "ratio": 1.07
+   },
+   {
+    "area": "Kerrisdale",
+    "observed": 600,
+    "expected": 865.0,
+    "ratio": 0.69
+   },
+   {
+    "area": "Killarney",
+    "observed": 1139,
+    "expected": 1168.0,
+    "ratio": 0.97
+   },
+   {
+    "area": "Kitsilano",
+    "observed": 3502,
+    "expected": 3510.0,
+    "ratio": 1.0
+   },
+   {
+    "area": "Marpole",
+    "observed": 1173,
+    "expected": 1637.0,
+    "ratio": 0.72
+   },
+   {
+    "area": "Mount Pleasant",
+    "observed": 3776,
+    "expected": 3494.0,
+    "ratio": 1.08
+   },
+   {
+    "area": "Oakridge",
+    "observed": 826,
+    "expected": 715.0,
+    "ratio": 1.15
+   },
+   {
+    "area": "Renfrew-Collingwood",
+    "observed": 2050,
+    "expected": 2468.0,
+    "ratio": 0.83
+   },
+   {
+    "area": "Riley Park",
+    "observed": 1624,
+    "expected": 1340.0,
+    "ratio": 1.21
+   },
+   {
+    "area": "Shaughnessy",
+    "observed": 487,
+    "expected": 453.0,
+    "ratio": 1.07
+   },
+   {
+    "area": "South Cambie",
+    "observed": 570,
+    "expected": 647.0,
+    "ratio": 0.88
+   },
+   {
+    "area": "Strathcona",
+    "observed": 1698,
+    "expected": 1990.0,
+    "ratio": 0.85
+   },
+   {
+    "area": "Sunset",
+    "observed": 1506,
+    "expected": 1488.0,
+    "ratio": 1.01
+   },
+   {
+    "area": "Victoria-Fraserview",
+    "observed": 943,
+    "expected": 1177.0,
+    "ratio": 0.8
+   },
+   {
+    "area": "West End",
+    "observed": 5773,
+    "expected": 3917.0,
+    "ratio": 1.47
+   },
+   {
+    "area": "West Point Grey",
+    "observed": 790,
+    "expected": 739.0,
+    "ratio": 1.07
+   }
+  ],
+  "ratio_min": 0.69,
+  "ratio_max": 1.47,
+  "ratio_max_area": "West End",
+  "ratio_min_area": "Kerrisdale",
+  "moran_raw_rate": {
+   "i": 0.679,
+   "expected": -0.048,
+   "p": 0.0001,
+   "permutations": 9999
+  },
+  "moran_residual": {
+   "i": -0.028,
+   "expected": -0.048,
+   "p": 0.892,
+   "permutations": 9999
+  },
+  "within_permits": {
+   "irr": 1.0,
+   "low": 0.929,
+   "high": 1.076,
+   "p": 0.9949
+  },
+  "within_other": {
+   "irr": 1.579,
+   "low": 1.299,
+   "high": 1.919,
+   "p": 0.0
+  },
+  "construction_window": [
+   2018,
+   2023
+  ],
+  "construction_requests": 8949,
+  "within_permits_construction": {
+   "irr": 1.031,
+   "low": 0.912,
+   "high": 1.165,
+   "p": 0.6232
+  },
+  "across_permits_construction": {
+   "irr": 0.911,
+   "low": 0.865,
+   "high": 0.959,
+   "p": 0.0004
+  }
+ },
+ "quality": {
+  "rows": 3440223,
+  "distinct_types": 315,
+  "identical_rows": 27,
+  "noise_rows": 69731,
+  "noise_first_month": "2010-07",
+  "noise_identical_rows": 13,
+  "noise_assigned_to_inspector_share": 0.7737,
+  "noise_without_area": 2627,
+  "noise_no_area_worst_year": 2021,
+  "noise_no_area_worst_share": 0.1135,
+  "noise_no_area_latest_share": 0.0126,
+  "all_without_area_share": 0.1484,
+  "types_ended_before_upgrade": 70,
+  "types_started_at_or_after_upgrade": 71,
+  "types_zz_old": 48,
+  "first_year_web_any_type": 2012,
+  "first_year_app_any_type": 2014
+ },
+ "census": {
+  "das_assigned": 1018,
+  "das_without_profile": 0,
+  "das_split": 41,
+  "population_in_split_das": 26719,
+  "population_built": 662789,
+  "population_published_vancouver_csd": 662248,
+  "population_published_musqueam_2": 1646,
+  "difference_share": -0.00166
+ },
+ "pilot": {
+  "window": [
+   2023,
+   2025
+  ],
+  "area_months": 792,
+  "median_per_area_month": 16.0,
+  "area_months_below_min_cell": 244,
+  "area_months_below_min_cell_share": 0.3081,
+  "hour_of_week_cells": 3696,
+  "hour_of_week_cells_at_min_cell": 581,
+  "hour_of_week_cells_at_min_cell_share": 0.1572
+ },
+ "figure_data": {
+  "type_months": [
+   {
+    "label": "Jan 2023",
+    "general": 206,
+    "construction": 103
+   },
+   {
+    "label": "Feb 2023",
+    "general": 194,
+    "construction": 85
+   },
+   {
+    "label": "Mar 2023",
+    "general": 260,
+    "construction": 128
+   },
+   {
+    "label": "Apr 2023",
+    "general": 275,
+    "construction": 171
+   },
+   {
+    "label": "May 2023",
+    "general": 562,
+    "construction": 243
+   },
+   {
+    "label": "Jun 2023",
+    "general": 572,
+    "construction": 188
+   },
+   {
+    "label": "Jul 2023",
+    "general": 638,
+    "construction": 226
+   },
+   {
+    "label": "Aug 2023",
+    "general": 579,
+    "construction": 186
+   },
+   {
+    "label": "Sep 2023",
+    "general": 484,
+    "construction": 182
+   },
+   {
+    "label": "Oct 2023",
+    "general": 355,
+    "construction": 158
+   },
+   {
+    "label": "Nov 2023",
+    "general": 307,
+    "construction": 152
+   },
+   {
+    "label": "Dec 2023",
+    "general": 219,
+    "construction": 134
+   },
+   {
+    "label": "Jan 2024",
+    "general": 232,
+    "construction": 96
+   },
+   {
+    "label": "Feb 2024",
+    "general": 213,
+    "construction": 130
+   },
+   {
+    "label": "Mar 2024",
+    "general": 302,
+    "construction": 129
+   },
+   {
+    "label": "Apr 2024",
+    "general": 272,
+    "construction": 127
+   },
+   {
+    "label": "May 2024",
+    "general": 526,
+    "construction": 43
+   },
+   {
+    "label": "Jun 2024",
+    "general": 594,
+    "construction": 38
+   },
+   {
+    "label": "Jul 2024",
+    "general": 745,
+    "construction": 65
+   },
+   {
+    "label": "Aug 2024",
+    "general": 708,
+    "construction": 55
+   },
+   {
+    "label": "Sep 2024",
+    "general": 506,
+    "construction": 56
+   },
+   {
+    "label": "Oct 2024",
+    "general": 438,
+    "construction": 40
+   },
+   {
+    "label": "Nov 2024",
+    "general": 319,
+    "construction": 46
+   },
+   {
+    "label": "Dec 2024",
+    "general": 288,
+    "construction": 51
+   }
+  ],
+  "hours_phone": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   977,
+   1006,
+   1302,
+   969,
+   864,
+   768,
+   825,
+   748,
+   715,
+   565,
+   417,
+   373,
+   337,
+   793,
+   591,
+   76,
+   0
+  ],
+  "hours_online": [
+   2514,
+   1384,
+   784,
+   454,
+   364,
+   397,
+   1016,
+   2022,
+   1716,
+   1802,
+   1667,
+   1472,
+   1305,
+   1333,
+   1262,
+   1182,
+   1223,
+   1345,
+   1104,
+   1250,
+   2066,
+   2475,
+   3155,
+   3347
+  ]
+ }
+}

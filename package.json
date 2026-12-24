@@ -1,0 +1,67 @@
+{
+  "name": "noise-baseline",
+  "version": "0.1.0",
+  "mcpName": "io.github.ACHultman/noise-baseline",
+  "private": true,
+  "description": "Noise-related 3-1-1 service requests in Vancouver: a reproducible analysis, an explorer and an MCP server.",
+  "license": "MIT",
+  "author": "Adam Hultman",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ACHultman/noise-baseline.git"
+  },
+  "bugs": "https://github.com/ACHultman/noise-baseline/issues",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "vancouver",
+    "open-data",
+    "311",
+    "noise",
+    "civic-tech"
+  ],
+  "type": "module",
+  "bin": {
+    "noise-baseline": "mcp/dist/index.js"
+  },
+  "files": [
+    "mcp/dist",
+    "site/data/*.parquet",
+    "site/data/manifest.json",
+    "site/data/findings.json"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "serve": "node scripts/serve.mjs",
+    "test:e2e": "playwright test",
+    "check:live": "node scripts/check-live.mjs",
+    "prepare": "npm run mcp:build",
+    "mcp:build": "tsc -p mcp/tsconfig.build.json",
+    "mcp:typecheck": "tsc -p mcp/tsconfig.json --noEmit",
+    "mcp:lint": "eslint -c mcp/eslint.config.js mcp",
+    "mcp:test": "vitest run --config mcp/vitest.config.ts",
+    "mcp:smoke": "node mcp/scripts/smoke-packed.mjs",
+    "mcp:check": "npm run mcp:lint && npm run mcp:typecheck && npm run mcp:test && npm run mcp:smoke",
+    "mcp:pedant": "npm run mcp:build && npx -y --allow-git=root github:ACHultman/mcp-pedant#v0.3.0 --fail-on low -- node mcp/dist/index.js",
+    "vendor:check": "node scripts/vendor.mjs --check"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.14.1",
+    "@eslint/js": "10.0.1",
+    "@modelcontextprotocol/client": "2.6.0",
+    "@playwright/test": "1.66.1",
+    "@types/node": "22.20.8",
+    "eslint": "10.17.0",
+    "hyparquet-writer": "0.18.12",
+    "typescript": "6.0.3",
+    "typescript-eslint": "8.77.0",
+    "vitest": "5.1.2"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/server": "2.6.0",
+    "hyparquet": "1.35.3",
+    "zod": "4.6.7"
+  }
+}

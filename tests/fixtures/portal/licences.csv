@@ -1,0 +1,559 @@
+folderyear,localarea,businesstype,status,n
+24,,Restaurant,Cancelled,1
+24,Arbutus-Ridge,Liquor Establishment,Issued,1
+24,Arbutus-Ridge,Restaurant,Gone Out of Business,2
+24,Arbutus-Ridge,Restaurant,Inactive,3
+24,Arbutus-Ridge,Restaurant,Issued,20
+24,Arbutus-Ridge,Restaurant,Pending,1
+24,Downtown,Entertainment Facility,Issued,10
+24,Downtown,Hall / Spectator Sports Venue,Inactive,1
+24,Downtown,Hall / Spectator Sports Venue,Issued,5
+24,Downtown,Hall / Spectator Sports Venue,Pending,1
+24,Downtown,Liquor Establishment,Cancelled,1
+24,Downtown,Liquor Establishment,Gone Out of Business,5
+24,Downtown,Liquor Establishment,Inactive,4
+24,Downtown,Liquor Establishment,Issued,98
+24,Downtown,Liquor Establishment,Pending,7
+24,Downtown,Restaurant,Cancelled,10
+24,Downtown,Restaurant,Gone Out of Business,23
+24,Downtown,Restaurant,Inactive,47
+24,Downtown,Restaurant,Issued,468
+24,Downtown,Restaurant,Pending,11
+24,Downtown,Theatre,Cancelled,1
+24,Downtown,Theatre,Issued,8
+24,Downtown,Venue,Inactive,2
+24,Downtown,Venue,Issued,15
+24,Dunbar-Southlands,Liquor Establishment,Issued,2
+24,Dunbar-Southlands,Restaurant,Gone Out of Business,1
+24,Dunbar-Southlands,Restaurant,Inactive,1
+24,Dunbar-Southlands,Restaurant,Issued,10
+24,Dunbar-Southlands,Theatre,Issued,1
+24,Fairview,Entertainment Facility,Issued,1
+24,Fairview,Hall / Spectator Sports Venue,Issued,1
+24,Fairview,Liquor Establishment,Issued,12
+24,Fairview,Liquor Establishment,Pending,1
+24,Fairview,Restaurant,Cancelled,3
+24,Fairview,Restaurant,Gone Out of Business,11
+24,Fairview,Restaurant,Inactive,7
+24,Fairview,Restaurant,Issued,124
+24,Fairview,Restaurant,Pending,2
+24,Fairview,Theatre,Issued,7
+24,Fairview,Venue,Inactive,1
+24,Fairview,Venue,Issued,4
+24,Grandview-Woodland,Entertainment Facility,Gone Out of Business,1
+24,Grandview-Woodland,Entertainment Facility,Issued,3
+24,Grandview-Woodland,Hall / Spectator Sports Venue,Issued,1
+24,Grandview-Woodland,Hall / Spectator Sports Venue,Pending,2
+24,Grandview-Woodland,Liquor Establishment,Issued,9
+24,Grandview-Woodland,Restaurant,Cancelled,1
+24,Grandview-Woodland,Restaurant,Gone Out of Business,8
+24,Grandview-Woodland,Restaurant,Inactive,11
+24,Grandview-Woodland,Restaurant,Issued,97
+24,Grandview-Woodland,Restaurant,Pending,4
+24,Grandview-Woodland,Venue,Issued,2
+24,Hastings-Sunrise,Hall / Spectator Sports Venue,Issued,3
+24,Hastings-Sunrise,Liquor Establishment,Issued,4
+24,Hastings-Sunrise,Restaurant,Gone Out of Business,1
+24,Hastings-Sunrise,Restaurant,Inactive,3
+24,Hastings-Sunrise,Restaurant,Issued,36
+24,Hastings-Sunrise,Restaurant,Pending,3
+24,Hastings-Sunrise,Venue,Issued,4
+24,Kensington-Cedar Cottage,Entertainment Facility,Issued,1
+24,Kensington-Cedar Cottage,Hall / Spectator Sports Venue,Issued,3
+24,Kensington-Cedar Cottage,Hall / Spectator Sports Venue,Pending,1
+24,Kensington-Cedar Cottage,Liquor Establishment,Issued,5
+24,Kensington-Cedar Cottage,Restaurant,Cancelled,1
+24,Kensington-Cedar Cottage,Restaurant,Gone Out of Business,4
+24,Kensington-Cedar Cottage,Restaurant,Inactive,4
+24,Kensington-Cedar Cottage,Restaurant,Issued,76
+24,Kensington-Cedar Cottage,Restaurant,Pending,3
+24,Kensington-Cedar Cottage,Theatre,Issued,1
+24,Kensington-Cedar Cottage,Venue,Issued,1
+24,Kerrisdale,Liquor Establishment,Issued,1
+24,Kerrisdale,Liquor Establishment,Pending,1
+24,Kerrisdale,Restaurant,Inactive,6
+24,Kerrisdale,Restaurant,Issued,27
+24,Killarney,Liquor Establishment,Issued,1
+24,Killarney,Restaurant,Gone Out of Business,1
+24,Killarney,Restaurant,Inactive,4
+24,Killarney,Restaurant,Issued,30
+24,Killarney,Restaurant,Pending,1
+24,Kitsilano,Hall / Spectator Sports Venue,Issued,2
+24,Kitsilano,Liquor Establishment,Inactive,2
+24,Kitsilano,Liquor Establishment,Issued,15
+24,Kitsilano,Restaurant,Cancelled,3
+24,Kitsilano,Restaurant,Gone Out of Business,3
+24,Kitsilano,Restaurant,Inactive,11
+24,Kitsilano,Restaurant,Issued,142
+24,Kitsilano,Restaurant,Pending,4
+24,Kitsilano,Theatre,Issued,1
+24,Kitsilano,Venue,Issued,1
+24,Marpole,Entertainment Facility,Issued,1
+24,Marpole,Liquor Establishment,Issued,3
+24,Marpole,Restaurant,Gone Out of Business,3
+24,Marpole,Restaurant,Inactive,2
+24,Marpole,Restaurant,Issued,32
+24,Marpole,Theatre,Issued,2
+24,Marpole,Venue,Issued,1
+24,Mount Pleasant,Entertainment Facility,Issued,3
+24,Mount Pleasant,Hall / Spectator Sports Venue,Issued,1
+24,Mount Pleasant,Liquor Establishment,Issued,9
+24,Mount Pleasant,Liquor Establishment,Pending,1
+24,Mount Pleasant,Restaurant,Cancelled,2
+24,Mount Pleasant,Restaurant,Gone Out of Business,6
+24,Mount Pleasant,Restaurant,Inactive,8
+24,Mount Pleasant,Restaurant,Issued,129
+24,Mount Pleasant,Restaurant,Pending,6
+24,Mount Pleasant,Theatre,Cancelled,1
+24,Mount Pleasant,Theatre,Issued,1
+24,Mount Pleasant,Venue,Issued,1
+24,Oakridge,Restaurant,Gone Out of Business,2
+24,Oakridge,Restaurant,Inactive,1
+24,Oakridge,Restaurant,Issued,8
+24,Renfrew-Collingwood,Entertainment Facility,Issued,2
+24,Renfrew-Collingwood,Hall / Spectator Sports Venue,Issued,1
+24,Renfrew-Collingwood,Liquor Establishment,Issued,1
+24,Renfrew-Collingwood,Restaurant,Cancelled,2
+24,Renfrew-Collingwood,Restaurant,Gone Out of Business,2
+24,Renfrew-Collingwood,Restaurant,Inactive,2
+24,Renfrew-Collingwood,Restaurant,Issued,56
+24,Renfrew-Collingwood,Restaurant,Pending,1
+24,Riley Park,Hall / Spectator Sports Venue,Issued,3
+24,Riley Park,Liquor Establishment,Issued,5
+24,Riley Park,Restaurant,Cancelled,1
+24,Riley Park,Restaurant,Gone Out of Business,5
+24,Riley Park,Restaurant,Inactive,10
+24,Riley Park,Restaurant,Issued,77
+24,Riley Park,Restaurant,Pending,2
+24,Riley Park,Theatre,Issued,1
+24,Riley Park,Venue,Gone Out of Business,1
+24,Shaughnessy,Liquor Establishment,Issued,1
+24,Shaughnessy,Restaurant,Inactive,1
+24,Shaughnessy,Restaurant,Issued,10
+24,South Cambie,Restaurant,Inactive,2
+24,South Cambie,Restaurant,Issued,16
+24,South Cambie,Restaurant,Pending,1
+24,Strathcona,Hall / Spectator Sports Venue,Cancelled,1
+24,Strathcona,Hall / Spectator Sports Venue,Issued,4
+24,Strathcona,Liquor Establishment,Cancelled,1
+24,Strathcona,Liquor Establishment,Gone Out of Business,1
+24,Strathcona,Liquor Establishment,Issued,8
+24,Strathcona,Liquor Establishment,Pending,1
+24,Strathcona,Restaurant,Gone Out of Business,3
+24,Strathcona,Restaurant,Inactive,4
+24,Strathcona,Restaurant,Issued,60
+24,Strathcona,Restaurant,Pending,1
+24,Strathcona,Theatre,Issued,1
+24,Strathcona,Venue,Issued,2
+24,Sunset,Hall / Spectator Sports Venue,Issued,2
+24,Sunset,Liquor Establishment,Issued,1
+24,Sunset,Restaurant,Cancelled,1
+24,Sunset,Restaurant,Gone Out of Business,1
+24,Sunset,Restaurant,Inactive,3
+24,Sunset,Restaurant,Issued,40
+24,Victoria-Fraserview,Restaurant,Gone Out of Business,1
+24,Victoria-Fraserview,Restaurant,Inactive,1
+24,Victoria-Fraserview,Restaurant,Issued,19
+24,West End,Entertainment Facility,Issued,1
+24,West End,Hall / Spectator Sports Venue,Issued,1
+24,West End,Liquor Establishment,Cancelled,1
+24,West End,Liquor Establishment,Inactive,3
+24,West End,Liquor Establishment,Issued,26
+24,West End,Restaurant,Cancelled,2
+24,West End,Restaurant,Gone Out of Business,12
+24,West End,Restaurant,Inactive,16
+24,West End,Restaurant,Issued,203
+24,West End,Restaurant,Pending,10
+24,West Point Grey,Restaurant,Gone Out of Business,1
+24,West Point Grey,Restaurant,Inactive,3
+24,West Point Grey,Restaurant,Issued,24
+25,Arbutus-Ridge,Liquor Establishment,Issued,1
+25,Arbutus-Ridge,Restaurant,Gone Out of Business,1
+25,Arbutus-Ridge,Restaurant,Issued,19
+25,Arbutus-Ridge,Restaurant,Pending,1
+25,Downtown,Entertainment Facility,Issued,10
+25,Downtown,Hall / Spectator Sports Venue,Issued,7
+25,Downtown,Hall / Spectator Sports Venue,Pending,1
+25,Downtown,Liquor Establishment,Cancelled,6
+25,Downtown,Liquor Establishment,Gone Out of Business,7
+25,Downtown,Liquor Establishment,Inactive,15
+25,Downtown,Liquor Establishment,Issued,100
+25,Downtown,Liquor Establishment,Pending,10
+25,Downtown,Restaurant,Cancelled,15
+25,Downtown,Restaurant,Gone Out of Business,46
+25,Downtown,Restaurant,Inactive,34
+25,Downtown,Restaurant,Issued,472
+25,Downtown,Restaurant,Pending,16
+25,Downtown,Theatre,Gone Out of Business,1
+25,Downtown,Theatre,Issued,8
+25,Downtown,Venue,Cancelled,1
+25,Downtown,Venue,Issued,16
+25,Dunbar-Southlands,Liquor Establishment,Issued,2
+25,Dunbar-Southlands,Restaurant,Inactive,1
+25,Dunbar-Southlands,Restaurant,Issued,9
+25,Dunbar-Southlands,Restaurant,Pending,1
+25,Dunbar-Southlands,Theatre,Issued,1
+25,Fairview,Entertainment Facility,Issued,1
+25,Fairview,Entertainment Facility,Pending,1
+25,Fairview,Hall / Spectator Sports Venue,Issued,1
+25,Fairview,Liquor Establishment,Issued,9
+25,Fairview,Liquor Establishment,Pending,6
+25,Fairview,Restaurant,Cancelled,4
+25,Fairview,Restaurant,Gone Out of Business,15
+25,Fairview,Restaurant,Inactive,14
+25,Fairview,Restaurant,Issued,110
+25,Fairview,Restaurant,Pending,15
+25,Fairview,Theatre,Issued,3
+25,Fairview,Theatre,Pending,4
+25,Fairview,Venue,Issued,2
+25,Fairview,Venue,Pending,2
+25,Grandview-Woodland,Entertainment Facility,Cancelled,1
+25,Grandview-Woodland,Entertainment Facility,Issued,3
+25,Grandview-Woodland,Hall / Spectator Sports Venue,Gone Out of Business,2
+25,Grandview-Woodland,Hall / Spectator Sports Venue,Issued,1
+25,Grandview-Woodland,Liquor Establishment,Issued,9
+25,Grandview-Woodland,Restaurant,Cancelled,5
+25,Grandview-Woodland,Restaurant,Gone Out of Business,12
+25,Grandview-Woodland,Restaurant,Inactive,8
+25,Grandview-Woodland,Restaurant,Issued,101
+25,Grandview-Woodland,Restaurant,Pending,2
+25,Grandview-Woodland,Venue,Issued,2
+25,Hastings-Sunrise,Entertainment Facility,Issued,1
+25,Hastings-Sunrise,Hall / Spectator Sports Venue,Issued,3
+25,Hastings-Sunrise,Liquor Establishment,Gone Out of Business,1
+25,Hastings-Sunrise,Liquor Establishment,Issued,4
+25,Hastings-Sunrise,Restaurant,Cancelled,2
+25,Hastings-Sunrise,Restaurant,Gone Out of Business,2
+25,Hastings-Sunrise,Restaurant,Inactive,9
+25,Hastings-Sunrise,Restaurant,Issued,43
+25,Hastings-Sunrise,Restaurant,Pending,1
+25,Hastings-Sunrise,Venue,Issued,4
+25,Kensington-Cedar Cottage,Entertainment Facility,Issued,2
+25,Kensington-Cedar Cottage,Hall / Spectator Sports Venue,Issued,4
+25,Kensington-Cedar Cottage,Liquor Establishment,Gone Out of Business,1
+25,Kensington-Cedar Cottage,Liquor Establishment,Issued,4
+25,Kensington-Cedar Cottage,Restaurant,Cancelled,2
+25,Kensington-Cedar Cottage,Restaurant,Gone Out of Business,4
+25,Kensington-Cedar Cottage,Restaurant,Inactive,4
+25,Kensington-Cedar Cottage,Restaurant,Issued,84
+25,Kensington-Cedar Cottage,Restaurant,Pending,1
+25,Kensington-Cedar Cottage,Theatre,Issued,1
+25,Kensington-Cedar Cottage,Venue,Issued,1
+25,Kerrisdale,Liquor Establishment,Issued,1
+25,Kerrisdale,Liquor Establishment,Pending,1
+25,Kerrisdale,Restaurant,Gone Out of Business,3
+25,Kerrisdale,Restaurant,Inactive,2
+25,Kerrisdale,Restaurant,Issued,26
+25,Killarney,Liquor Establishment,Gone Out of Business,1
+25,Killarney,Liquor Establishment,Issued,1
+25,Killarney,Restaurant,Cancelled,1
+25,Killarney,Restaurant,Gone Out of Business,4
+25,Killarney,Restaurant,Inactive,2
+25,Killarney,Restaurant,Issued,28
+25,Killarney,Restaurant,Pending,1
+25,Kitsilano,Hall / Spectator Sports Venue,Issued,2
+25,Kitsilano,Liquor Establishment,Gone Out of Business,2
+25,Kitsilano,Liquor Establishment,Inactive,1
+25,Kitsilano,Liquor Establishment,Issued,15
+25,Kitsilano,Restaurant,Cancelled,2
+25,Kitsilano,Restaurant,Gone Out of Business,14
+25,Kitsilano,Restaurant,Inactive,8
+25,Kitsilano,Restaurant,Issued,138
+25,Kitsilano,Restaurant,Pending,9
+25,Kitsilano,Theatre,Gone Out of Business,1
+25,Kitsilano,Theatre,Issued,1
+25,Kitsilano,Venue,Gone Out of Business,1
+25,Kitsilano,Venue,Inactive,1
+25,Kitsilano,Venue,Issued,1
+25,Marpole,Entertainment Facility,Issued,1
+25,Marpole,Liquor Establishment,Cancelled,1
+25,Marpole,Liquor Establishment,Issued,4
+25,Marpole,Restaurant,Cancelled,1
+25,Marpole,Restaurant,Gone Out of Business,3
+25,Marpole,Restaurant,Inactive,3
+25,Marpole,Restaurant,Issued,30
+25,Marpole,Restaurant,Pending,2
+25,Marpole,Theatre,Issued,2
+25,Marpole,Venue,Issued,1
+25,Mount Pleasant,Entertainment Facility,Issued,3
+25,Mount Pleasant,Hall / Spectator Sports Venue,Issued,1
+25,Mount Pleasant,Liquor Establishment,Gone Out of Business,1
+25,Mount Pleasant,Liquor Establishment,Inactive,1
+25,Mount Pleasant,Liquor Establishment,Issued,10
+25,Mount Pleasant,Restaurant,Cancelled,3
+25,Mount Pleasant,Restaurant,Gone Out of Business,19
+25,Mount Pleasant,Restaurant,Inactive,8
+25,Mount Pleasant,Restaurant,Issued,130
+25,Mount Pleasant,Restaurant,Pending,5
+25,Mount Pleasant,Theatre,Cancelled,1
+25,Mount Pleasant,Theatre,Issued,1
+25,Mount Pleasant,Venue,Issued,1
+25,Oakridge,Liquor Establishment,Pending,1
+25,Oakridge,Restaurant,Cancelled,1
+25,Oakridge,Restaurant,Inactive,3
+25,Oakridge,Restaurant,Issued,7
+25,Oakridge,Restaurant,Pending,1
+25,Renfrew-Collingwood,Entertainment Facility,Gone Out of Business,1
+25,Renfrew-Collingwood,Entertainment Facility,Issued,1
+25,Renfrew-Collingwood,Hall / Spectator Sports Venue,Issued,1
+25,Renfrew-Collingwood,Liquor Establishment,Issued,1
+25,Renfrew-Collingwood,Restaurant,Cancelled,2
+25,Renfrew-Collingwood,Restaurant,Gone Out of Business,7
+25,Renfrew-Collingwood,Restaurant,Inactive,6
+25,Renfrew-Collingwood,Restaurant,Issued,58
+25,Renfrew-Collingwood,Restaurant,Pending,3
+25,Riley Park,Hall / Spectator Sports Venue,Issued,3
+25,Riley Park,Liquor Establishment,Issued,5
+25,Riley Park,Restaurant,Cancelled,1
+25,Riley Park,Restaurant,Gone Out of Business,5
+25,Riley Park,Restaurant,Inactive,6
+25,Riley Park,Restaurant,Issued,78
+25,Riley Park,Theatre,Gone Out of Business,1
+25,Riley Park,Theatre,Issued,1
+25,Riley Park,Venue,Pending,1
+25,Shaughnessy,Liquor Establishment,Issued,1
+25,Shaughnessy,Restaurant,Gone Out of Business,2
+25,Shaughnessy,Restaurant,Issued,8
+25,South Cambie,Liquor Establishment,Issued,1
+25,South Cambie,Restaurant,Cancelled,1
+25,South Cambie,Restaurant,Gone Out of Business,3
+25,South Cambie,Restaurant,Inactive,1
+25,South Cambie,Restaurant,Issued,16
+25,Strathcona,Hall / Spectator Sports Venue,Issued,3
+25,Strathcona,Hall / Spectator Sports Venue,Pending,1
+25,Strathcona,Liquor Establishment,Gone Out of Business,1
+25,Strathcona,Liquor Establishment,Inactive,2
+25,Strathcona,Liquor Establishment,Issued,10
+25,Strathcona,Liquor Establishment,Pending,1
+25,Strathcona,Restaurant,Gone Out of Business,5
+25,Strathcona,Restaurant,Inactive,4
+25,Strathcona,Restaurant,Issued,60
+25,Strathcona,Restaurant,Pending,1
+25,Strathcona,Theatre,Issued,1
+25,Strathcona,Venue,Issued,2
+25,Sunset,Entertainment Facility,Cancelled,1
+25,Sunset,Hall / Spectator Sports Venue,Issued,2
+25,Sunset,Liquor Establishment,Issued,1
+25,Sunset,Restaurant,Gone Out of Business,7
+25,Sunset,Restaurant,Inactive,1
+25,Sunset,Restaurant,Issued,40
+25,Sunset,Restaurant,Pending,2
+25,Victoria-Fraserview,Restaurant,Cancelled,1
+25,Victoria-Fraserview,Restaurant,Gone Out of Business,1
+25,Victoria-Fraserview,Restaurant,Issued,20
+25,West End,Entertainment Facility,Issued,1
+25,West End,Hall / Spectator Sports Venue,Issued,1
+25,West End,Liquor Establishment,Cancelled,1
+25,West End,Liquor Establishment,Gone Out of Business,3
+25,West End,Liquor Establishment,Inactive,2
+25,West End,Liquor Establishment,Issued,25
+25,West End,Liquor Establishment,Pending,1
+25,West End,Restaurant,Cancelled,7
+25,West End,Restaurant,Gone Out of Business,27
+25,West End,Restaurant,Inactive,13
+25,West End,Restaurant,Issued,204
+25,West End,Restaurant,Pending,9
+25,West End,Venue,Gone Out of Business,1
+25,West Point Grey,Restaurant,Gone Out of Business,1
+25,West Point Grey,Restaurant,Inactive,1
+25,West Point Grey,Restaurant,Issued,24
+25,West Point Grey,Restaurant,Pending,1
+26,Arbutus-Ridge,Liquor Establishment,Issued,1
+26,Arbutus-Ridge,Restaurant,Cancelled,1
+26,Arbutus-Ridge,Restaurant,Gone Out of Business,4
+26,Arbutus-Ridge,Restaurant,Inactive,1
+26,Arbutus-Ridge,Restaurant,Issued,19
+26,Arbutus-Ridge,Restaurant,Pending,1
+26,Downtown,Entertainment Facility,Issued,11
+26,Downtown,Entertainment Facility,Pending,1
+26,Downtown,Hall / Spectator Sports Venue,Cancelled,1
+26,Downtown,Hall / Spectator Sports Venue,Gone Out of Business,1
+26,Downtown,Hall / Spectator Sports Venue,Issued,6
+26,Downtown,Hall / Spectator Sports Venue,Pending,2
+26,Downtown,Liquor Establishment,Cancelled,4
+26,Downtown,Liquor Establishment,Gone Out of Business,9
+26,Downtown,Liquor Establishment,Inactive,18
+26,Downtown,Liquor Establishment,Issued,104
+26,Downtown,Liquor Establishment,Pending,13
+26,Downtown,Restaurant,Cancelled,16
+26,Downtown,Restaurant,Gone Out of Business,53
+26,Downtown,Restaurant,Inactive,53
+26,Downtown,Restaurant,Issued,479
+26,Downtown,Restaurant,Pending,16
+26,Downtown,Theatre,Issued,9
+26,Downtown,Venue,Inactive,2
+26,Downtown,Venue,Issued,15
+26,Downtown,Venue,Pending,1
+26,Dunbar-Southlands,Liquor Establishment,Issued,2
+26,Dunbar-Southlands,Restaurant,Gone Out of Business,1
+26,Dunbar-Southlands,Restaurant,Inactive,1
+26,Dunbar-Southlands,Restaurant,Issued,11
+26,Dunbar-Southlands,Theatre,Issued,1
+26,Fairview,Entertainment Facility,Issued,1
+26,Fairview,Hall / Spectator Sports Venue,Issued,1
+26,Fairview,Liquor Establishment,Cancelled,2
+26,Fairview,Liquor Establishment,Inactive,1
+26,Fairview,Liquor Establishment,Issued,8
+26,Fairview,Liquor Establishment,Pending,1
+26,Fairview,Restaurant,Cancelled,4
+26,Fairview,Restaurant,Gone Out of Business,8
+26,Fairview,Restaurant,Inactive,3
+26,Fairview,Restaurant,Issued,115
+26,Fairview,Restaurant,Pending,5
+26,Fairview,Theatre,Issued,3
+26,Fairview,Venue,Issued,2
+26,Grandview-Woodland,Entertainment Facility,Issued,3
+26,Grandview-Woodland,Hall / Spectator Sports Venue,Issued,2
+26,Grandview-Woodland,Liquor Establishment,Issued,9
+26,Grandview-Woodland,Restaurant,Gone Out of Business,8
+26,Grandview-Woodland,Restaurant,Inactive,5
+26,Grandview-Woodland,Restaurant,Issued,100
+26,Grandview-Woodland,Restaurant,Pending,2
+26,Grandview-Woodland,Theatre,Issued,1
+26,Grandview-Woodland,Venue,Issued,2
+26,Hastings-Sunrise,Entertainment Facility,Inactive,1
+26,Hastings-Sunrise,Entertainment Facility,Issued,1
+26,Hastings-Sunrise,Hall / Spectator Sports Venue,Issued,3
+26,Hastings-Sunrise,Liquor Establishment,Issued,4
+26,Hastings-Sunrise,Restaurant,Gone Out of Business,6
+26,Hastings-Sunrise,Restaurant,Inactive,1
+26,Hastings-Sunrise,Restaurant,Issued,42
+26,Hastings-Sunrise,Restaurant,Pending,1
+26,Hastings-Sunrise,Venue,Gone Out of Business,1
+26,Hastings-Sunrise,Venue,Issued,3
+26,Kensington-Cedar Cottage,Entertainment Facility,Issued,2
+26,Kensington-Cedar Cottage,Hall / Spectator Sports Venue,Gone Out of Business,1
+26,Kensington-Cedar Cottage,Hall / Spectator Sports Venue,Issued,4
+26,Kensington-Cedar Cottage,Liquor Establishment,Issued,4
+26,Kensington-Cedar Cottage,Restaurant,Gone Out of Business,2
+26,Kensington-Cedar Cottage,Restaurant,Inactive,6
+26,Kensington-Cedar Cottage,Restaurant,Issued,87
+26,Kensington-Cedar Cottage,Restaurant,Pending,4
+26,Kensington-Cedar Cottage,Theatre,Issued,1
+26,Kensington-Cedar Cottage,Venue,Issued,1
+26,Kerrisdale,Entertainment Facility,Issued,1
+26,Kerrisdale,Liquor Establishment,Issued,1
+26,Kerrisdale,Liquor Establishment,Pending,1
+26,Kerrisdale,Restaurant,Cancelled,2
+26,Kerrisdale,Restaurant,Gone Out of Business,2
+26,Kerrisdale,Restaurant,Inactive,1
+26,Kerrisdale,Restaurant,Issued,25
+26,Killarney,Entertainment Facility,Inactive,1
+26,Killarney,Entertainment Facility,Issued,1
+26,Killarney,Liquor Establishment,Gone Out of Business,1
+26,Killarney,Liquor Establishment,Issued,1
+26,Killarney,Restaurant,Cancelled,2
+26,Killarney,Restaurant,Gone Out of Business,3
+26,Killarney,Restaurant,Inactive,1
+26,Killarney,Restaurant,Issued,28
+26,Killarney,Restaurant,Pending,3
+26,Kitsilano,Hall / Spectator Sports Venue,Issued,2
+26,Kitsilano,Liquor Establishment,Cancelled,1
+26,Kitsilano,Liquor Establishment,Gone Out of Business,2
+26,Kitsilano,Liquor Establishment,Issued,14
+26,Kitsilano,Restaurant,Cancelled,4
+26,Kitsilano,Restaurant,Gone Out of Business,11
+26,Kitsilano,Restaurant,Inactive,9
+26,Kitsilano,Restaurant,Issued,141
+26,Kitsilano,Restaurant,Pending,4
+26,Kitsilano,Theatre,Issued,1
+26,Kitsilano,Venue,Issued,1
+26,Kitsilano,Venue,Pending,1
+26,Marpole,Entertainment Facility,Issued,2
+26,Marpole,Hall / Spectator Sports Venue,Cancelled,1
+26,Marpole,Liquor Establishment,Gone Out of Business,1
+26,Marpole,Liquor Establishment,Issued,3
+26,Marpole,Restaurant,Cancelled,2
+26,Marpole,Restaurant,Gone Out of Business,3
+26,Marpole,Restaurant,Inactive,1
+26,Marpole,Restaurant,Issued,31
+26,Marpole,Restaurant,Pending,1
+26,Marpole,Theatre,Issued,2
+26,Marpole,Venue,Issued,1
+26,Marpole,Venue,Pending,1
+26,Mount Pleasant,Entertainment Facility,Gone Out of Business,1
+26,Mount Pleasant,Entertainment Facility,Inactive,1
+26,Mount Pleasant,Entertainment Facility,Issued,2
+26,Mount Pleasant,Hall / Spectator Sports Venue,Issued,1
+26,Mount Pleasant,Liquor Establishment,Gone Out of Business,2
+26,Mount Pleasant,Liquor Establishment,Inactive,1
+26,Mount Pleasant,Liquor Establishment,Issued,9
+26,Mount Pleasant,Liquor Establishment,Pending,3
+26,Mount Pleasant,Restaurant,Cancelled,3
+26,Mount Pleasant,Restaurant,Gone Out of Business,12
+26,Mount Pleasant,Restaurant,Inactive,8
+26,Mount Pleasant,Restaurant,Issued,128
+26,Mount Pleasant,Restaurant,Pending,9
+26,Mount Pleasant,Theatre,Issued,1
+26,Mount Pleasant,Venue,Issued,1
+26,Oakridge,Entertainment Facility,Issued,2
+26,Oakridge,Liquor Establishment,Issued,1
+26,Oakridge,Liquor Establishment,Pending,1
+26,Oakridge,Restaurant,Gone Out of Business,2
+26,Oakridge,Restaurant,Issued,11
+26,Oakridge,Restaurant,Pending,3
+26,Renfrew-Collingwood,Entertainment Facility,Cancelled,1
+26,Renfrew-Collingwood,Entertainment Facility,Gone Out of Business,1
+26,Renfrew-Collingwood,Entertainment Facility,Issued,3
+26,Renfrew-Collingwood,Hall / Spectator Sports Venue,Inactive,1
+26,Renfrew-Collingwood,Hall / Spectator Sports Venue,Issued,1
+26,Renfrew-Collingwood,Liquor Establishment,Issued,1
+26,Renfrew-Collingwood,Restaurant,Cancelled,1
+26,Renfrew-Collingwood,Restaurant,Gone Out of Business,6
+26,Renfrew-Collingwood,Restaurant,Inactive,4
+26,Renfrew-Collingwood,Restaurant,Issued,64
+26,Renfrew-Collingwood,Restaurant,Pending,2
+26,Riley Park,Hall / Spectator Sports Venue,Issued,3
+26,Riley Park,Liquor Establishment,Issued,5
+26,Riley Park,Restaurant,Gone Out of Business,9
+26,Riley Park,Restaurant,Inactive,5
+26,Riley Park,Restaurant,Issued,81
+26,Riley Park,Restaurant,Pending,3
+26,Riley Park,Theatre,Issued,1
+26,Riley Park,Venue,Issued,2
+26,Shaughnessy,Liquor Establishment,Issued,1
+26,Shaughnessy,Restaurant,Gone Out of Business,2
+26,Shaughnessy,Restaurant,Issued,8
+26,Shaughnessy,Restaurant,Pending,1
+26,South Cambie,Liquor Establishment,Inactive,1
+26,South Cambie,Liquor Establishment,Issued,1
+26,South Cambie,Restaurant,Gone Out of Business,1
+26,South Cambie,Restaurant,Inactive,3
+26,South Cambie,Restaurant,Issued,16
+26,Strathcona,Hall / Spectator Sports Venue,Issued,4
+26,Strathcona,Liquor Establishment,Inactive,3
+26,Strathcona,Liquor Establishment,Issued,11
+26,Strathcona,Liquor Establishment,Pending,1
+26,Strathcona,Restaurant,Gone Out of Business,7
+26,Strathcona,Restaurant,Inactive,2
+26,Strathcona,Restaurant,Issued,59
+26,Strathcona,Restaurant,Pending,3
+26,Strathcona,Theatre,Issued,1
+26,Strathcona,Venue,Issued,2
+26,Sunset,Hall / Spectator Sports Venue,Issued,1
+26,Sunset,Hall / Spectator Sports Venue,Pending,1
+26,Sunset,Liquor Establishment,Issued,1
+26,Sunset,Restaurant,Gone Out of Business,2
+26,Sunset,Restaurant,Inactive,3
+26,Sunset,Restaurant,Issued,40
+26,Sunset,Restaurant,Pending,3
+26,Victoria-Fraserview,Restaurant,Cancelled,1
+26,Victoria-Fraserview,Restaurant,Gone Out of Business,1
+26,Victoria-Fraserview,Restaurant,Inactive,2
+26,Victoria-Fraserview,Restaurant,Issued,20
+26,Victoria-Fraserview,Restaurant,Pending,1
+26,West End,Entertainment Facility,Gone Out of Business,1
+26,West End,Hall / Spectator Sports Venue,Issued,1
+26,West End,Liquor Establishment,Gone Out of Business,1
+26,West End,Liquor Establishment,Inactive,3
+26,West End,Liquor Establishment,Issued,26
+26,West End,Liquor Establishment,Pending,1
+26,West End,Restaurant,Cancelled,7
+26,West End,Restaurant,Gone Out of Business,27
+26,West End,Restaurant,Inactive,25
+26,West End,Restaurant,Issued,213
+26,West End,Restaurant,Pending,9
+26,West End,Venue,Pending,1
+26,West Point Grey,Restaurant,Gone Out of Business,2
+26,West Point Grey,Restaurant,Issued,23
+26,West Point Grey,Restaurant,Pending,1

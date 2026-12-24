@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+# Raw downloads and the row-level build table are never committed.
+data/raw/
+data/build/
+node_modules/
+dist/
+test-results/
+playwright-report/
+.DS_Store
+# npm pack output
+*.tgz

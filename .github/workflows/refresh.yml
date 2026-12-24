@@ -1,0 +1,70 @@
+name: Refresh data
+
+# Once a week: download the sources again, run every check, rebuild the published
+# tables, the findings and the report, and commit them.
+#
+# Keep-last-good: the commit is the last step. If the portal is down, a field has
+# changed, a noise type has stopped receiving requests, the row count has fallen,
+# or any test fails, the job ends red before it and main is untouched. The site
+# keeps serving the last data that passed.
+on:
+  schedule:
+    # Mondays 14:23 UTC, early morning in Vancouver, and not on the hour.
+    - cron: "23 14 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    permissions:
+      contents: write
+    outputs:
+      changed: ${{ steps.commit.outputs.changed }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+      - run: pipx install uv==0.10.9
+      - run: uv sync --locked
+      - name: Download, check, rebuild
+        run: uv run noise-baseline all --refresh
+      # Includes the test that re-runs the analysis from the download and compares it with what was just written.
+      - run: uv run pytest
+      - run: npm ci
+      - run: npm run mcp:check
+      - run: npx playwright install --with-deps chromium
+      - run: npx playwright test --project=chromium
+      - name: Commit if the data changed
+        id: commit
+        run: |
+          git add site/data site/report.html REPORT.md README.md docs/data-dictionary.md
+          if git diff --cached --quiet -- site/data/*.parquet site/data/findings.json; then
+            echo "The published tables are unchanged."
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          through=$(node -p "require('./site/data/manifest.json').data_through")
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+            commit -m "Refresh data through $through"
+          git push
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+
+  # A push made with the workflow's own token does not start other workflows, so deploy from here.
+  deploy:
+    needs: refresh
+    if: needs.refresh.outputs.changed == 'true'
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    uses: ./.github/workflows/pages.yml

@@ -1,0 +1,27 @@
+{
+ "dataset_id": "local-area-boundary",
+ "fields": [
+  {
+   "name": "name",
+   "type": "text"
+  },
+  {
+   "name": "geom",
+   "type": "geo_shape"
+  },
+  {
+   "name": "geo_point_2d",
+   "type": "geo_point_2d"
+  }
+ ],
+ "metas": {
+  "default": {
+   "title": "Local area boundary",
+   "license": "Open Government Licence - Vancouver",
+   "license_url": "https://opendata.vancouver.ca/pages/licence/",
+   "modified": "2023-06-24T12:22:11+00:00",
+   "data_processed": "2023-06-24T12:22:11+00:00",
+   "records_count": 22
+  }
+ }
+}

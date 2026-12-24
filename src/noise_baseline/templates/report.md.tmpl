@@ -1,0 +1,241 @@
+# Noise complaints in Vancouver, {{ first_full_year }} to {{ last_complete_year }}
+
+What the city's 3-1-1 service requests can and cannot say about noise. Data through {{ data_through }}. Every number below is computed by the pipeline from the city's open data and written into this page by `report.py`. None is typed by hand.
+
+This is not a City of Vancouver publication. {{ attribution.0 }} {{ attribution.1 }}
+
+## Summary
+
+A complaint records that someone complained. It does not record a sound. The results below show how far apart those are.
+
+1. **Noise requests doubled between 2016 and 2019 because a door opened.** There were {{ channel.noise_2016 | int }} noise requests in 2016 and {{ channel.noise_2019 | int }} in 2019. Over the same years requests by phone and e-mail fell {{ channel.phone_email_change_2016_2019 | apct }}. The rise arrived by web form and app, which first took noise reports in {{ channel.first_web_month | month }}. Caveat: I cannot tell new complainers from old ones who switched channel.
+2. **The hour on a request is the hour it was filed.** By phone, {{ hours.phone_night_share | pct1 }} of noise requests are opened between 22:00 and 07:00, because the line takes almost nothing then. Online, {{ hours.online_night_share | pct }} are. Before 2017 the data shows almost no noise at night. That is office hours, not quiet.
+3. **Which area looks worst depends on what you divide by.** {{ areas.top_raw.area }} has the most requests. {{ areas.top_rate.area }} has the most per resident, and ranks {{ areas.top_rate.rank_per_other | ordinal }} when noise is compared with everything else reported there. The {{ models.ratio_max_area }} is {{ areas.standout.rank_raw | ordinal }} by count, {{ areas.standout.rank_per_resident | ordinal }} per resident and {{ areas.standout.rank_per_other | ordinal }} against other requests, and has {{ models.ratio_max | f2 }} times the requests expected from its general reporting and its share of apartments (section 8). Caveat: that is still a count of complaints. Nobody measured anything.
+
+## 1. The data
+
+The city publishes every 3-1-1 service request since 2009 as open data: {{ quality.rows | int }} rows on the day I fetched it, under {{ quality.distinct_types }} request types. Each row has a type, a department, a timestamp to the second, a status, a channel and, for most types, a local area.
+
+Two types are about noise. "Noise on Private Property Case" starts in {{ quality.noise_first_month | month }}. "Private Property Construction Noise Case" starts in {{ relabel.construction_first_month | month }}. Together they hold {{ quality.noise_rows | int }} requests. For both, the city withholds the address and coordinates and publishes only the local area, one of 22. I did not download the address columns for any type.
+
+What is not here matters as much. There is no type for traffic, aircraft, sirens or anything else in the street. Animal complaints are one type that covers barking, bites and dogs off leash without saying which. Noise that people report to the police does not pass through 3-1-1. Nothing records what the sound was, how loud, or for how long. Nothing records the outcome beyond a closure reason, and {{ quality.noise_assigned_to_inspector_share | pct }} of noise requests are closed as "Assigned to inspector", which says where the request went and not what was found.
+
+## 2. Volumes
+
+[[figure:yearly]]
+
+{{ table:yearly }}
+
+Noise requests went from {{ headline.noise_first | int }} in {{ first_full_year }} to {{ headline.noise_last | int }} in {{ last_complete_year }}, {{ headline.noise_ratio | f1 }} times as many. All requests grew {{ headline.all_ratio | f1 }} times over the same years. The peak was {{ headline.noise_peak | int }} in {{ headline.noise_peak_year }}.
+
+Read as a measure of noise, that is a city getting much louder. The next two sections are about why it should not be read that way.
+
+## 3. The 2018 jump is a new door
+
+Until mid-2017, a noise complaint could be made by phone or e-mail. The first noise request by web form is in {{ channel.first_web_month | month }}; the first by app, {{ channel.first_app_month | month }}. E-mail all but stops at the same time.
+
+- The general noise type went from {{ channel.general_2017 | int }} requests in 2017 to {{ channel.general_2018 | int }} in 2018, up {{ channel.general_change_2017_2018 | apct }}.
+- Both noise types together went from {{ channel.noise_2016 | int }} in 2016, the last year without online reporting, to {{ channel.noise_2019 | int }} in 2019, up {{ channel.noise_change_2016_2019 | apct }}.
+- Phone and e-mail went the other way: {{ channel.phone_email_2016 | int }} in 2016, {{ channel.phone_email_2019 | int }} in 2019, down {{ channel.phone_email_change_2016_2019 | apct }}.
+- By 2019, {{ channel.online_share_2019 | pct }} of noise requests came in online.
+- All 3-1-1 requests grew {{ channel.all_requests_change_2016_2019 | apct }} over those three years.
+
+In this data the phone line opens requests from 07:00 to 22:00 and almost never outside those hours. A web form does not close. In 2016, {{ channel.night_2016 | int }} noise requests were opened between 22:00 and 07:00. In 2019, {{ channel.night_2019 | int }} were. Those night requests alone are {{ channel.night_share_of_rise | pct }} of the rise from 2016 to 2019. Almost none of them could have been made before.
+
+**What I can say.** The rise coincides with a new channel, happened entirely in that channel, and {{ channel.night_share_of_rise | pct }} of it is requests filed at hours when no channel existed before.
+
+**What I cannot say.** That noise did not also rise. The data has no way to show it either way. I also cannot say how many online complainers would have phoned the next morning if the form had not existed.
+
+**The check that could have overturned this.** If phone and e-mail requests had also risen from 2016 to 2019, the new channel would not be enough to explain the jump. They fell {{ channel.phone_email_change_2016_2019 | apct }}.
+
+## 4. Two types, split and half merged
+
+[[figure:types]]
+
+The construction type was carved out of the general type in {{ relabel.construction_first_month | month }}. On the phone line, where nothing else changed, general noise requests in June to August fell from {{ relabel.general_phone_summer_2016 | int }} in 2016 to {{ relabel.general_phone_summer_2017 | int }} in 2017, down {{ relabel.general_phone_summer_change | apct }}. Add the {{ relabel.construction_phone_summer_2017 | int }} filed under the new type and the fall is {{ relabel.both_phone_summer_change | apct }}.
+
+In May 2024 it went the other way. Online requests under the construction type went from {{ relabel.construction_online_apr_2024 }} in April to {{ relabel.construction_online_may_2024 }} in May and stayed there. Phone requests under it carried on ({{ relabel.construction_phone_apr_2024 }}, then {{ relabel.construction_phone_may_2024 }}). The city's data does not say why. It looks like the online form stopped offering the type.
+
+Two headlines are available from 2024 and both are wrong:
+
+- "Construction noise complaints fell {{ relabel.construction_change | apct }}" ({{ relabel.construction_2023 | int }} to {{ relabel.construction_2024 | int }}).
+- "Noise complaints rose {{ relabel.general_change | apct }}" ({{ relabel.general_2023 | int }} to {{ relabel.general_2024 | int }}, the general type).
+
+Together the two types fell {{ relabel.noise_change | apct }}, from {{ relabel.noise_2023 | int }} to {{ relabel.noise_2024 | int }}.
+
+**The check that could have overturned this.** If the online requests had simply moved from one type to the other, the two types together would be flat from May to December. They are not quite: {{ relabel.both_online_may_dec_2023 | int }} online requests in those months of 2023, {{ relabel.both_online_may_dec_2024 | int }} in 2024, down {{ relabel.both_online_may_dec_change | apct }}. The construction type lost {{ relabel.construction_online_lost | int }} online requests and the general type gained {{ relabel.general_online_gained | int }}. So {{ relabel.relabelled_share | pct }} of the drop is relabelling that I can see, and the rest is either a real fall or requests that went somewhere I cannot follow. I do not know which.
+
+For this reason everything below, the explorer and the published files use the two types added together. It is the only noise series that means the same thing from one year to the next, and it cannot separate construction from other noise.
+
+## 5. The hour is when it was filed
+
+[[figure:hours]]
+
+From {{ hours.window.0 }} to {{ hours.window.1 }}, phone requests about noise peak at {{ hours.phone_peak_hour | hour }} and {{ hours.phone_night_share | pct1 }} of them are opened between 22:00 and 07:00. Online requests peak at {{ hours.online_peak_hour | hour }}, and {{ hours.online_night_share | pct }} are opened at night.
+
+From {{ hours.early_window.0 }} to {{ hours.early_window.1 }}, before online reporting, {{ hours.early_night_requests }} of {{ hours.early_requests | int }} noise requests were opened at night: {{ hours.night_share_early | pct1 }}. Since {{ hours.window.0 }} it is {{ hours.night_share_late | pct }}.
+
+A chart of noise complaints by hour for the phone years shows a city that is silent at night and loudest at {{ hours.phone_peak_hour | hour }}. It is a chart of when the call centre is open.
+
+The online hours are closer to the event, but they are still filing times. Someone kept awake at 02:00 may file at 02:00, at 08:00, or not at all. The explorer therefore offers four parts of the day and not exact hours by area, labels every hour chart as time of filing, and keeps the phone years and the online years apart.
+
+**The check that could have overturned this.** If the phone line took requests at night, the night gap would be about behaviour and not opening hours. Across every request type since 2018, the phone channel is busy only from {{ hours.phone_first_busy_hour | hour }} to {{ hours.phone_last_busy_hour | hourend }}.
+
+## 6. Season and weekday
+
+From {{ seasons.window.0 }} to {{ seasons.window.1 }}, {{ seasons.peak_month }} has {{ seasons.peak_to_trough | f1 }} times the daily rate of {{ seasons.trough_month }}. Saturdays and Sundays hold {{ seasons.weekend_share | pct }} of requests, against {{ seasons.weekend_share_if_even | pct }} if every day were equal.
+
+{{ table:months }}
+
+Summer is when windows are open and people are outside, which raises both the sound and the number of people placed to hear it. The data cannot split the two.
+
+In 2020 noise requests rose {{ seasons.noise_change_2019_2020 | apct }} on 2019, while all requests rose {{ seasons.all_change_2019_2020 | apct }}. One reading is that more people were at home to hear the same things. That would be a change in exposure, and in this data it looks exactly like a change in noise.
+
+## 7. Areas: three denominators
+
+{{ table:areas }}
+
+Counts are for {{ areas.window.0 }} to {{ areas.window.1 }}. Population is from the 2021 Census. "Other requests" is every 3-1-1 request that is not in one of the categories this project tracks.
+
+Raw counts mostly rank areas by size. {{ areas.top_raw.area }} is first with {{ areas.top_raw.noise | int }} requests and has {{ areas.top_raw.population | int }} residents, against {{ areas.median_population | int }} for the median area. {{ areas.faller.area }} is {{ areas.faller.rank_raw | ordinal }} by count and {{ areas.faller.rank_per_resident | ordinal }} per resident.
+
+Per resident, {{ areas.top_rate.area }} is first at {{ areas.top_rate.per_1000_residents | f1 }} requests per 1,000 residents a year, against {{ areas.city_per_1000_residents | f1 }} for the city. But {{ areas.top_other.area }} also files {{ areas.top_other.other_per_1000_residents | int }} other requests per 1,000 residents a year, the most of any area, against {{ areas.city_other_per_1000_residents | int }} for the city. Measured against everything else that gets reported there, its noise requests rank {{ areas.top_rate.rank_per_other | ordinal }}. A naive per-capita map would call it the noisiest place in the city.
+
+Per-capita rates are still a flawed denominator for complaints, for reasons that do not go away:
+
+- The location is where the noise was said to come from, not where the complainer lives. Near a boundary these are different areas.
+- Residents are not the only people who make or hear noise. Downtown has far more people in it by day and in the evening than live there, and the census counts only the second group.
+- One household can file many requests. The data has no complainant identifier, rightly, so ten requests may be ten households or one.
+- The population is from 2021 and the requests run to {{ last_complete_year }}.
+- Willingness to complain differs: by tenure, language, trust in the city, knowing the form exists, and whether the neighbour is also the landlord. None of that is noise.
+
+Dividing by other requests is not a fix either. It assumes an area's use of 3-1-1 for potholes and missed collections reflects its residents' readiness to report noise. That is doubtful where many requests are about street conditions that anyone passing can report. {{ areas.top_other.area }} files the most other requests per resident of any area, and I cannot tell how many come from residents. The two rankings agree only loosely (rank correlation {{ areas.rank_correlation_resident_vs_other | f2 }}). I show both because neither is right.
+
+{{ areas.noise_without_area | int }} noise requests in these years ({{ areas.noise_without_area_share | pct1 }}) have no local area and are in none of the rows.
+
+## 8. Models
+
+The question: how much of the difference between areas in noise requests per resident goes away once two things that are not noise are taken into account?
+
+**Setup.** One row per area and year, {{ models.window.0 }} to {{ models.window.1 }}: {{ models.areas }} areas, {{ models.years }} years, {{ models.observations }} rows. I start in {{ models.window.0 }} because it is the first full year with online reporting. The outcome is the count of noise requests (both types). The model is a negative binomial regression with the log of 2021 population as an offset, a separate intercept for each year, and standard errors clustered by area.
+
+**Result.** Two covariates:
+
+| Covariate | Rate ratio | 95% interval |
+| --- | --- | --- |
+| {{ models.main.log_other_rate.label }} | {{ models.main.log_other_rate.irr | f2 }} | {{ models.main.log_other_rate.low | f2 }} to {{ models.main.log_other_rate.high | f2 }} |
+| {{ models.main.apartment_10.label }} | {{ models.main.apartment_10.irr | f2 }} | {{ models.main.apartment_10.low | f2 }} to {{ models.main.apartment_10.high | f2 }} |
+
+An area whose residents file twice as many other requests has about {{ models.main.log_other_rate.irr | ratio_pct }} more noise requests per resident. Ten more points of dwellings in apartment buildings goes with about {{ models.main.apartment_10.irr | ratio_pct }} more. The unexplained spread between areas (the dispersion parameter) falls by {{ models.explained_proxy | pct }} with the first covariate alone and by {{ models.explained_main | pct }} with both.
+
+Raw rates are strongly clustered on the map (Moran's I {{ models.moran_raw_rate.i | f2 }}, permutation p {{ models.moran_raw_rate.p | p }}). The residuals of this model are not (I {{ models.moran_residual.i | f2 }}, p {{ models.moran_residual.p | p }}). With 22 areas that test has little power, so "no clustering detected" is all it says.
+
+{{ table:ratios }}
+
+After both adjustments the {{ models.ratio_max_area }} still has {{ models.ratio_max | f2 }} times the requests the model expects. Every other area is between {{ models.ratio_min | f2 }} and {{ models.ratio_second | f2 }}.
+
+**What this does not show.** That apartments are noisier. One reading is that people in apartment buildings share walls, floors and courtyards, so more sound reaches more people. Another is that they differ in how ready they are to report. The coefficient is all of that at once.
+
+**A model I tried that tells you nothing, and why.** Adding the share of renters, licensed restaurants, bars and venues per resident, and new-building and demolition permits per dwelling:
+
+{{ table:full_model }}
+
+Only the general-reporting term keeps an interval that excludes 1. Across 22 areas the share of apartments moves together with the share of renters (correlation {{ models.correlation_apartment_renter | f2 }}), with venues per resident ({{ models.correlation_apartment_hospitality | f2 }}) and against heavy permits per dwelling ({{ models.correlation_apartment_heavy_permits | f2 }}). Dense areas rent, have the bars and are not where houses get torn down. The data cannot say which of these goes with noise complaints, and anyone who reports "venues predict complaints" or "renters complain more" from area-level data like this has picked one name for a bundle.
+
+**Construction permits, within areas.** A fairer test of a proxy holds the area fixed: in years when an area has more new-building and demolition permits, does it have more noise requests? With area and year intercepts (Poisson, clustered errors), a doubling of those permits goes with a rate ratio of {{ models.within_permits.irr | f2 }} ({{ models.within_permits.low | f2 }} to {{ models.within_permits.high | f2 }}). For the construction noise type alone, {{ models.construction_window.0 }} to {{ models.construction_window.1 }} while that type was stable, it is {{ models.within_permits_construction.irr | f2 }} ({{ models.within_permits_construction.low | f2 }} to {{ models.within_permits_construction.high | f2 }}). No association that I can detect. That is weak evidence of absence: a permit's issue year is not the year of the digging, a count of permits ignores their size, and a local area is far bigger than the reach of a jackhammer.
+
+**Robustness of the two-covariate model.**
+
+| Check | Other requests, per doubling | Apartments, per 10 points |
+| --- | --- | --- |
+| As reported | {{ models.main.log_other_rate.irr | f2 }} ({{ models.main.log_other_rate.low | f2 }} to {{ models.main.log_other_rate.high | f2 }}) | {{ models.main.apartment_10.irr | f2 }} ({{ models.main.apartment_10.low | f2 }} to {{ models.main.apartment_10.high | f2 }}) |
+| Poisson instead of negative binomial | {{ models.robust_poisson.log_other_rate.irr | f2 }} ({{ models.robust_poisson.log_other_rate.low | f2 }} to {{ models.robust_poisson.log_other_rate.high | f2 }}) | {{ models.robust_poisson.apartment_10.irr | f2 }} ({{ models.robust_poisson.apartment_10.low | f2 }} to {{ models.robust_poisson.apartment_10.high | f2 }}) |
+| Occupied dwellings as the exposure | {{ models.robust_dwellings.log_other_rate.irr | f2 }} ({{ models.robust_dwellings.log_other_rate.low | f2 }} to {{ models.robust_dwellings.log_other_rate.high | f2 }}) | {{ models.robust_dwellings.apartment_10.irr | f2 }} ({{ models.robust_dwellings.apartment_10.low | f2 }} to {{ models.robust_dwellings.apartment_10.high | f2 }}) |
+| Last three complete years only | {{ models.robust_recent.log_other_rate.irr | f2 }} ({{ models.robust_recent.log_other_rate.low | f2 }} to {{ models.robust_recent.log_other_rate.high | f2 }}) | {{ models.robust_recent.apartment_10.irr | f2 }} ({{ models.robust_recent.apartment_10.low | f2 }} to {{ models.robust_recent.apartment_10.high | f2 }}) |
+| Leaving out one area at a time, range of estimates | {{ models.robust_leave_one_out.log_other_rate.min | f2 }} to {{ models.robust_leave_one_out.log_other_rate.max | f2 }} | {{ models.robust_leave_one_out.apartment_10.min | f2 }} to {{ models.robust_leave_one_out.apartment_10.max | f2 }} |
+
+The apartment estimate is lowest without the {{ models.robust_leave_one_out.apartment_10.min_without }} and never reaches 1.
+
+**Modelling choices, all of them.**
+
+- Outcome: both noise types added, because neither is stable alone (section 4).
+- Window: {{ models.window.0 }} to {{ models.window.1 }}, so that the channel mix is roughly constant. The current, partial year is left out.
+- Negative binomial, not Poisson: the counts are far more spread out than Poisson allows (dispersion {{ models.alpha_null | f2 }} with year intercepts only). Dispersion is estimated by maximum likelihood, then held fixed for the clustered errors.
+- Offset: log of 2021 population, fixed over the window. It is stale by the end.
+- Year intercepts absorb anything city-wide: the pandemic, form changes, growth in 3-1-1 use.
+- Errors clustered by area, because an area's years are not independent. With 22 clusters these intervals are somewhat too narrow. I report them and do not lean on the second decimal.
+- Logged covariates are reported per doubling. Shares are reported per 10 percentage points.
+- "Other requests" excludes every category this project tracks, so noise is not on both sides.
+- Census figures are sums over dissemination areas assigned to the local area that holds most of their land. {{ census.das_split }} of {{ census.das_assigned | int }} straddle a boundary, with {{ census.population_in_split_das | int }} residents. The 22 areas sum to {{ census.population_built | int }}, against {{ census.population_published | int }} published for the city and Musqueam 2 ({{ census.difference_share | spct2 }}).
+- Licensed premises are counted per area from one licence year. No business is named or located.
+- Moran's I uses shared borders, row-standardised, with {{ models.moran_raw_rate.permutations | int }} permutations and a fixed seed.
+- No causal claim is made anywhere. The data are 22 areas observed, not assigned.
+
+## 9. Changes in the data itself
+
+These explain more of the "trends" than anything in the city does.
+
+| When | What changed | What it does to a naive reading |
+| --- | --- | --- |
+| {{ quality.noise_first_month | month }} | The general noise type begins. The request data starts in 2009. | {{ first_full_year }} is the first full year. Earlier noise complaints are not in the data. |
+| {{ quality.first_year_app_any_type }} to 2016 | The app starts taking some request types, not noise. | All requests grow faster than noise requests. |
+| {{ relabel.construction_first_month | month }} | Construction noise gets its own type. | The general type falls {{ relabel.general_phone_summer_change | apct }} on the phone line, summer on summer. |
+| {{ channel.first_web_month | month }} | Noise can be reported by web form and app. E-mail stops. | Requests go from {{ channel.noise_2016 | int }} in 2016 to {{ channel.noise_2019 | int }} in 2019. Night requests appear. |
+| 2020 to 2022 | Many noise requests have no local area: {{ quality.noise_no_area_worst_share | pct }} in {{ quality.noise_no_area_worst_year }}. | Every area's count is too low in those years, by an unknown and probably uneven amount. |
+| August 2022 | The city replaces its case system. {{ quality.types_started_at_or_after_upgrade }} types first appear on or after the day, {{ quality.types_ended_before_upgrade }} had ended before it. | "Other requests" is not the same basket before and after. |
+| May 2024 | Online reports stop arriving under the construction type. | One type falls {{ relabel.construction_change | apct }}, the other rises {{ relabel.general_change | apct }}. |
+
+Other things I checked:
+
+- **Missing area.** {{ quality.noise_without_area | int }} noise requests have no local area. In {{ last_complete_year }} it is {{ quality.noise_no_area_latest_share | pct1 }}. Across all request types {{ quality.all_without_area_share | pct }} have none, mostly types that are not about a place.
+- **Duplicates.** {{ quality.identical_rows }} rows are identical to another row in every column I downloaded, {{ quality.noise_identical_rows }} of them noise. Without an identifier I cannot tell a duplicate from two requests in the same second. I kept them.
+- **Repeat requests.** Several requests about one source are several rows. There is no way to group them, and there should not be.
+- **Retired types.** {{ quality.types_zz_old }} types are marked "ZZ OLD" by the city.
+- **Time zone.** Timestamps are published in UTC. I convert to Vancouver time before taking the hour, the day or the year.
+
+## 10. What a crowd-measured map could add, and what it could not
+
+Adam's [noise-log](https://github.com/ACHultman/noise-log) is an app for logging noise on your own phone. It has a designed, unbuilt option to share reduced records to a common map ([design note](https://github.com/ACHultman/noise-log/blob/main/docs/crowd-map.md)). This report is the baseline that map would be compared with.
+
+What a crowd map could add that this data cannot:
+
+- **What the sound was.** A category chosen by the person who heard it, and a spectrum shape. 3-1-1 has two types.
+- **When it happened.** The hour of the sound, not the hour of the paperwork.
+- **How long, and how much above quiet.** A duration bucket and a level relative to that phone's own baseline. 3-1-1 has nothing.
+- **Noise nobody complains about.** Traffic, aircraft, the street. There is no form for those, so there is no row.
+- **Disturbance below the threshold of complaining.** Most people who are bothered never file.
+
+What this data has that a crowd map would not:
+
+- **Coverage that does not depend on recruitment.** Every area, every year since {{ first_full_year }}, {{ headline.noise_last | int }} requests a year. A pilot will have far fewer people than that.
+- **A known process.** For all its faults, the route a complaint takes is documented and stable for years at a time.
+- **Enough volume for the small-count rule.** See the table below.
+
+What neither has: a measurement. Phone levels are relative to each phone. Both are records of people being bothered. Both are biased towards those who know the tool exists.
+
+## 11. How the pilot should be evaluated against this baseline
+
+Written before any pilot data exists, so that the test cannot be fitted to the result.
+
+**The grain.** Compare by local area and by part of day, pooled over the whole pilot. Not by month, not by hour. In {{ pilot.window.0 }} to {{ pilot.window.1 }} the median area had {{ pilot.median_per_area_month | int }} noise requests in a month, and {{ pilot.area_months_below_min_cell_share | pct }} of area-months had fewer than {{ min_cell }}. By area and hour of the week, only {{ pilot.hour_of_week_cells_at_min_cell_share | pct }} of cells reach {{ min_cell }} over three years. The baseline cannot support a finer comparison, and a pilot with fewer people than the city has complainers cannot either.
+
+**Questions, each with what would count as an answer.**
+
+1. *Does the pilot see the same places?* Rank correlation between pilot records per contributor-week and 3-1-1 noise requests per resident, across areas with at least five contributors. A high value is not success: it may only mean both are measuring who complains. Report it with the number of areas it rests on.
+2. *Does it see different hours?* Share of pilot records at night against the {{ hours.online_night_share | pct }} of online 3-1-1 requests opened at night. A lower night share in the pilot would suggest people file complaints when woken and log at other times. A higher one would suggest the complaint record misses night noise. Either is worth knowing.
+3. *Does it see sources 3-1-1 has no form for?* Share of pilot records in categories with no 3-1-1 type (traffic, aircraft, street). This is the clearest thing the pilot can add. If it is small, the map is a slower copy of 3-1-1.
+4. *Is it the same people?* Ask contributors, once, whether they have filed a 3-1-1 noise request in the past year. If most have, the pilot samples the same population and inherits its biases.
+5. *Does the season look the same?* Only if the pilot runs across a summer. The baseline's {{ seasons.peak_month }} rate is {{ seasons.peak_to_trough | f1 }} times its {{ seasons.trough_month }} rate.
+
+**What would count against the pilot.** Fewer than five contributors in most areas. Records concentrated in a handful of people. No category that 3-1-1 lacks. Any of these means the map cannot say more than this report does.
+
+**What must not be done with either.** No ranking of areas presented as a ranking of noise. No comparison of decibels across phones. No cell shown below its minimum: {{ min_cell }} requests here, five contributors there. No join of the two datasets below the local area.
+
+## Reproduce
+
+```
+uv sync
+uv run noise-baseline all
+```
+
+That downloads the sources (cached in `data/raw/`), checks them, and rewrites the published tables, the findings, this report and the site data. The published tables alone are enough to re-draw every chart; the models need the download. Sources, licences and checksums are in `site/data/manifest.json`. Column meanings are in `docs/data-dictionary.md`.

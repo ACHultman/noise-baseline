@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Report: noise complaints in Vancouver | noise-baseline</title>
+<meta name="description" content="What Vancouver's 3-1-1 service requests can and cannot say about noise. A reproducible analysis of the city's open data.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the report</a>
+<header class="site">
+  <p class="brand">noise-baseline</p>
+  <nav aria-label="Pages"><a href="./">Explorer</a> <a href="report.html" aria-current="page">Report</a> <a href="https://github.com/ACHultman/noise-baseline">Source</a></nav>
+  <p class="notice">Not a City of Vancouver service. Complaints, not measurements. Data through 2026-12-23.</p>
+</header>
+<main id="main" class="report">
+<h1>Noise complaints in Vancouver, 2011 to 2025</h1>
+<p>What the city's 3-1-1 service requests can and cannot say about noise. Data through 2026-12-23. Every number below is computed by the pipeline from the city's open data and written into this page by <code>report.py</code>. None is typed by hand.</p>
+<p>This is not a City of Vancouver publication. Contains information licensed under the Open Government Licence – Vancouver. Adapted from Statistics Canada, Census Profile, 2021 Census of Population, and 2021 Census cartographic boundary files. This does not constitute an endorsement by Statistics Canada of this product.</p>
+<h2>Summary</h2>
+<p>A complaint records that someone complained. It does not record a sound. The results below show how far apart those are.</p>
+<ol>
+<li><strong>Noise requests doubled between 2016 and 2019 because a door opened.</strong> There were 2,628 noise requests in 2016 and 5,296 in 2019. Over the same years requests by phone and e-mail fell 36%. The rise arrived by web form and app, which first took noise reports in July 2017. Caveat: I cannot tell new complainers from old ones who switched channel.</li>
+<li><strong>The hour on a request is the hour it was filed.</strong> By phone, 0.8% of noise requests are opened between 22:00 and 07:00, because the line takes almost nothing then. Online, 37% are. Before 2017 the data shows almost no noise at night. That is office hours, not quiet.</li>
+<li><strong>Which area looks worst depends on what you divide by.</strong> Downtown has the most requests. Strathcona has the most per resident, and ranks 8th when noise is compared with everything else reported there. The West End is 2nd by count, 2nd per resident and 1st against other requests, and has 1.47 times the requests expected from its general reporting and its share of apartments (section 8). Caveat: that is still a count of complaints. Nobody measured anything.</li>
+</ol>
+<h2>1. The data</h2>
+<p>The city publishes every 3-1-1 service request since 2009 as open data: 3,440,223 rows on the day I fetched it, under 315 request types. Each row has a type, a department, a timestamp to the second, a status, a channel and, for most types, a local area.</p>
+<p>Two types are about noise. &quot;Noise on Private Property Case&quot; starts in July 2010. &quot;Private Property Construction Noise Case&quot; starts in October 2016. Together they hold 69,731 requests. For both, the city withholds the address and coordinates and publishes only the local area, one of 22. I did not download the address columns for any type.</p>
+<p>What is not here matters as much. There is no type for traffic, aircraft, sirens or anything else in the street. Animal complaints are one type that covers barking, bites and dogs off leash without saying which. Noise that people report to the police does not pass through 3-1-1. Nothing records what the sound was, how loud, or for how long. Nothing records the outcome beyond a closure reason, and 77% of noise requests are closed as &quot;Assigned to inspector&quot;, which says where the request went and not what was found.</p>
+<h2>2. Volumes</h2>
+<figure class="viz-root"><svg viewBox="0 0 720 300" role="img" aria-label="Noise requests per year by channel"><line class="grid" x1="52" x2="590" y1="266.0" y2="266.0"/><text class="tick" x="44" y="270.0" text-anchor="end">0</text><line class="grid" x1="52" x2="590" y1="203.5" y2="203.5"/><text class="tick" x="44" y="207.5" text-anchor="end">2,500</text><line class="grid" x1="52" x2="590" y1="141.0" y2="141.0"/><text class="tick" x="44" y="145.0" text-anchor="end">5,000</text><line class="grid" x1="52" x2="590" y1="78.5" y2="78.5"/><text class="tick" x="44" y="82.5" text-anchor="end">7,500</text><line class="grid" x1="52" x2="590" y1="16.0" y2="16.0"/><text class="tick" x="44" y="20.0" text-anchor="end">10,000</text><line class="axis" x1="52" x2="590" y1="266" y2="266"/><text class="tick" x="52.0" y="284" text-anchor="middle">2011</text><text class="tick" x="128.9" y="284" text-anchor="middle">2013</text><text class="tick" x="205.7" y="284" text-anchor="middle">2015</text><text class="tick" x="282.6" y="284" text-anchor="middle">2017</text><text class="tick" x="359.4" y="284" text-anchor="middle">2019</text><text class="tick" x="436.3" y="284" text-anchor="middle">2021</text><text class="tick" x="513.1" y="284" text-anchor="middle">2023</text><text class="tick" x="590.0" y="284" text-anchor="middle">2025</text><polyline class="line s1" points="52.0,266.0 90.4,266.0 128.9,266.0 167.3,266.0 205.7,266.0 244.1,266.0 282.6,242.6 321.0,182.3 359.4,175.8 397.9,144.4 436.3,139.7 474.7,143.8 513.1,134.5 551.6,146.9 590.0,144.8"/><circle class="dot s1" cx="590.0" cy="144.8" r="4"/><text class="label" x="600" y="148.8">Online</text><polyline class="line s2" points="52.0,233.7 90.4,231.0 128.9,217.1 167.3,213.6 205.7,209.3 244.1,200.6 282.6,200.6 321.0,219.4 359.4,224.2 397.9,223.0 436.3,234.4 474.7,233.0 513.1,232.7 551.6,235.0 590.0,241.0"/><circle class="dot s2" cx="590.0" cy="241.0" r="4"/><text class="label" x="600" y="245.0">Phone or e-mail</text><polyline class="line s3" points="52.0,233.7 90.4,231.0 128.9,217.1 167.3,213.6 205.7,209.3 244.1,200.3 282.6,177.1 321.0,135.3 359.4,133.6 397.9,100.2 436.3,107.4 474.7,109.8 513.1,100.8 551.6,115.5 590.0,119.6"/><circle class="dot s3" cx="590.0" cy="119.6" r="4"/><text class="label" x="600" y="123.6">All channels</text></svg><figcaption>Noise requests per year by how they arrived, 2011 to 2025. Phone and e-mail requests peak in 2016 and 2017 at 2,616 a year and then fall. Online requests start in 2017 and reach 3,610 by 2019. The total follows the online line. The numbers are in the table below.</figcaption></figure>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Noise requests by year, by type and channel"><table><caption>Noise requests by year, by type and channel</caption><thead><tr><th scope="col">Year</th><th scope="col">General type</th><th scope="col">Construction type</th><th scope="col">Both</th><th scope="col">By phone or e-mail</th><th scope="col">Online</th><th scope="col">Opened at night</th><th scope="col">All 3-1-1 requests</th></tr></thead><tbody><tr><th scope="row">2011</th><td>1,293</td><td>0</td><td>1,293</td><td>1,291</td><td>0</td><td>fewer than 10 requests</td><td>96,231</td></tr><tr><th scope="row">2012</th><td>1,401</td><td>0</td><td>1,401</td><td>1,401</td><td>0</td><td>fewer than 10 requests</td><td>106,981</td></tr><tr><th scope="row">2013</th><td>1,955</td><td>0</td><td>1,955</td><td>1,955</td><td>0</td><td>fewer than 10 requests</td><td>140,819</td></tr><tr><th scope="row">2014</th><td>2,098</td><td>0</td><td>2,098</td><td>2,098</td><td>0</td><td>fewer than 10 requests</td><td>137,303</td></tr><tr><th scope="row">2015</th><td>2,269</td><td>0</td><td>2,269</td><td>2,267</td><td>0</td><td>fewer than 10 requests</td><td>160,749</td></tr><tr><th scope="row">2016</th><td>2,482</td><td>146</td><td>2,628</td><td>2,616</td><td>0</td><td>fewer than 10 requests</td><td>189,526</td></tr><tr><th scope="row">2017</th><td>2,423</td><td>1,135</td><td>3,558</td><td>2,616</td><td>935</td><td>11%</td><td>203,087</td></tr><tr><th scope="row">2018</th><td>4,144</td><td>1,085</td><td>5,229</td><td>1,864</td><td>3,348</td><td>22%</td><td>204,156</td></tr><tr><th scope="row">2019</th><td>3,855</td><td>1,441</td><td>5,296</td><td>1,673</td><td>3,610</td><td>26%</td><td>214,972</td></tr><tr><th scope="row">2020</th><td>4,640</td><td>1,991</td><td>6,631</td><td>1,720</td><td>4,866</td><td>25%</td><td>247,451</td></tr><tr><th scope="row">2021</th><td>4,947</td><td>1,397</td><td>6,344</td><td>1,265</td><td>5,052</td><td>33%</td><td>253,010</td></tr><tr><th scope="row">2022</th><td>4,702</td><td>1,545</td><td>6,247</td><td>1,318</td><td>4,890</td><td>32%</td><td>283,839</td></tr><tr><th scope="row">2023</th><td>4,651</td><td>1,956</td><td>6,607</td><td>1,334</td><td>5,260</td><td>30%</td><td>267,128</td></tr><tr><th scope="row">2024</th><td>5,143</td><td>876</td><td>6,019</td><td>1,242</td><td>4,764</td><td>28%</td><td>271,017</td></tr><tr><th scope="row">2025</th><td>5,302</td><td>554</td><td>5,856</td><td>1,001</td><td>4,849</td><td>27%</td><td>272,565</td></tr><tr><th scope="row">2026 (to 2026-12-23)</th><td>5,029</td><td>641</td><td>5,670</td><td>1,071</td><td>4,594</td><td>29%</td><td>262,583</td></tr></tbody></table></div>
+<p>Noise requests went from 1,293 in 2011 to 5,856 in 2025, 4.5 times as many. All requests grew 2.8 times over the same years. The peak was 6,631 in 2020.</p>
+<p>Read as a measure of noise, that is a city getting much louder. The next two sections are about why it should not be read that way.</p>
+<h2>3. The 2018 jump is a new door</h2>
+<p>Until mid-2017, a noise complaint could be made by phone or e-mail. The first noise request by web form is in July 2017; the first by app, July 2017. E-mail all but stops at the same time.</p>
+<ul>
+<li>The general noise type went from 2,423 requests in 2017 to 4,144 in 2018, up 71%.</li>
+<li>Both noise types together went from 2,628 in 2016, the last year without online reporting, to 5,296 in 2019, up 102%.</li>
+<li>Phone and e-mail went the other way: 2,616 in 2016, 1,673 in 2019, down 36%.</li>
+<li>By 2019, 68% of noise requests came in online.</li>
+<li>All 3-1-1 requests grew 13% over those three years.</li>
+</ul>
+<p>In this data the phone line opens requests from 07:00 to 22:00 and almost never outside those hours. A web form does not close. In 2016, fewer than 10 noise requests were opened between 22:00 and 07:00. In 2019, 1,387 were. Those night requests alone are 52% of the rise from 2016 to 2019. Almost none of them could have been made before.</p>
+<p><strong>What I can say.</strong> The rise coincides with a new channel, happened entirely in that channel, and 52% of it is requests filed at hours when no channel existed before.</p>
+<p><strong>What I cannot say.</strong> That noise did not also rise. The data has no way to show it either way. I also cannot say how many online complainers would have phoned the next morning if the form had not existed.</p>
+<p><strong>The check that could have overturned this.</strong> If phone and e-mail requests had also risen from 2016 to 2019, the new channel would not be enough to explain the jump. They fell 36%.</p>
+<h2>4. Two types, split and half merged</h2>
+<figure class="viz-root"><svg viewBox="0 0 720 300" role="img" aria-label="Noise requests per month by type, 2023 and 2024"><line class="grid" x1="52" x2="590" y1="266.0" y2="266.0"/><text class="tick" x="44" y="270.0" text-anchor="end">0</text><line class="grid" x1="52" x2="590" y1="203.5" y2="203.5"/><text class="tick" x="44" y="207.5" text-anchor="end">250</text><line class="grid" x1="52" x2="590" y1="141.0" y2="141.0"/><text class="tick" x="44" y="145.0" text-anchor="end">500</text><line class="grid" x1="52" x2="590" y1="78.5" y2="78.5"/><text class="tick" x="44" y="82.5" text-anchor="end">750</text><line class="grid" x1="52" x2="590" y1="16.0" y2="16.0"/><text class="tick" x="44" y="20.0" text-anchor="end">1,000</text><line class="axis" x1="52" x2="590" y1="266" y2="266"/><text class="tick" x="52.0" y="284" text-anchor="middle">Jan 2023</text><text class="tick" x="122.2" y="284" text-anchor="middle">Apr 2023</text><text class="tick" x="192.3" y="284" text-anchor="middle">Jul 2023</text><text class="tick" x="262.5" y="284" text-anchor="middle">Oct 2023</text><text class="tick" x="332.7" y="284" text-anchor="middle">Jan 2024</text><text class="tick" x="402.9" y="284" text-anchor="middle">Apr 2024</text><text class="tick" x="473.0" y="284" text-anchor="middle">Jul 2024</text><text class="tick" x="543.2" y="284" text-anchor="middle">Oct 2024</text><polyline class="line s1" points="52.0,214.5 75.4,217.5 98.8,201.0 122.2,197.2 145.6,125.5 169.0,123.0 192.3,106.5 215.7,121.3 239.1,145.0 262.5,177.2 285.9,189.3 309.3,211.2 332.7,208.0 356.1,212.8 379.5,190.5 402.9,198.0 426.3,134.5 449.7,117.5 473.0,79.8 496.4,89.0 519.8,139.5 543.2,156.5 566.6,186.2 590.0,194.0"/><circle class="dot s1" cx="590.0" cy="194.0" r="4"/><text class="label" x="600" y="199.2">General type</text><polyline class="line s2" points="52.0,240.2 75.4,244.8 98.8,234.0 122.2,223.2 145.6,205.2 169.0,219.0 192.3,209.5 215.7,219.5 239.1,220.5 262.5,226.5 285.9,228.0 309.3,232.5 332.7,242.0 356.1,233.5 379.5,233.8 402.9,234.2 426.3,255.2 449.7,256.5 473.0,249.8 496.4,252.2 519.8,252.0 543.2,256.0 566.6,254.5 590.0,253.2"/><circle class="dot s2" cx="590.0" cy="253.2" r="4"/><text class="label" x="600" y="257.2">Construction type</text><polyline class="line s3" points="52.0,188.8 75.4,196.2 98.8,169.0 122.2,154.5 145.6,64.7 169.0,76.0 192.3,50.0 215.7,74.8 239.1,99.5 262.5,137.8 285.9,151.2 309.3,177.8 332.7,184.0 356.1,180.2 379.5,158.2 402.9,166.2 426.3,123.8 449.7,108.0 473.0,63.5 496.4,75.2 519.8,125.5 543.2,146.5 566.6,174.8 590.0,181.2"/><circle class="dot s3" cx="590.0" cy="181.2" r="4"/><text class="label" x="600" y="185.2">Both</text></svg><figcaption>Noise requests per month under each type, January 2023 to December 2024. In May 2024 the construction type drops and the general type rises above its 2023 level. The sum falls 9% over the year. The numbers are in the table below.</figcaption></figure>
+<p>The construction type was carved out of the general type in October 2016. On the phone line, where nothing else changed, general noise requests in June to August fell from 742 in 2016 to 396 in 2017, down 47%. Add the 280 filed under the new type and the fall is 9%.</p>
+<p>In May 2024 it went the other way. Online requests under the construction type went from 86 in April to 10 in May and stayed there. Phone requests under it carried on (40, then 33). The city's data does not say why. It looks like the online form stopped offering the type.</p>
+<p>Two headlines are available from 2024 and both are wrong:</p>
+<ul>
+<li>&quot;Construction noise complaints fell 55%&quot; (1,956 to 876).</li>
+<li>&quot;Noise complaints rose 11%&quot; (4,651 to 5,143, the general type).</li>
+</ul>
+<p>Together the two types fell 9%, from 6,607 to 6,019.</p>
+<p><strong>The check that could have overturned this.</strong> If the online requests had simply moved from one type to the other, the two types together would be flat from May to December. They are not quite: 4,117 online requests in those months of 2023, 3,597 in 2024, down 13%. The construction type lost 963 online requests and the general type gained 443. So 46% of the drop is relabelling that I can see, and the rest is either a real fall or requests that went somewhere I cannot follow. I do not know which.</p>
+<p>For this reason everything below, the explorer and the published files use the two types added together. It is the only noise series that means the same thing from one year to the next, and it cannot separate construction from other noise.</p>
+<h2>5. The hour is when it was filed</h2>
+<figure class="viz-root"><svg viewBox="0 0 720 300" role="img" aria-label="Noise requests by hour opened, phone and online"><line class="grid" x1="52" x2="700" y1="266.0" y2="266.0"/><text class="tick" x="44" y="270.0" text-anchor="end">0</text><line class="grid" x1="52" x2="700" y1="207.5" y2="207.5"/><text class="tick" x="44" y="211.5" text-anchor="end">2,500</text><line class="grid" x1="52" x2="700" y1="149.0" y2="149.0"/><text class="tick" x="44" y="153.0" text-anchor="end">5,000</text><line class="grid" x1="52" x2="700" y1="90.5" y2="90.5"/><text class="tick" x="44" y="94.5" text-anchor="end">7,500</text><line class="grid" x1="52" x2="700" y1="32.0" y2="32.0"/><text class="tick" x="44" y="36.0" text-anchor="end">10,000</text><text class="label" x="52.0" y="22">By phone</text><rect class="bar s1" x="53.0" y="266.0" width="10.9" height="0.0"/><text class="tick" x="58.5" y="284" text-anchor="middle">00</text><rect class="bar s1" x="65.9" y="266.0" width="10.9" height="0.0"/><rect class="bar s1" x="78.8" y="266.0" width="10.9" height="0.0"/><rect class="bar s1" x="91.8" y="266.0" width="10.9" height="0.0"/><text class="tick" x="97.2" y="284" text-anchor="middle">03</text><rect class="bar s1" x="104.7" y="266.0" width="10.9" height="0.0"/><rect class="bar s1" x="117.6" y="266.0" width="10.9" height="0.0"/><rect class="bar s1" x="130.5" y="266.0" width="10.9" height="0.0"/><text class="tick" x="136.0" y="284" text-anchor="middle">06</text><rect class="bar s1" x="143.4" y="243.1" width="10.9" height="22.9"/><rect class="bar s1" x="156.3" y="242.5" width="10.9" height="23.5"/><rect class="bar s1" x="169.2" y="235.5" width="10.9" height="30.5"/><text class="tick" x="174.7" y="284" text-anchor="middle">09</text><rect class="bar s1" x="182.2" y="243.3" width="10.9" height="22.7"/><rect class="bar s1" x="195.1" y="245.8" width="10.9" height="20.2"/><rect class="bar s1" x="208.0" y="248.0" width="10.9" height="18.0"/><text class="tick" x="213.5" y="284" text-anchor="middle">12</text><rect class="bar s1" x="220.9" y="246.7" width="10.9" height="19.3"/><rect class="bar s1" x="233.8" y="248.5" width="10.9" height="17.5"/><rect class="bar s1" x="246.8" y="249.3" width="10.9" height="16.7"/><text class="tick" x="252.2" y="284" text-anchor="middle">15</text><rect class="bar s1" x="259.7" y="252.8" width="10.9" height="13.2"/><rect class="bar s1" x="272.6" y="256.2" width="10.9" height="9.8"/><rect class="bar s1" x="285.5" y="257.3" width="10.9" height="8.7"/><text class="tick" x="291.0" y="284" text-anchor="middle">18</text><rect class="bar s1" x="298.4" y="258.1" width="10.9" height="7.9"/><rect class="bar s1" x="311.3" y="247.4" width="10.9" height="18.6"/><rect class="bar s1" x="324.2" y="252.2" width="10.9" height="13.8"/><text class="tick" x="329.7" y="284" text-anchor="middle">21</text><rect class="bar s1" x="337.2" y="264.2" width="10.9" height="1.8"/><rect class="bar s1" x="350.1" y="266.0" width="10.9" height="0.0"/><line class="axis" x1="52.0" x2="362.0" y1="266" y2="266"/><text class="label" x="390.0" y="22">Online (web form and app)</text><rect class="bar s2" x="391.0" y="207.2" width="10.9" height="58.8"/><text class="tick" x="396.5" y="284" text-anchor="middle">00</text><rect class="bar s2" x="403.9" y="233.6" width="10.9" height="32.4"/><rect class="bar s2" x="416.8" y="247.7" width="10.9" height="18.3"/><rect class="bar s2" x="429.8" y="255.4" width="10.9" height="10.6"/><text class="tick" x="435.2" y="284" text-anchor="middle">03</text><rect class="bar s2" x="442.7" y="257.5" width="10.9" height="8.5"/><rect class="bar s2" x="455.6" y="256.7" width="10.9" height="9.3"/><rect class="bar s2" x="468.5" y="242.2" width="10.9" height="23.8"/><text class="tick" x="474.0" y="284" text-anchor="middle">06</text><rect class="bar s2" x="481.4" y="218.7" width="10.9" height="47.3"/><rect class="bar s2" x="494.3" y="225.8" width="10.9" height="40.2"/><rect class="bar s2" x="507.2" y="223.8" width="10.9" height="42.2"/><text class="tick" x="512.7" y="284" text-anchor="middle">09</text><rect class="bar s2" x="520.2" y="227.0" width="10.9" height="39.0"/><rect class="bar s2" x="533.1" y="231.6" width="10.9" height="34.4"/><rect class="bar s2" x="546.0" y="235.5" width="10.9" height="30.5"/><text class="tick" x="551.5" y="284" text-anchor="middle">12</text><rect class="bar s2" x="558.9" y="234.8" width="10.9" height="31.2"/><rect class="bar s2" x="571.8" y="236.5" width="10.9" height="29.5"/><rect class="bar s2" x="584.8" y="238.3" width="10.9" height="27.7"/><text class="tick" x="590.2" y="284" text-anchor="middle">15</text><rect class="bar s2" x="597.7" y="237.4" width="10.9" height="28.6"/><rect class="bar s2" x="610.6" y="234.5" width="10.9" height="31.5"/><rect class="bar s2" x="623.5" y="240.2" width="10.9" height="25.8"/><text class="tick" x="629.0" y="284" text-anchor="middle">18</text><rect class="bar s2" x="636.4" y="236.8" width="10.9" height="29.2"/><rect class="bar s2" x="649.3" y="217.7" width="10.9" height="48.3"/><rect class="bar s2" x="662.2" y="208.1" width="10.9" height="57.9"/><text class="tick" x="667.7" y="284" text-anchor="middle">21</text><rect class="bar s2" x="675.2" y="192.2" width="10.9" height="73.8"/><rect class="bar s2" x="688.1" y="187.7" width="10.9" height="78.3"/><line class="axis" x1="390.0" x2="700.0" y1="266" y2="266"/></svg><figcaption>Noise requests by the hour they were opened, 2018 to 2025, on one scale. Phone requests sit between 07:00 and 22:00 and peak at 09:00. Online requests are opened at every hour and peak at 23:00. An hour with fewer than 10 requests is drawn as empty. The numbers are in the table below.</figcaption></figure>
+<p>From 2018 to 2025, phone requests about noise peak at 09:00 and 0.8% of them are opened between 22:00 and 07:00. Online requests peak at 23:00, and 37% are opened at night.</p>
+<p>From 2011 to 2016, before online reporting, 29 of 11,644 noise requests were opened at night: 0.2%. Since 2018 it is 28%.</p>
+<p>A chart of noise complaints by hour for the phone years shows a city that is silent at night and loudest at 09:00. It is a chart of when the call centre is open.</p>
+<p>The online hours are closer to the event, but they are still filing times. Someone kept awake at 02:00 may file at 02:00, at 08:00, or not at all. The explorer therefore offers four parts of the day and not exact hours by area, labels every hour chart as time of filing, and keeps the phone years and the online years apart.</p>
+<p><strong>The check that could have overturned this.</strong> If the phone line took requests at night, the night gap would be about behaviour and not opening hours. Across every request type since 2018, the phone channel is busy only from 07:00 to 22:00.</p>
+<h2>6. Season and weekday</h2>
+<p>From 2018 to 2025, July has 2.6 times the daily rate of January. Saturdays and Sundays hold 35% of requests, against 29% if every day were equal.</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Noise requests by month, 2018 to 2025"><table><caption>Noise requests by month, 2018 to 2025</caption><thead><tr><th scope="col">Month</th><th scope="col">Requests</th><th scope="col">Share</th></tr></thead><tbody><tr><th scope="row">January</th><td>2,406</td><td>5%</td></tr><tr><th scope="row">February</th><td>2,239</td><td>5%</td></tr><tr><th scope="row">March</th><td>3,028</td><td>6%</td></tr><tr><th scope="row">April</th><td>3,635</td><td>8%</td></tr><tr><th scope="row">May</th><td>5,134</td><td>11%</td></tr><tr><th scope="row">June</th><td>5,419</td><td>11%</td></tr><tr><th scope="row">July</th><td>6,261</td><td>13%</td></tr><tr><th scope="row">August</th><td>5,797</td><td>12%</td></tr><tr><th scope="row">September</th><td>4,774</td><td>10%</td></tr><tr><th scope="row">October</th><td>3,876</td><td>8%</td></tr><tr><th scope="row">November</th><td>3,057</td><td>6%</td></tr><tr><th scope="row">December</th><td>2,603</td><td>5%</td></tr></tbody></table></div>
+<p>Summer is when windows are open and people are outside, which raises both the sound and the number of people placed to hear it. The data cannot split the two.</p>
+<p>In 2020 noise requests rose 25% on 2019, while all requests rose 15%. One reading is that more people were at home to hear the same things. That would be a change in exposure, and in this data it looks exactly like a change in noise.</p>
+<h2>7. Areas: three denominators</h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Noise requests by local area, 2023 to 2025, in alphabetical order"><table><caption>Noise requests by local area, 2023 to 2025, in alphabetical order</caption><thead><tr><th scope="col">Local area</th><th scope="col">Noise requests</th><th scope="col">Residents, 2021</th><th scope="col">Per 1,000 residents a year</th><th scope="col">Other requests per 1,000 residents a year</th><th scope="col">Per 1,000 other requests</th><th scope="col">Rank by count</th><th scope="col">Rank per resident</th><th scope="col">Rank per other request</th></tr></thead><tbody><tr><th scope="row">Arbutus Ridge</th><td>270</td><td>15,083</td><td>6.0</td><td>277</td><td>21.6</td><td>18</td><td>16</td><td>15</td></tr><tr><th scope="row">Downtown</th><td>2,854</td><td>69,829</td><td>13.6</td><td>291</td><td>46.8</td><td>1</td><td>3</td><td>2</td></tr><tr><th scope="row">Dunbar-Southlands</th><td>371</td><td>22,233</td><td>5.6</td><td>314</td><td>17.7</td><td>17</td><td>18</td><td>19</td></tr><tr><th scope="row">Fairview</th><td>1,101</td><td>33,969</td><td>10.8</td><td>253</td><td>42.7</td><td>7</td><td>7</td><td>3</td></tr><tr><th scope="row">Grandview-Woodland</th><td>1,160</td><td>28,730</td><td>13.5</td><td>417</td><td>32.3</td><td>5</td><td>4</td><td>7</td></tr><tr><th scope="row">Hastings-Sunrise</th><td>709</td><td>35,461</td><td>6.7</td><td>313</td><td>21.3</td><td>10</td><td>13</td><td>16</td></tr><tr><th scope="row">Kensington-Cedar Cottage</th><td>1,142</td><td>50,159</td><td>7.6</td><td>320</td><td>23.7</td><td>6</td><td>11</td><td>11</td></tr><tr><th scope="row">Kerrisdale</th><td>247</td><td>15,572</td><td>5.3</td><td>299</td><td>17.7</td><td>20</td><td>19</td><td>20</td></tr><tr><th scope="row">Killarney</th><td>483</td><td>32,167</td><td>5.0</td><td>181</td><td>27.7</td><td>13</td><td>21</td><td>9</td></tr><tr><th scope="row">Kitsilano</th><td>1,485</td><td>44,481</td><td>11.1</td><td>297</td><td>37.4</td><td>3</td><td>6</td><td>5</td></tr><tr><th scope="row">Marpole</th><td>476</td><td>27,245</td><td>5.8</td><td>255</td><td>22.8</td><td>14</td><td>17</td><td>13</td></tr><tr><th scope="row">Mount Pleasant</th><td>1,292</td><td>37,091</td><td>11.6</td><td>299</td><td>38.9</td><td>4</td><td>5</td><td>4</td></tr><tr><th scope="row">Oakridge</th><td>428</td><td>14,071</td><td>10.1</td><td>305</td><td>33.2</td><td>15</td><td>8</td><td>6</td></tr><tr><th scope="row">Renfrew-Collingwood</th><td>828</td><td>53,673</td><td>5.1</td><td>243</td><td>21.2</td><td>8</td><td>20</td><td>17</td></tr><tr><th scope="row">Riley Park</th><td>666</td><td>23,682</td><td>9.4</td><td>384</td><td>24.4</td><td>12</td><td>9</td><td>10</td></tr><tr><th scope="row">Shaughnessy</th><td>162</td><td>8,034</td><td>6.7</td><td>454</td><td>14.8</td><td>22</td><td>12</td><td>22</td></tr><tr><th scope="row">South Cambie</th><td>241</td><td>9,846</td><td>8.2</td><td>346</td><td>23.6</td><td>21</td><td>10</td><td>12</td></tr><tr><th scope="row">Strathcona</th><td>712</td><td>13,783</td><td>17.2</td><td>579</td><td>29.7</td><td>9</td><td>1</td><td>8</td></tr><tr><th scope="row">Sunset</th><td>669</td><td>37,186</td><td>6.0</td><td>266</td><td>22.5</td><td>11</td><td>15</td><td>14</td></tr><tr><th scope="row">Victoria-Fraserview</th><td>410</td><td>31,095</td><td>4.4</td><td>230</td><td>19.1</td><td>16</td><td>22</td><td>18</td></tr><tr><th scope="row">West End</th><td>2,197</td><td>46,513</td><td>15.7</td><td>188</td><td>83.8</td><td>2</td><td>2</td><td>1</td></tr><tr><th scope="row">West Point Grey</th><td>257</td><td>12,886</td><td>6.7</td><td>404</td><td>16.4</td><td>19</td><td>14</td><td>21</td></tr></tbody></table></div>
+<p>Counts are for 2023 to 2025. Population is from the 2021 Census. &quot;Other requests&quot; is every 3-1-1 request that is not in one of the categories this project tracks.</p>
+<p>Raw counts mostly rank areas by size. Downtown is first with 2,854 requests and has 69,829 residents, against 29,912 for the median area. Renfrew-Collingwood is 8th by count and 20th per resident.</p>
+<p>Per resident, Strathcona is first at 17.2 requests per 1,000 residents a year, against 9.1 for the city. But Strathcona also files 579 other requests per 1,000 residents a year, the most of any area, against 292 for the city. Measured against everything else that gets reported there, its noise requests rank 8th. A naive per-capita map would call it the noisiest place in the city.</p>
+<p>Per-capita rates are still a flawed denominator for complaints, for reasons that do not go away:</p>
+<ul>
+<li>The location is where the noise was said to come from, not where the complainer lives. Near a boundary these are different areas.</li>
+<li>Residents are not the only people who make or hear noise. Downtown has far more people in it by day and in the evening than live there, and the census counts only the second group.</li>
+<li>One household can file many requests. The data has no complainant identifier, rightly, so ten requests may be ten households or one.</li>
+<li>The population is from 2021 and the requests run to 2025.</li>
+<li>Willingness to complain differs: by tenure, language, trust in the city, knowing the form exists, and whether the neighbour is also the landlord. None of that is noise.</li>
+</ul>
+<p>Dividing by other requests is not a fix either. It assumes an area's use of 3-1-1 for potholes and missed collections reflects its residents' readiness to report noise. That is doubtful where many requests are about street conditions that anyone passing can report. Strathcona files the most other requests per resident of any area, and I cannot tell how many come from residents. The two rankings agree only loosely (rank correlation 0.75). I show both because neither is right.</p>
+<p>322 noise requests in these years (1.7%) have no local area and are in none of the rows.</p>
+<h2>8. Models</h2>
+<p>The question: how much of the difference between areas in noise requests per resident goes away once two things that are not noise are taken into account?</p>
+<p><strong>Setup.</strong> One row per area and year, 2018 to 2025: 22 areas, 8 years, 176 rows. I start in 2018 because it is the first full year with online reporting. The outcome is the count of noise requests (both types). The model is a negative binomial regression with the log of 2021 population as an offset, a separate intercept for each year, and standard errors clustered by area.</p>
+<p><strong>Result.</strong> Two covariates:</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table 1 in the text"><table>
+<thead>
+<tr>
+<th>Covariate</th>
+<th>Rate ratio</th>
+<th>95% interval</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Other requests per resident, per doubling</td>
+<td>1.56</td>
+<td>1.29 to 1.90</td>
+</tr>
+<tr>
+<td>Share of dwellings in apartment buildings, per 10 points</td>
+<td>1.12</td>
+<td>1.09 to 1.16</td>
+</tr>
+</tbody>
+</table></div>
+<p>An area whose residents file twice as many other requests has about 56% more noise requests per resident. Ten more points of dwellings in apartment buildings goes with about 12% more. The unexplained spread between areas (the dispersion parameter) falls by 17% with the first covariate alone and by 76% with both.</p>
+<p>Raw rates are strongly clustered on the map (Moran's I 0.68, permutation p below 0.001). The residuals of this model are not (I -0.03, p 0.89). With 22 areas that test has little power, so &quot;no clustering detected&quot; is all it says.</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Noise requests against what the two-covariate model expects, 2018 to 2025, in alphabetical order"><table><caption>Noise requests against what the two-covariate model expects, 2018 to 2025, in alphabetical order</caption><thead><tr><th scope="col">Local area</th><th scope="col">Requests</th><th scope="col">Expected</th><th scope="col">Ratio</th></tr></thead><tbody><tr><th scope="row">Arbutus Ridge</th><td>739</td><td>781</td><td>0.95</td></tr><tr><th scope="row">Downtown</th><td>7,801</td><td>8,242</td><td>0.95</td></tr><tr><th scope="row">Dunbar-Southlands</th><td>1,061</td><td>847</td><td>1.25</td></tr><tr><th scope="row">Fairview</th><td>2,677</td><td>3,087</td><td>0.87</td></tr><tr><th scope="row">Grandview-Woodland</th><td>2,717</td><td>2,618</td><td>1.04</td></tr><tr><th scope="row">Hastings-Sunrise</th><td>1,693</td><td>1,597</td><td>1.06</td></tr><tr><th scope="row">Kensington-Cedar Cottage</th><td>2,644</td><td>2,478</td><td>1.07</td></tr><tr><th scope="row">Kerrisdale</th><td>600</td><td>865</td><td>0.69</td></tr><tr><th scope="row">Killarney</th><td>1,139</td><td>1,168</td><td>0.97</td></tr><tr><th scope="row">Kitsilano</th><td>3,502</td><td>3,510</td><td>1.00</td></tr><tr><th scope="row">Marpole</th><td>1,173</td><td>1,637</td><td>0.72</td></tr><tr><th scope="row">Mount Pleasant</th><td>3,776</td><td>3,494</td><td>1.08</td></tr><tr><th scope="row">Oakridge</th><td>826</td><td>715</td><td>1.15</td></tr><tr><th scope="row">Renfrew-Collingwood</th><td>2,050</td><td>2,468</td><td>0.83</td></tr><tr><th scope="row">Riley Park</th><td>1,624</td><td>1,340</td><td>1.21</td></tr><tr><th scope="row">Shaughnessy</th><td>487</td><td>453</td><td>1.07</td></tr><tr><th scope="row">South Cambie</th><td>570</td><td>647</td><td>0.88</td></tr><tr><th scope="row">Strathcona</th><td>1,698</td><td>1,990</td><td>0.85</td></tr><tr><th scope="row">Sunset</th><td>1,506</td><td>1,488</td><td>1.01</td></tr><tr><th scope="row">Victoria-Fraserview</th><td>943</td><td>1,177</td><td>0.80</td></tr><tr><th scope="row">West End</th><td>5,773</td><td>3,917</td><td>1.47</td></tr><tr><th scope="row">West Point Grey</th><td>790</td><td>739</td><td>1.07</td></tr></tbody></table></div>
+<p>After both adjustments the West End still has 1.47 times the requests the model expects. Every other area is between 0.69 and 1.25.</p>
+<p><strong>What this does not show.</strong> That apartments are noisier. One reading is that people in apartment buildings share walls, floors and courtyards, so more sound reaches more people. Another is that they differ in how ready they are to report. The coefficient is all of that at once.</p>
+<p><strong>A model I tried that tells you nothing, and why.</strong> Adding the share of renters, licensed restaurants, bars and venues per resident, and new-building and demolition permits per dwelling:</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="The five-covariate model"><table><caption>The five-covariate model</caption><thead><tr><th scope="col">Covariate</th><th scope="col">Rate ratio</th><th scope="col">95% interval</th></tr></thead><tbody><tr><th scope="row">Other requests per resident, per doubling</th><td>1.58</td><td>1.25 to 1.99</td></tr><tr><th scope="row">Share of dwellings in apartment buildings, per 10 points</th><td>1.04</td><td>0.97 to 1.13</td></tr><tr><th scope="row">Share of households renting, per 10 points</th><td>1.03</td><td>0.92 to 1.15</td></tr><tr><th scope="row">Restaurants, bars and venues per resident, per doubling</th><td>1.04</td><td>0.88 to 1.22</td></tr><tr><th scope="row">New-building and demolition permits per dwelling, per doubling</th><td>0.93</td><td>0.86 to 1.01</td></tr></tbody></table></div>
+<p>Only the general-reporting term keeps an interval that excludes 1. Across 22 areas the share of apartments moves together with the share of renters (correlation 0.87), with venues per resident (0.81) and against heavy permits per dwelling (-0.91). Dense areas rent, have the bars and are not where houses get torn down. The data cannot say which of these goes with noise complaints, and anyone who reports &quot;venues predict complaints&quot; or &quot;renters complain more&quot; from area-level data like this has picked one name for a bundle.</p>
+<p><strong>Construction permits, within areas.</strong> A fairer test of a proxy holds the area fixed: in years when an area has more new-building and demolition permits, does it have more noise requests? With area and year intercepts (Poisson, clustered errors), a doubling of those permits goes with a rate ratio of 1.00 (0.93 to 1.08). For the construction noise type alone, 2018 to 2023 while that type was stable, it is 1.03 (0.91 to 1.17). No association that I can detect. That is weak evidence of absence: a permit's issue year is not the year of the digging, a count of permits ignores their size, and a local area is far bigger than the reach of a jackhammer.</p>
+<p><strong>Robustness of the two-covariate model.</strong></p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table 2 in the text"><table>
+<thead>
+<tr>
+<th>Check</th>
+<th>Other requests, per doubling</th>
+<th>Apartments, per 10 points</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>As reported</td>
+<td>1.56 (1.29 to 1.90)</td>
+<td>1.12 (1.09 to 1.16)</td>
+</tr>
+<tr>
+<td>Poisson instead of negative binomial</td>
+<td>1.40 (1.11 to 1.78)</td>
+<td>1.14 (1.10 to 1.18)</td>
+</tr>
+<tr>
+<td>Occupied dwellings as the exposure</td>
+<td>1.50 (1.27 to 1.78)</td>
+<td>1.10 (1.07 to 1.12)</td>
+</tr>
+<tr>
+<td>Last three complete years only</td>
+<td>1.49 (1.24 to 1.78)</td>
+<td>1.13 (1.10 to 1.16)</td>
+</tr>
+<tr>
+<td>Leaving out one area at a time, range of estimates</td>
+<td>1.53 to 1.75</td>
+<td>1.10 to 1.13</td>
+</tr>
+</tbody>
+</table></div>
+<p>The apartment estimate is lowest without the West End and never reaches 1.</p>
+<p><strong>Modelling choices, all of them.</strong></p>
+<ul>
+<li>Outcome: both noise types added, because neither is stable alone (section 4).</li>
+<li>Window: 2018 to 2025, so that the channel mix is roughly constant. The current, partial year is left out.</li>
+<li>Negative binomial, not Poisson: the counts are far more spread out than Poisson allows (dispersion 0.19 with year intercepts only). Dispersion is estimated by maximum likelihood, then held fixed for the clustered errors.</li>
+<li>Offset: log of 2021 population, fixed over the window. It is stale by the end.</li>
+<li>Year intercepts absorb anything city-wide: the pandemic, form changes, growth in 3-1-1 use.</li>
+<li>Errors clustered by area, because an area's years are not independent. With 22 clusters these intervals are somewhat too narrow. I report them and do not lean on the second decimal.</li>
+<li>Logged covariates are reported per doubling. Shares are reported per 10 percentage points.</li>
+<li>&quot;Other requests&quot; excludes every category this project tracks, so noise is not on both sides.</li>
+<li>Census figures are sums over dissemination areas assigned to the local area that holds most of their land. 41 of 1,018 straddle a boundary, with 26,719 residents. The 22 areas sum to 662,789, against 663,894 published for the city and Musqueam 2 (minus 0.17%).</li>
+<li>Licensed premises are counted per area from one licence year. No business is named or located.</li>
+<li>Moran's I uses shared borders, row-standardised, with 9,999 permutations and a fixed seed.</li>
+<li>No causal claim is made anywhere. The data are 22 areas observed, not assigned.</li>
+</ul>
+<h2>9. Changes in the data itself</h2>
+<p>These explain more of the &quot;trends&quot; than anything in the city does.</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table 3 in the text"><table>
+<thead>
+<tr>
+<th>When</th>
+<th>What changed</th>
+<th>What it does to a naive reading</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>July 2010</td>
+<td>The general noise type begins. The request data starts in 2009.</td>
+<td>2011 is the first full year. Earlier noise complaints are not in the data.</td>
+</tr>
+<tr>
+<td>2014 to 2016</td>
+<td>The app starts taking some request types, not noise.</td>
+<td>All requests grow faster than noise requests.</td>
+</tr>
+<tr>
+<td>October 2016</td>
+<td>Construction noise gets its own type.</td>
+<td>The general type falls 47% on the phone line, summer on summer.</td>
+</tr>
+<tr>
+<td>July 2017</td>
+<td>Noise can be reported by web form and app. E-mail stops.</td>
+<td>Requests go from 2,628 in 2016 to 5,296 in 2019. Night requests appear.</td>
+</tr>
+<tr>
+<td>2020 to 2022</td>
+<td>Many noise requests have no local area: 11% in 2021.</td>
+<td>Every area's count is too low in those years, by an unknown and probably uneven amount.</td>
+</tr>
+<tr>
+<td>August 2022</td>
+<td>The city replaces its case system. 71 types first appear on or after the day, 70 had ended before it.</td>
+<td>&quot;Other requests&quot; is not the same basket before and after.</td>
+</tr>
+<tr>
+<td>May 2024</td>
+<td>Online reports stop arriving under the construction type.</td>
+<td>One type falls 55%, the other rises 11%.</td>
+</tr>
+</tbody>
+</table></div>
+<p>Other things I checked:</p>
+<ul>
+<li><strong>Missing area.</strong> 2,627 noise requests have no local area. In 2025 it is 1.3%. Across all request types 15% have none, mostly types that are not about a place.</li>
+<li><strong>Duplicates.</strong> 27 rows are identical to another row in every column I downloaded, 13 of them noise. Without an identifier I cannot tell a duplicate from two requests in the same second. I kept them.</li>
+<li><strong>Repeat requests.</strong> Several requests about one source are several rows. There is no way to group them, and there should not be.</li>
+<li><strong>Retired types.</strong> 48 types are marked &quot;ZZ OLD&quot; by the city.</li>
+<li><strong>Time zone.</strong> Timestamps are published in UTC. I convert to Vancouver time before taking the hour, the day or the year.</li>
+</ul>
+<h2>10. What a crowd-measured map could add, and what it could not</h2>
+<p>Adam's <a href="https://github.com/ACHultman/noise-log">noise-log</a> is an app for logging noise on your own phone. It has a designed, unbuilt option to share reduced records to a common map (<a href="https://github.com/ACHultman/noise-log/blob/main/docs/crowd-map.md">design note</a>). This report is the baseline that map would be compared with.</p>
+<p>What a crowd map could add that this data cannot:</p>
+<ul>
+<li><strong>What the sound was.</strong> A category chosen by the person who heard it, and a spectrum shape. 3-1-1 has two types.</li>
+<li><strong>When it happened.</strong> The hour of the sound, not the hour of the paperwork.</li>
+<li><strong>How long, and how much above quiet.</strong> A duration bucket and a level relative to that phone's own baseline. 3-1-1 has nothing.</li>
+<li><strong>Noise nobody complains about.</strong> Traffic, aircraft, the street. There is no form for those, so there is no row.</li>
+<li><strong>Disturbance below the threshold of complaining.</strong> Most people who are bothered never file.</li>
+</ul>
+<p>What this data has that a crowd map would not:</p>
+<ul>
+<li><strong>Coverage that does not depend on recruitment.</strong> Every area, every year since 2011, 5,856 requests a year. A pilot will have far fewer people than that.</li>
+<li><strong>A known process.</strong> For all its faults, the route a complaint takes is documented and stable for years at a time.</li>
+<li><strong>Enough volume for the small-count rule.</strong> See the table below.</li>
+</ul>
+<p>What neither has: a measurement. Phone levels are relative to each phone. Both are records of people being bothered. Both are biased towards those who know the tool exists.</p>
+<h2>11. How the pilot should be evaluated against this baseline</h2>
+<p>Written before any pilot data exists, so that the test cannot be fitted to the result.</p>
+<p><strong>The grain.</strong> Compare by local area and by part of day, pooled over the whole pilot. Not by month, not by hour. In 2023 to 2025 the median area had 16 noise requests in a month, and 31% of area-months had fewer than 10. By area and hour of the week, only 16% of cells reach 10 over three years. The baseline cannot support a finer comparison, and a pilot with fewer people than the city has complainers cannot either.</p>
+<p><strong>Questions, each with what would count as an answer.</strong></p>
+<ol>
+<li><em>Does the pilot see the same places?</em> Rank correlation between pilot records per contributor-week and 3-1-1 noise requests per resident, across areas with at least five contributors. A high value is not success: it may only mean both are measuring who complains. Report it with the number of areas it rests on.</li>
+<li><em>Does it see different hours?</em> Share of pilot records at night against the 37% of online 3-1-1 requests opened at night. A lower night share in the pilot would suggest people file complaints when woken and log at other times. A higher one would suggest the complaint record misses night noise. Either is worth knowing.</li>
+<li><em>Does it see sources 3-1-1 has no form for?</em> Share of pilot records in categories with no 3-1-1 type (traffic, aircraft, street). This is the clearest thing the pilot can add. If it is small, the map is a slower copy of 3-1-1.</li>
+<li><em>Is it the same people?</em> Ask contributors, once, whether they have filed a 3-1-1 noise request in the past year. If most have, the pilot samples the same population and inherits its biases.</li>
+<li><em>Does the season look the same?</em> Only if the pilot runs across a summer. The baseline's July rate is 2.6 times its January rate.</li>
+</ol>
+<p><strong>What would count against the pilot.</strong> Fewer than five contributors in most areas. Records concentrated in a handful of people. No category that 3-1-1 lacks. Any of these means the map cannot say more than this report does.</p>
+<p><strong>What must not be done with either.</strong> No ranking of areas presented as a ranking of noise. No comparison of decibels across phones. No cell shown below its minimum: 10 requests here, five contributors there. No join of the two datasets below the local area.</p>
+<h2>Reproduce</h2>
+<pre><code>uv sync
+uv run noise-baseline all
+</code></pre>
+<p>That downloads the sources (cached in <code>data/raw/</code>), checks them, and rewrites the published tables, the findings, this report and the site data. The published tables alone are enough to re-draw every chart; the models need the download. Sources, licences and checksums are in <code>site/data/manifest.json</code>. Column meanings are in <code>docs/data-dictionary.md</code>.</p>
+
+</main>
+<footer class="site">
+<p>Contains information licensed under the <a href="https://opendata.vancouver.ca/pages/licence/">Open Government Licence – Vancouver</a>. Adapted from Statistics Canada, Census Profile, 2021 Census of Population, and 2021 Census cartographic boundary files. This does not constitute an endorsement by Statistics Canada of this product. Code MIT, by Adam Hultman.</p>
+</footer>
+</body>
+</html>

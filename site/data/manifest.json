@@ -1,0 +1,901 @@
+{
+ "generated_at": "2026-12-24T21:46:52Z",
+ "data_through": "2026-12-23",
+ "last_complete_year": 2025,
+ "min_cell": 10,
+ "attribution": [
+  "Contains information licensed under the Open Government Licence – Vancouver.",
+  "Adapted from Statistics Canada, Census Profile, 2021 Census of Population, and 2021 Census cartographic boundary files. This does not constitute an endorsement by Statistics Canada of this product."
+ ],
+ "requests": {
+  "rows": 3440223,
+  "first_opened": "2009-02-16 15:18:54",
+  "last_opened": "2026-12-23 21:59:58",
+  "data_through": "2026-12-23",
+  "last_complete_year": 2025,
+  "identical_rows": 27,
+  "distinct_types": 315
+ },
+ "request_fields_never_downloaded": [
+  "address",
+  "latitude",
+  "longitude",
+  "geom"
+ ],
+ "permits": {
+  "rows_counted": 52708,
+  "without_local_area": 406,
+  "first_year": 2017,
+  "last_year": 2026
+ },
+ "licences": {
+  "licence_year": 2025,
+  "hospitality_licences": 2010,
+  "without_local_area": 0
+ },
+ "census_check": {
+  "das_assigned": 1018,
+  "das_without_profile": 0,
+  "das_split": 41,
+  "population_in_split_das": 26719,
+  "population_built": 662789,
+  "population_published_vancouver_csd": 662248,
+  "population_published_musqueam_2": 1646,
+  "difference_share": -0.00166
+ },
+ "categories": [
+  {
+   "key": "noise",
+   "label": "Noise on private property",
+   "types": [
+    "Noise on Private Property Case",
+    "Private Property Construction Noise Case"
+   ],
+   "note": "Both noise types together: the general one (music, parties, machinery, voices) and the construction one. The city split construction noise out in October 2016 and most online reports went back to the general type in May 2024, so only the sum is comparable over time. Neither type says what the sound was."
+  },
+  {
+   "key": "construction_concern",
+   "label": "Private property construction concern",
+   "types": [
+    "Private Property Construction Concern Case"
+   ],
+   "note": "Construction complaints that are not filed as noise: work without a permit, site safety, hours. Some are about noise. The type does not say."
+  },
+  {
+   "key": "street_construction",
+   "label": "Street and utility construction concern",
+   "types": [
+    "Street Construction Concern Case",
+    "Sewer Construction Concern Case",
+    "Waterworks Operations Construction Concern Case",
+    "Traffic Operations Construction Concern Case",
+    "City Construction Project Concern Case",
+    "Construction Related Concerns Case"
+   ],
+   "note": "Concerns about the city's own and utility works in the street."
+  },
+  {
+   "key": "animal",
+   "label": "Animal concern",
+   "types": [
+    "Animal Concern Case"
+   ],
+   "note": "Includes barking, and also dogs off leash, bites and welfare. The type does not say which."
+  },
+  {
+   "key": "property",
+   "label": "Private property concern",
+   "types": [
+    "Private Property Concern Case"
+   ],
+   "note": "Untidy premises, overgrowth and similar. A neighbour-complaint type with no sound in it, kept as a comparison."
+  },
+  {
+   "key": "short_term_rental",
+   "label": "Short-term rental concern",
+   "types": [
+    "Short-Term Rental Concern Case"
+   ],
+   "note": "Kept as a comparison. Starts July 2017."
+  },
+  {
+   "key": "other",
+   "label": "All other requests",
+   "types": [],
+   "note": "Every other service request type."
+  }
+ ],
+ "channels": [
+  "Phone",
+  "Web",
+  "Mobile app",
+  "E-mail",
+  "Other"
+ ],
+ "dayparts": [
+  {
+   "key": "night",
+   "label": "Night, 22:00 to 06:59",
+   "hours": [
+    22,
+    23,
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "key": "morning",
+   "label": "Morning, 07:00 to 11:59",
+   "hours": [
+    7,
+    8,
+    9,
+    10,
+    11
+   ]
+  },
+  {
+   "key": "afternoon",
+   "label": "Afternoon, 12:00 to 16:59",
+   "hours": [
+    12,
+    13,
+    14,
+    15,
+    16
+   ]
+  },
+  {
+   "key": "evening",
+   "label": "Evening, 17:00 to 21:59",
+   "hours": [
+    17,
+    18,
+    19,
+    20,
+    21
+   ]
+  }
+ ],
+ "eras": [
+  {
+   "key": "2010-2017",
+   "label": "2010 to 2017: phone and e-mail"
+  },
+  {
+   "key": "2018-now",
+   "label": "2018 on: web form and app available"
+  }
+ ],
+ "areas": [
+  "Arbutus Ridge",
+  "Downtown",
+  "Dunbar-Southlands",
+  "Fairview",
+  "Grandview-Woodland",
+  "Hastings-Sunrise",
+  "Kensington-Cedar Cottage",
+  "Kerrisdale",
+  "Killarney",
+  "Kitsilano",
+  "Marpole",
+  "Mount Pleasant",
+  "Oakridge",
+  "Renfrew-Collingwood",
+  "Riley Park",
+  "Shaughnessy",
+  "South Cambie",
+  "Strathcona",
+  "Sunset",
+  "Victoria-Fraserview",
+  "West End",
+  "West Point Grey",
+  "Unknown"
+ ],
+ "tables": [
+  {
+   "name": "area_year",
+   "file": "area_year.parquet",
+   "description": "Requests by category, local area and year.",
+   "rows": 2643,
+   "rows_withheld": 118,
+   "bytes": 9032,
+   "sha256": "8453d2512b700a153d71fc44d1baf7b0d480b3b5a4943c13553397106965878d",
+   "columns": [
+    {
+     "name": "category",
+     "type": "VARCHAR",
+     "description": "Category key from categories.py. 'noise' is both noise types together."
+    },
+    {
+     "name": "area",
+     "type": "VARCHAR",
+     "description": "One of the 22 local areas, or 'Unknown' when the city published none."
+    },
+    {
+     "name": "year",
+     "type": "SMALLINT",
+     "description": "Year the request was opened, Vancouver time."
+    },
+    {
+     "name": "n",
+     "type": "INTEGER",
+     "description": "Number of requests. Null when the count is from 1 to 9."
+    },
+    {
+     "name": "suppressed",
+     "type": "BOOLEAN",
+     "description": "True when the count was withheld under the minimum cell rule."
+    }
+   ]
+  },
+  {
+   "name": "area_year_daypart",
+   "file": "area_year_daypart.parquet",
+   "description": "Requests by category, local area, year and part of the day.",
+   "rows": 9344,
+   "rows_withheld": 3491,
+   "bytes": 22957,
+   "sha256": "fea440d5f68a70d20e70cf96f7b9ff4d07d0e500d501be49af73823a5f56938d",
+   "columns": [
+    {
+     "name": "category",
+     "type": "VARCHAR",
+     "description": "Category key from categories.py. 'noise' is both noise types together."
+    },
+    {
+     "name": "area",
+     "type": "VARCHAR",
+     "description": "One of the 22 local areas, or 'Unknown' when the city published none."
+    },
+    {
+     "name": "year",
+     "type": "SMALLINT",
+     "description": "Year the request was opened, Vancouver time."
+    },
+    {
+     "name": "daypart",
+     "type": "VARCHAR",
+     "description": "night (22:00 to 06:59), morning (07:00 to 11:59), afternoon (12:00 to 16:59), evening (17:00 to 21:59), by the time the request was opened."
+    },
+    {
+     "name": "n",
+     "type": "INTEGER",
+     "description": "Number of requests. Null when the count is from 1 to 9."
+    },
+    {
+     "name": "suppressed",
+     "type": "BOOLEAN",
+     "description": "True when the count was withheld under the minimum cell rule."
+    }
+   ]
+  },
+  {
+   "name": "city_year_channel",
+   "file": "city_year_channel.parquet",
+   "description": "City-wide requests by category, year and channel.",
+   "rows": 456,
+   "rows_withheld": 77,
+   "bytes": 3081,
+   "sha256": "84e72ee66d28b2889154ce4f9f8abfffa8e60dd59c8743352a3206f56881d7c7",
+   "columns": [
+    {
+     "name": "category",
+     "type": "VARCHAR",
+     "description": "Category key from categories.py. 'noise' is both noise types together."
+    },
+    {
+     "name": "year",
+     "type": "SMALLINT",
+     "description": "Year the request was opened, Vancouver time."
+    },
+    {
+     "name": "channel",
+     "type": "VARCHAR",
+     "description": "How the request arrived: Phone, Web, Mobile app, E-mail or Other."
+    },
+    {
+     "name": "n",
+     "type": "INTEGER",
+     "description": "Number of requests. Null when the count is from 1 to 9."
+    },
+    {
+     "name": "suppressed",
+     "type": "BOOLEAN",
+     "description": "True when the count was withheld under the minimum cell rule."
+    }
+   ]
+  },
+  {
+   "name": "city_year_month",
+   "file": "city_year_month.parquet",
+   "description": "City-wide requests by category, year and month.",
+   "rows": 1349,
+   "rows_withheld": 8,
+   "bytes": 5354,
+   "sha256": "49c3d0be7cd131e179510093bb7b3fb016f7a295f5e189dcd2bbac28b5cd4dc8",
+   "columns": [
+    {
+     "name": "category",
+     "type": "VARCHAR",
+     "description": "Category key from categories.py. 'noise' is both noise types together."
+    },
+    {
+     "name": "year",
+     "type": "SMALLINT",
+     "description": "Year the request was opened, Vancouver time."
+    },
+    {
+     "name": "month",
+     "type": "TINYINT",
+     "description": "Month, 1 to 12."
+    },
+    {
+     "name": "n",
+     "type": "INTEGER",
+     "description": "Number of requests. Null when the count is from 1 to 9."
+    },
+    {
+     "name": "suppressed",
+     "type": "BOOLEAN",
+     "description": "True when the count was withheld under the minimum cell rule."
+    }
+   ]
+  },
+  {
+   "name": "city_month_channel",
+   "file": "city_month_channel.parquet",
+   "description": "City-wide requests by category, month and channel.",
+   "rows": 4365,
+   "rows_withheld": 1159,
+   "bytes": 12956,
+   "sha256": "53b7cb7b900d3f3285e7fbd34dd5296790264c31b322024108559ba248fdd63f",
+   "columns": [
+    {
+     "name": "category",
+     "type": "VARCHAR",
+     "description": "Category key from categories.py. 'noise' is both noise types together."
+    },
+    {
+     "name": "year",
+     "type": "SMALLINT",
+     "description": "Year the request was opened, Vancouver time."
+    },
+    {
+     "name": "month",
+     "type": "TINYINT",
+     "description": "Month, 1 to 12."
+    },
+    {
+     "name": "channel",
+     "type": "VARCHAR",
+     "description": "How the request arrived: Phone, Web, Mobile app, E-mail or Other."
+    },
+    {
+     "name": "n",
+     "type": "INTEGER",
+     "description": "Number of requests. Null when the count is from 1 to 9."
+    },
+    {
+     "name": "suppressed",
+     "type": "BOOLEAN",
+     "description": "True when the count was withheld under the minimum cell rule."
+    }
+   ]
+  },
+  {
+   "name": "city_year_hour",
+   "file": "city_year_hour.parquet",
+   "description": "City-wide requests by category, year, hour of day and channel.",
+   "rows": 6723,
+   "rows_withheld": 2250,
+   "bytes": 20392,
+   "sha256": "31e39dbb6ebb7f8dc3e5d0eaf61e50acbf785210b22b272c2a7c1767e067cd83",
+   "columns": [
+    {
+     "name": "category",
+     "type": "VARCHAR",
+     "description": "Category key from categories.py. 'noise' is both noise types together."
+    },
+    {
+     "name": "year",
+     "type": "SMALLINT",
+     "description": "Year the request was opened, Vancouver time."
+    },
+    {
+     "name": "hour",
+     "type": "TINYINT",
+     "description": "Hour the request was opened, 0 to 23, Vancouver time. When it was filed, not when the noise happened."
+    },
+    {
+     "name": "channel",
+     "type": "VARCHAR",
+     "description": "How the request arrived: Phone, Web, Mobile app, E-mail or Other."
+    },
+    {
+     "name": "n",
+     "type": "INTEGER",
+     "description": "Number of requests. Null when the count is from 1 to 9."
+    },
+    {
+     "name": "suppressed",
+     "type": "BOOLEAN",
+     "description": "True when the count was withheld under the minimum cell rule."
+    }
+   ]
+  },
+  {
+   "name": "city_year_dow",
+   "file": "city_year_dow.parquet",
+   "description": "City-wide requests by category, year, day of week and part of the day.",
+   "rows": 2983,
+   "rows_withheld": 281,
+   "bytes": 9910,
+   "sha256": "f1e2177b2bf3db02a7960505e3719160673a99fbe67767408a7f61887af585fa",
+   "columns": [
+    {
+     "name": "category",
+     "type": "VARCHAR",
+     "description": "Category key from categories.py. 'noise' is both noise types together."
+    },
+    {
+     "name": "year",
+     "type": "SMALLINT",
+     "description": "Year the request was opened, Vancouver time."
+    },
+    {
+     "name": "dow",
+     "type": "TINYINT",
+     "description": "ISO day of week, 1 Monday to 7 Sunday."
+    },
+    {
+     "name": "daypart",
+     "type": "VARCHAR",
+     "description": "night (22:00 to 06:59), morning (07:00 to 11:59), afternoon (12:00 to 16:59), evening (17:00 to 21:59), by the time the request was opened."
+    },
+    {
+     "name": "n",
+     "type": "INTEGER",
+     "description": "Number of requests. Null when the count is from 1 to 9."
+    },
+    {
+     "name": "suppressed",
+     "type": "BOOLEAN",
+     "description": "True when the count was withheld under the minimum cell rule."
+    }
+   ]
+  },
+  {
+   "name": "area_era_hour",
+   "file": "area_era_hour.parquet",
+   "description": "Requests by category, local area and hour of day, pooled over two eras.",
+   "rows": 6280,
+   "rows_withheld": 1613,
+   "bytes": 18044,
+   "sha256": "8ab733b8376cfdeec1a3c39424f0737df18dcdae74cced625c52956826efd3b0",
+   "columns": [
+    {
+     "name": "category",
+     "type": "VARCHAR",
+     "description": "Category key from categories.py. 'noise' is both noise types together."
+    },
+    {
+     "name": "area",
+     "type": "VARCHAR",
+     "description": "One of the 22 local areas, or 'Unknown' when the city published none."
+    },
+    {
+     "name": "era",
+     "type": "VARCHAR",
+     "description": "'2010-2017' (phone and e-mail) or '2018-now' (web form and app available). Requests before 2010 are left out."
+    },
+    {
+     "name": "hour",
+     "type": "TINYINT",
+     "description": "Hour the request was opened, 0 to 23, Vancouver time. When it was filed, not when the noise happened."
+    },
+    {
+     "name": "n",
+     "type": "INTEGER",
+     "description": "Number of requests. Null when the count is from 1 to 9."
+    },
+    {
+     "name": "suppressed",
+     "type": "BOOLEAN",
+     "description": "True when the count was withheld under the minimum cell rule."
+    }
+   ]
+  },
+  {
+   "name": "type_year",
+   "file": "type_year.parquet",
+   "description": "City-wide requests by the city's own service request type and year.",
+   "rows": 2983,
+   "rows_withheld": 207,
+   "bytes": 18853,
+   "sha256": "6df49a3f0275bdcd118dcdbaee8b97a5ba4e9ca9d3743c2e2710f6aa8151a2ef",
+   "columns": [
+    {
+     "name": "type",
+     "type": "VARCHAR",
+     "description": "The city's service request type, verbatim."
+    },
+    {
+     "name": "category",
+     "type": "VARCHAR",
+     "description": "Category key from categories.py. 'noise' is both noise types together."
+    },
+    {
+     "name": "year",
+     "type": "SMALLINT",
+     "description": "Year the request was opened, Vancouver time."
+    },
+    {
+     "name": "n",
+     "type": "INTEGER",
+     "description": "Number of requests. Null when the count is from 1 to 9."
+    },
+    {
+     "name": "suppressed",
+     "type": "BOOLEAN",
+     "description": "True when the count was withheld under the minimum cell rule."
+    }
+   ]
+  },
+  {
+   "name": "noise_type_month_channel",
+   "file": "noise_type_month_channel.parquet",
+   "description": "City-wide requests under each of the two noise types, by month and channel.",
+   "rows": 1021,
+   "rows_withheld": 262,
+   "bytes": 4502,
+   "sha256": "13371fc96dbda007838d2336572cec494b40646e72dcad37cbd137c33c73f54b",
+   "columns": [
+    {
+     "name": "type",
+     "type": "VARCHAR",
+     "description": "One of the two noise types, verbatim."
+    },
+    {
+     "name": "year",
+     "type": "SMALLINT",
+     "description": "Year the request was opened, Vancouver time."
+    },
+    {
+     "name": "month",
+     "type": "TINYINT",
+     "description": "Month, 1 to 12."
+    },
+    {
+     "name": "channel",
+     "type": "VARCHAR",
+     "description": "How the request arrived: Phone, Web, Mobile app, E-mail or Other."
+    },
+    {
+     "name": "n",
+     "type": "INTEGER",
+     "description": "Number of requests. Null when the count is from 1 to 9."
+    },
+    {
+     "name": "suppressed",
+     "type": "BOOLEAN",
+     "description": "True when the count was withheld under the minimum cell rule."
+    }
+   ]
+  },
+  {
+   "name": "area_facts",
+   "file": "area_facts.parquet",
+   "description": "One row per local area: 2021 census figures built from dissemination areas, and counts of licensed premises.",
+   "rows": 22,
+   "rows_withheld": 19,
+   "bytes": 3267,
+   "sha256": "233e7590325d77bcfdd58efcb681392325a7a6c1cdcfb86f7aaee4818b5daee2",
+   "columns": [
+    {
+     "name": "area",
+     "type": "VARCHAR",
+     "description": "One of the 22 local areas."
+    },
+    {
+     "name": "population",
+     "type": "INTEGER",
+     "description": "Population, 2021 Census, summed over the dissemination areas assigned to the area."
+    },
+    {
+     "name": "dwellings_occupied",
+     "type": "INTEGER",
+     "description": "Private dwellings occupied by usual residents, 2021."
+    },
+    {
+     "name": "renter_share",
+     "type": "DOUBLE",
+     "description": "Renter households over all households, 2021 (25% sample)."
+    },
+    {
+     "name": "apartment_share",
+     "type": "DOUBLE",
+     "description": "Dwellings in apartment buildings of any height over all occupied dwellings, 2021. Suites in houses are not counted."
+    },
+    {
+     "name": "highrise_share",
+     "type": "DOUBLE",
+     "description": "Dwellings in apartment buildings of five or more storeys over all occupied dwellings, 2021."
+    },
+    {
+     "name": "single_detached_share",
+     "type": "DOUBLE",
+     "description": "Single-detached houses over all occupied dwellings, 2021."
+    },
+    {
+     "name": "licence_year",
+     "type": "SMALLINT",
+     "description": "The business licence year the three counts below are from."
+    },
+    {
+     "name": "restaurants",
+     "type": "INTEGER",
+     "description": "Issued 'Restaurant' business licences. Null when from 1 to 9."
+    },
+    {
+     "name": "liquor_establishments",
+     "type": "INTEGER",
+     "description": "Issued 'Liquor Establishment' business licences. Null when from 1 to 9."
+    },
+    {
+     "name": "venues",
+     "type": "INTEGER",
+     "description": "Issued licences for venues, theatres, halls and entertainment facilities. Null when from 1 to 9."
+    },
+    {
+     "name": "hospitality",
+     "type": "INTEGER",
+     "description": "The three counts above added together. Null when from 1 to 9, or when it would reveal a withheld part."
+    }
+   ]
+  },
+  {
+   "name": "area_year_permits",
+   "file": "area_year_permits.parquet",
+   "description": "Building permits issued, by local area and year.",
+   "rows": 220,
+   "rows_withheld": 20,
+   "bytes": 2643,
+   "sha256": "e135b5008fc7f61f1fc57ccff97659f5c0609c448e0661d3250390c28867b03a",
+   "columns": [
+    {
+     "name": "area",
+     "type": "VARCHAR",
+     "description": "One of the 22 local areas."
+    },
+    {
+     "name": "year",
+     "type": "SMALLINT",
+     "description": "Year the request was opened, Vancouver time."
+    },
+    {
+     "name": "permits_all",
+     "type": "INTEGER",
+     "description": "Building permits issued. Null when from 1 to 9."
+    },
+    {
+     "name": "permits_heavy",
+     "type": "INTEGER",
+     "description": "Of those, new buildings and demolitions. Null when from 1 to 9."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "key": "requests_current",
+   "title": "3-1-1 service requests",
+   "publisher": "City of Vancouver",
+   "page": "https://opendata.vancouver.ca/explore/dataset/3-1-1-service-requests/",
+   "url": "https://opendata.vancouver.ca/api/explore/v2.1/catalog/datasets/3-1-1-service-requests/exports/parquet?select=department%2Cservice_request_type%2Cstatus%2Cclosure_reason%2Cservice_request_open_timestamp%2Cservice_request_close_date%2Clast_modified_timestamp%2Clocal_area%2Cchannel",
+   "licence": "Open Government Licence - Vancouver",
+   "licence_url": "https://opendata.vancouver.ca/pages/licence/",
+   "retrieved_at": "2026-12-24T21:42:08Z",
+   "portal_modified": "2026-12-24T15:06:53+00:00",
+   "portal_rows": 1357132,
+   "rows_downloaded": 1357132,
+   "bytes": 25998233,
+   "sha256": "9b44e2f0c20107553b7d0f68d6fafa62228d2cebc1048a32bc65602e78eee5b3",
+   "fields_taken": [
+    "channel",
+    "closure_reason",
+    "department",
+    "last_modified_timestamp",
+    "local_area",
+    "service_request_close_date",
+    "service_request_open_timestamp",
+    "service_request_type",
+    "status"
+   ],
+   "fields_not_taken": [
+    "address",
+    "geom",
+    "latitude",
+    "longitude"
+   ],
+   "aggregated_by_portal": false
+  },
+  {
+   "key": "requests_archive",
+   "title": "3-1-1 service requests 2009-2021",
+   "publisher": "City of Vancouver",
+   "page": "https://opendata.vancouver.ca/explore/dataset/3-1-1-service-requests-2009-2021/",
+   "url": "https://opendata.vancouver.ca/api/explore/v2.1/catalog/datasets/3-1-1-service-requests-2009-2021/exports/parquet?select=department%2Cservice_request_type%2Cstatus%2Cclosure_reason%2Cservice_request_open_timestamp%2Cservice_request_close_date%2Clast_modified_timestamp%2Clocal_area%2Cchannel",
+   "licence": "Open Government Licence - Vancouver",
+   "licence_url": "https://opendata.vancouver.ca/pages/licence/",
+   "retrieved_at": "2026-12-24T21:45:46Z",
+   "portal_modified": "2024-04-24T20:08:41+00:00",
+   "portal_rows": 2083091,
+   "rows_downloaded": 2083091,
+   "bytes": 42118227,
+   "sha256": "fee630edf97ab33bb31bf442aa7ba14814c65ba84752361f42c7ae9ef12d6cdd",
+   "fields_taken": [
+    "channel",
+    "closure_reason",
+    "department",
+    "last_modified_timestamp",
+    "local_area",
+    "service_request_close_date",
+    "service_request_open_timestamp",
+    "service_request_type",
+    "status"
+   ],
+   "fields_not_taken": [
+    "address",
+    "geom",
+    "latitude",
+    "longitude"
+   ],
+   "aggregated_by_portal": false
+  },
+  {
+   "key": "areas",
+   "title": "Local area boundary",
+   "publisher": "City of Vancouver",
+   "page": "https://opendata.vancouver.ca/explore/dataset/local-area-boundary/",
+   "url": "https://opendata.vancouver.ca/api/explore/v2.1/catalog/datasets/local-area-boundary/exports/geojson?select=name%2Cgeom",
+   "licence": "Open Government Licence - Vancouver",
+   "licence_url": "https://opendata.vancouver.ca/pages/licence/",
+   "retrieved_at": "2026-12-24T21:45:49Z",
+   "portal_modified": "2023-06-24T12:22:11+00:00",
+   "portal_rows": 22,
+   "rows_downloaded": null,
+   "bytes": 50965,
+   "sha256": "4a3d053811184a35ede1c6293da8f0ff9042be249d8343aa05652fd635fee660",
+   "fields_taken": [
+    "geom",
+    "name"
+   ],
+   "fields_not_taken": [
+    "geo_point_2d"
+   ],
+   "aggregated_by_portal": false
+  },
+  {
+   "key": "permits",
+   "title": "Issued building permits",
+   "publisher": "City of Vancouver",
+   "page": "https://opendata.vancouver.ca/explore/dataset/issued-building-permits/",
+   "url": "https://opendata.vancouver.ca/api/explore/v2.1/catalog/datasets/issued-building-permits/exports/csv?select=issueyear%2Cgeolocalarea%2Ctypeofwork%2Ccount%28%2A%29+as+n&group_by=issueyear%2Cgeolocalarea%2Ctypeofwork&delimiter=%2C",
+   "licence": "Open Government Licence - Vancouver",
+   "licence_url": "https://opendata.vancouver.ca/pages/licence/",
+   "retrieved_at": "2026-12-24T21:45:54Z",
+   "portal_modified": "2026-12-24T14:51:01+00:00",
+   "portal_rows": 53114,
+   "rows_downloaded": null,
+   "bytes": 48869,
+   "sha256": "e6f8a710a0fc2604a926b1e27b1599f37ab17a5c9b0ca41f9d5f37e3bb61a325",
+   "fields_taken": [
+    "geolocalarea",
+    "issueyear",
+    "typeofwork"
+   ],
+   "fields_not_taken": [
+    "address",
+    "applicant",
+    "applicantaddress",
+    "buildingcontractor",
+    "buildingcontractoraddress",
+    "geo_point_2d",
+    "geom",
+    "issuedate",
+    "permitcategory",
+    "permitelapseddays",
+    "permitnumber",
+    "permitnumbercreateddate",
+    "projectdescription",
+    "projectvalue",
+    "propertyuse",
+    "specificusecategory",
+    "yearmonth"
+   ],
+   "aggregated_by_portal": true
+  },
+  {
+   "key": "licences",
+   "title": "Business licences",
+   "publisher": "City of Vancouver",
+   "page": "https://opendata.vancouver.ca/explore/dataset/business-licences/",
+   "url": "https://opendata.vancouver.ca/api/explore/v2.1/catalog/datasets/business-licences/exports/csv?select=folderyear%2Clocalarea%2Cbusinesstype%2Cstatus%2Ccount%28%2A%29+as+n&group_by=folderyear%2Clocalarea%2Cbusinesstype%2Cstatus&delimiter=%2C",
+   "licence": "Open Government Licence - Vancouver",
+   "licence_url": "https://opendata.vancouver.ca/pages/licence/",
+   "retrieved_at": "2026-12-24T21:45:57Z",
+   "portal_modified": "2026-12-24T14:49:04+00:00",
+   "portal_rows": 208366,
+   "rows_downloaded": null,
+   "bytes": 633339,
+   "sha256": "7edcd1a1662943c3831cd083a9b832aeafcc297590f2921c15b6515106699c47",
+   "fields_taken": [
+    "businesstype",
+    "folderyear",
+    "localarea",
+    "status"
+   ],
+   "fields_not_taken": [
+    "businessname",
+    "businesssubtype",
+    "businesstradename",
+    "city",
+    "country",
+    "expireddate",
+    "extractdate",
+    "feepaid",
+    "geo_point_2d",
+    "geom",
+    "house",
+    "issueddate",
+    "licencenumber",
+    "licencerevisionnumber",
+    "licencersn",
+    "numberofemployees",
+    "postalcode",
+    "province",
+    "street",
+    "unit",
+    "unittype"
+   ],
+   "aggregated_by_portal": true
+  },
+  {
+   "key": "census_da_boundaries",
+   "title": "Dissemination area boundaries, 2021 Census",
+   "publisher": "Statistics Canada",
+   "licence": "Statistics Canada Open Licence",
+   "licence_url": "https://www.statcan.gc.ca/en/reference/licence",
+   "url": "https://geo.statcan.gc.ca/geo_wa/rest/services/2021/Cartographic_boundary_files/MapServer/12/query?where=DAUID+LIKE+%275915%25%27&geometry=-123.23%2C49.19%2C-123.02%2C49.32&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&outFields=DAUID%2CDGUID%2CLANDAREA&outSR=4326&geometryPrecision=5&f=geojson",
+   "retrieved_at": "2026-12-24T21:09:50Z",
+   "sha256": "957a217a1c2e40138eba9c75075201111435aa47245da43dfe24f90e575c920b",
+   "bytes": 1583400
+  },
+  {
+   "key": "census_check_totals",
+   "title": "Census Profile, 2021: Vancouver and Musqueam 2 totals",
+   "publisher": "Statistics Canada",
+   "licence": "Statistics Canada Open Licence",
+   "licence_url": "https://www.statcan.gc.ca/en/reference/licence",
+   "url": "https://api.statcan.gc.ca/census-recensement/profile/sdmx/rest/data/STC_CP,DF_CSD/A5.2021A00055915022+2021A00055915803.1.1+5.1",
+   "retrieved_at": "2026-12-24T21:13:31Z",
+   "sha256": "836e770d3ed22eebeb2420af479aebdd21f9eb5584d3d9470ebddafbf21b7538",
+   "bytes": 692
+  },
+  {
+   "key": "census_da_profiles",
+   "title": "Census Profile, 2021, by dissemination area",
+   "publisher": "Statistics Canada",
+   "licence": "Statistics Canada Open Licence",
+   "licence_url": "https://www.statcan.gc.ca/en/reference/licence",
+   "requests": 26,
+   "dissemination_areas": 1018
+  }
+ ]
+}

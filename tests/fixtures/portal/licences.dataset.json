@@ -1,0 +1,115 @@
+{
+ "dataset_id": "business-licences",
+ "fields": [
+  {
+   "name": "folderyear",
+   "type": "text"
+  },
+  {
+   "name": "licencersn",
+   "type": "text"
+  },
+  {
+   "name": "licencenumber",
+   "type": "text"
+  },
+  {
+   "name": "licencerevisionnumber",
+   "type": "text"
+  },
+  {
+   "name": "businessname",
+   "type": "text"
+  },
+  {
+   "name": "businesstradename",
+   "type": "text"
+  },
+  {
+   "name": "status",
+   "type": "text"
+  },
+  {
+   "name": "issueddate",
+   "type": "datetime"
+  },
+  {
+   "name": "expireddate",
+   "type": "date"
+  },
+  {
+   "name": "businesstype",
+   "type": "text"
+  },
+  {
+   "name": "businesssubtype",
+   "type": "text"
+  },
+  {
+   "name": "unit",
+   "type": "text"
+  },
+  {
+   "name": "unittype",
+   "type": "text"
+  },
+  {
+   "name": "house",
+   "type": "text"
+  },
+  {
+   "name": "street",
+   "type": "text"
+  },
+  {
+   "name": "city",
+   "type": "text"
+  },
+  {
+   "name": "province",
+   "type": "text"
+  },
+  {
+   "name": "country",
+   "type": "text"
+  },
+  {
+   "name": "postalcode",
+   "type": "text"
+  },
+  {
+   "name": "localarea",
+   "type": "text"
+  },
+  {
+   "name": "numberofemployees",
+   "type": "double"
+  },
+  {
+   "name": "feepaid",
+   "type": "double"
+  },
+  {
+   "name": "extractdate",
+   "type": "datetime"
+  },
+  {
+   "name": "geom",
+   "type": "geo_shape"
+  },
+  {
+   "name": "geo_point_2d",
+   "type": "geo_point_2d"
+  }
+ ],
+ "metas": {
+  "default": {
+   "title": "Business licences",
+   "license": "Open Government Licence - Vancouver",
+   "license_url": "https://opendata.vancouver.ca/pages/licence/",
+   "modified": "2026-12-24T14:49:04+00:00",
+   "data_processed": "2026-12-24T14:49:04+00:00",
+   "records_count": 208366
+  }
+ }
+}

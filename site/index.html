@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Noise complaints in Vancouver: explorer | noise-baseline</title>
+<meta name="description" content="Explore noise-related 3-1-1 service requests in Vancouver by category, year, time of day and local area. Complaints, not measurements.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the explorer</a>
+<header class="site">
+  <p class="brand">noise-baseline</p>
+  <nav aria-label="Pages"><a href="./" aria-current="page">Explorer</a> <a href="report.html">Report</a> <a href="https://github.com/ACHultman/noise-baseline">Source</a></nav>
+  <p class="notice">Not a City of Vancouver service. These are complaints, not measurements. <span id="through"></span></p>
+</header>
+<main id="main">
+<h1>Noise complaints in Vancouver</h1>
+<p class="lede">Service requests made to the city's 3-1-1 line, web form and app since 2011, counted by category, year, part of day and local area. A count says how many requests were filed. It does not say how loud anything was, and the hour is the hour of filing. The <a href="report.html">report</a> explains what that does to every chart here.</p>
+
+<form class="filters" id="filters" aria-label="Filters">
+  <label>Category
+    <select id="f-cat" name="cat"></select>
+  </label>
+  <fieldset>
+    <legend>Years</legend>
+    <div class="pair">
+      <label><span class="sr-only">From year</span><select id="f-y0" name="y0"></select></label>
+      <label><span class="sr-only">To year</span><select id="f-y1" name="y1"></select></label>
+    </div>
+  </fieldset>
+  <label>Part of day, by time filed
+    <select id="f-part" name="part"></select>
+  </label>
+  <label>Local area
+    <select id="f-area" name="area"></select>
+  </label>
+  <label>Map shows
+    <select id="f-measure" name="measure">
+      <option value="count">Number of requests</option>
+      <option value="resident">Requests per 1,000 residents a year</option>
+      <option value="other">Requests per 1,000 other requests</option>
+    </select>
+  </label>
+</form>
+<p id="status" class="status" role="status" aria-live="polite">Loading the data.</p>
+<p id="category-note" class="lede"></p>
+<div id="views"></div>
+</main>
+<div id="tip" role="presentation" hidden></div>
+<footer class="site">
+<p id="rule"></p>
+<p>Contains information licensed under the <a href="https://opendata.vancouver.ca/pages/licence/">Open Government Licence – Vancouver</a>. Adapted from Statistics Canada, Census Profile, 2021 Census of Population, and 2021 Census cartographic boundary files. This does not constitute an endorsement by Statistics Canada of this product.</p>
+<p>No cookies, no analytics, no requests to anyone but this site. Code MIT, by Adam Hultman. <a href="https://github.com/ACHultman/noise-baseline">Source, method and data dictionary</a>.</p>
+</footer>
+</body>
+</html>

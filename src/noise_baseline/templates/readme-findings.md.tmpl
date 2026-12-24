@@ -1,0 +1,11 @@
+**One finding.** Noise requests doubled between 2016 and 2019: {{ channel.noise_2016 | int }} to {{ channel.noise_2019 | int }}. Requests by phone and e-mail fell {{ channel.phone_email_change_2016_2019 | apct }} over the same years. The rise came through the web form and app, which first took noise reports in {{ channel.first_web_month | month }}, and {{ channel.night_share_of_rise | pct }} of it was filed between 22:00 and 07:00, when the phone line takes almost nothing. **The caveat:** I cannot tell new complainers from people who used to phone, and nothing here shows whether the city got louder. The data counts complaints.
+
+Others, each argued in the [report](REPORT.md):
+
+- The hour on a request is the hour it was filed. Before online reporting, {{ hours.night_share_early | pct1 }} of noise requests were opened at night. Since {{ hours.window.0 }}, {{ hours.night_share_late | pct }}.
+- In 2024 "construction noise" requests fell {{ relabel.construction_change | apct }} and general noise requests rose {{ relabel.general_change | apct }}. Online reports had stopped arriving under the construction type. Together they fell {{ relabel.noise_change | apct }}.
+- {{ areas.top_rate.area }} has the most noise requests per resident. It also files the most of everything else, and ranks {{ areas.top_rate.rank_per_other | ordinal }} of 22 when noise is measured against that.
+- Two things that are not noise, how much an area reports in general and how many of its homes are in apartment buildings, remove {{ models.explained_main | pct }} of the unexplained spread between areas in noise requests per resident.
+- Years with more demolition and new-building permits in an area do not have more noise requests there (rate ratio {{ models.within_permits.irr | f2 }} per doubling, 95% interval {{ models.within_permits.low | f2 }} to {{ models.within_permits.high | f2 }}).
+
+Data through {{ data_through }}.

@@ -1,0 +1,67 @@
+{
+ "dataset_id": "3-1-1-service-requests",
+ "fields": [
+  {
+   "name": "department",
+   "type": "text"
+  },
+  {
+   "name": "service_request_type",
+   "type": "text"
+  },
+  {
+   "name": "status",
+   "type": "text"
+  },
+  {
+   "name": "closure_reason",
+   "type": "text"
+  },
+  {
+   "name": "service_request_open_timestamp",
+   "type": "datetime"
+  },
+  {
+   "name": "service_request_close_date",
+   "type": "date"
+  },
+  {
+   "name": "last_modified_timestamp",
+   "type": "datetime"
+  },
+  {
+   "name": "address",
+   "type": "text"
+  },
+  {
+   "name": "local_area",
+   "type": "text"
+  },
+  {
+   "name": "channel",
+   "type": "text"
+  },
+  {
+   "name": "latitude",
+   "type": "double"
+  },
+  {
+   "name": "longitude",
+   "type": "double"
+  },
+  {
+   "name": "geom",
+   "type": "geo_point_2d"
+  }
+ ],
+ "metas": {
+  "default": {
+   "title": "3-1-1 service requests",
+   "license": "Open Government Licence - Vancouver",
+   "license_url": "https://opendata.vancouver.ca/pages/licence/",
+   "modified": "2026-12-24T15:06:53+00:00",
+   "data_processed": "2026-12-24T15:06:53+00:00",
+   "records_count": 21938
+  }
+ }
+}
