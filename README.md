@@ -1,5 +1,7 @@
 # noise-baseline
 
+[![CI](https://github.com/ACHultman/noise-baseline/actions/workflows/ci.yml/badge.svg)](https://github.com/ACHultman/noise-baseline/actions/workflows/ci.yml)
+
 What Vancouver's 3-1-1 data can and cannot say about noise. A pipeline that downloads the city's service requests, checks them and counts them; a written analysis of the result; and an explorer that runs in the browser.
 
 **The explorer: https://achultman.github.io/noise-baseline/** · [The report](REPORT.md) ([as a page](https://achultman.github.io/noise-baseline/report.html))
