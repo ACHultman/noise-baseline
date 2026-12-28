@@ -1,6 +1,6 @@
 # Noise complaints in Vancouver, 2011 to 2025
 
-What the city's 3-1-1 service requests can and cannot say about noise. Data through 2026-12-23. Every number below is computed by the pipeline from the city's open data and written into this page by `report.py`. None is typed by hand.
+What the city's 3-1-1 service requests can and cannot say about noise. Data through 2026-12-27. Every number below is computed by the pipeline from the city's open data and written into this page by `report.py`. None is typed by hand.
 
 This is not a City of Vancouver publication. Contains information licensed under the Open Government Licence – Vancouver. Adapted from Statistics Canada, Census Profile, 2021 Census of Population, and 2021 Census cartographic boundary files. This does not constitute an endorsement by Statistics Canada of this product.
 
@@ -14,9 +14,9 @@ A complaint records that someone complained. It does not record a sound. The res
 
 ## 1. The data
 
-The city publishes every 3-1-1 service request since 2009 as open data: 3,440,223 rows on the day I fetched it, under 315 request types. Each row has a type, a department, a timestamp to the second, a status, a channel and, for most types, a local area.
+The city publishes every 3-1-1 service request since 2009 as open data: 3,441,434 rows on the day I fetched it, under 315 request types. Each row has a type, a department, a timestamp to the second, a status, a channel and, for most types, a local area.
 
-Two types are about noise. "Noise on Private Property Case" starts in July 2010. "Private Property Construction Noise Case" starts in October 2016. Together they hold 69,731 requests. For both, the city withholds the address and coordinates and publishes only the local area, one of 22. I did not download the address columns for any type.
+Two types are about noise. "Noise on Private Property Case" starts in July 2010. "Private Property Construction Noise Case" starts in October 2016. Together they hold 69,757 requests. For both, the city withholds the address and coordinates and publishes only the local area, one of 22. I did not download the address columns for any type.
 
 What is not here matters as much. There is no type for traffic, aircraft, sirens or anything else in the street. Animal complaints are one type that covers barking, bites and dogs off leash without saying which. Noise that people report to the police does not pass through 3-1-1. Nothing records what the sound was, how loud, or for how long. Nothing records the outcome beyond a closure reason, and 77% of noise requests are closed as "Assigned to inspector", which says where the request went and not what was found.
 
@@ -41,7 +41,7 @@ What is not here matters as much. There is no type for traffic, aircraft, sirens
 | 2023 | 4,651 | 1,956 | 6,607 | 1,334 | 5,260 | 30% | 267,128 |
 | 2024 | 5,143 | 876 | 6,019 | 1,242 | 4,764 | 28% | 271,017 |
 | 2025 | 5,302 | 554 | 5,856 | 1,001 | 4,849 | 27% | 272,565 |
-| 2026 (to 2026-12-23) | 5,029 | 641 | 5,670 | 1,071 | 4,594 | 29% | 262,583 |
+| 2026 (to 2026-12-27) | 5,051 | 645 | 5,696 | 1,073 | 4,618 | 29% | 263,794 |
 
 Noise requests went from 1,293 in 2011 to 5,856 in 2025, 4.5 times as many. All requests grew 2.8 times over the same years. The peak was 6,631 in 2020.
 
@@ -220,15 +220,15 @@ After both adjustments the West End still has 1.47 times the requests the model 
 
 | Covariate | Rate ratio | 95% interval |
 | --- | --- | --- |
-| Other requests per resident, per doubling | 1.58 | 1.25 to 1.99 |
-| Share of dwellings in apartment buildings, per 10 points | 1.04 | 0.97 to 1.13 |
-| Share of households renting, per 10 points | 1.03 | 0.92 to 1.15 |
+| Other requests per resident, per doubling | 1.58 | 1.25 to 1.98 |
+| Share of dwellings in apartment buildings, per 10 points | 1.05 | 0.97 to 1.13 |
+| Share of households renting, per 10 points | 1.03 | 0.92 to 1.16 |
 | Restaurants, bars and venues per resident, per doubling | 1.04 | 0.88 to 1.22 |
 | New-building and demolition permits per dwelling, per doubling | 0.93 | 0.86 to 1.01 |
 
 Only the general-reporting term keeps an interval that excludes 1. Across 22 areas the share of apartments moves together with the share of renters (correlation 0.87), with venues per resident (0.81) and against heavy permits per dwelling (-0.91). Dense areas rent, have the bars and are not where houses get torn down. The data cannot say which of these goes with noise complaints, and anyone who reports "venues predict complaints" or "renters complain more" from area-level data like this has picked one name for a bundle.
 
-**Construction permits, within areas.** A fairer test of a proxy holds the area fixed: in years when an area has more new-building and demolition permits, does it have more noise requests? With area and year intercepts (Poisson, clustered errors), a doubling of those permits goes with a rate ratio of 1.00 (0.93 to 1.08). For the construction noise type alone, 2018 to 2023 while that type was stable, it is 1.03 (0.91 to 1.17). No association that I can detect. That is weak evidence of absence: a permit's issue year is not the year of the digging, a count of permits ignores their size, and a local area is far bigger than the reach of a jackhammer.
+**Construction permits, within areas.** A fairer test of a proxy holds the area fixed: in years when an area has more new-building and demolition permits, does it have more noise requests? With area and year intercepts (Poisson, clustered errors), a doubling of those permits goes with a rate ratio of 0.99 (0.94 to 1.05). For the construction noise type alone, 2018 to 2023 while that type was stable, it is 1.07 (0.98 to 1.17). No association that I can detect. That is weak evidence of absence: a permit's issue year is not the year of the digging, a count of permits ignores their size, and a local area is far bigger than the reach of a jackhammer.
 
 **Robustness of the two-covariate model.**
 
@@ -273,7 +273,7 @@ These explain more of the "trends" than anything in the city does.
 
 Other things I checked:
 
-- **Missing area.** 2,627 noise requests have no local area. In 2025 it is 1.3%. Across all request types 15% have none, mostly types that are not about a place.
+- **Missing area.** 2,628 noise requests have no local area. In 2025 it is 1.3%. Across all request types 15% have none, mostly types that are not about a place.
 - **Duplicates.** 27 rows are identical to another row in every column I downloaded, 13 of them noise. Without an identifier I cannot tell a duplicate from two requests in the same second. I kept them.
 - **Repeat requests.** Several requests about one source are several rows. There is no way to group them, and there should not be.
 - **Retired types.** 48 types are marked "ZZ OLD" by the city.

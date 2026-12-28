@@ -17,9 +17,9 @@ Others, each argued in the [report](REPORT.md):
 - In 2024 "construction noise" requests fell 55% and general noise requests rose 11%. Online reports had stopped arriving under the construction type. Together they fell 9%.
 - Strathcona has the most noise requests per resident. It also files the most of everything else, and ranks 8th of 22 when noise is measured against that.
 - Two things that are not noise, how much an area reports in general and how many of its homes are in apartment buildings, remove 76% of the unexplained spread between areas in noise requests per resident.
-- Years with more demolition and new-building permits in an area do not have more noise requests there (rate ratio 1.00 per doubling, 95% interval 0.93 to 1.08).
+- Years with more demolition and new-building permits in an area do not have more noise requests there (rate ratio 0.99 per doubling, 95% interval 0.94 to 1.05).
 
-Data through 2026-12-23.
+Data through 2026-12-27.
 <!-- findings:end -->
 
 ## Why

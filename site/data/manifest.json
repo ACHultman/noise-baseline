@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-24T22:02:44Z",
- "data_through": "2026-12-23",
+ "generated_at": "2026-12-28T23:58:40Z",
+ "data_through": "2026-12-27",
  "last_complete_year": 2025,
  "min_cell": 10,
  "attribution": [
@@ -8,10 +8,10 @@
   "Adapted from Statistics Canada, Census Profile, 2021 Census of Population, and 2021 Census cartographic boundary files. This does not constitute an endorsement by Statistics Canada of this product."
  ],
  "requests": {
-  "rows": 3440223,
+  "rows": 3441434,
   "first_opened": "2009-02-16 15:18:54",
-  "last_opened": "2026-12-23 21:59:58",
-  "data_through": "2026-12-23",
+  "last_opened": "2026-12-27 21:57:42",
+  "data_through": "2026-12-27",
   "last_complete_year": 2025,
   "identical_rows": 27,
   "distinct_types": 315
@@ -23,7 +23,7 @@
   "geom"
  ],
  "permits": {
-  "rows_counted": 52708,
+  "rows_counted": 52764,
   "without_local_area": 406,
   "first_year": 2017,
   "last_year": 2026
@@ -204,9 +204,9 @@
    "description": "Requests by category, local area and year.",
    "rows": 2643,
    "rows_withheld": 118,
-   "bytes": 9032,
-   "sha256": "8453d2512b700a153d71fc44d1baf7b0d480b3b5a4943c13553397106965878d",
-   "rows_sha256": "9f75d26a42edeae34cecc80aa761679fd373ec4c449f3aa5c1a1f6e18277055c",
+   "bytes": 9009,
+   "sha256": "0f4f1808f458eff7bf6f174ca4a54fc2366c0c4ef705f58964bb65cd331dccfa",
+   "rows_sha256": "db31e54425f1f957127d781bde6c4879eecdbf0cb32b63dd87d0740e838d8dc9",
    "columns": [
     {
      "name": "category",
@@ -241,9 +241,9 @@
    "description": "Requests by category, local area, year and part of the day.",
    "rows": 9344,
    "rows_withheld": 3491,
-   "bytes": 22957,
-   "sha256": "fea440d5f68a70d20e70cf96f7b9ff4d07d0e500d501be49af73823a5f56938d",
-   "rows_sha256": "2f8b9eeeea141a0228c34b6bc3158360a161d5e2dd84b626ed0bf5a4c04f51ba",
+   "bytes": 22829,
+   "sha256": "0c6aa432d6588b55263357697107ff1df46bd54e75b552b78392909a819a09c9",
+   "rows_sha256": "79faf178312116066470cf5209e84733aaef7c24facc1b9bd28a5f5929a51eac",
    "columns": [
     {
      "name": "category",
@@ -283,9 +283,9 @@
    "description": "City-wide requests by category, year and channel.",
    "rows": 456,
    "rows_withheld": 77,
-   "bytes": 3081,
-   "sha256": "84e72ee66d28b2889154ce4f9f8abfffa8e60dd59c8743352a3206f56881d7c7",
-   "rows_sha256": "46257b0b33a2ccefb345e61df435bb8c8b51da07bc19f3154de446277dcd9a85",
+   "bytes": 3077,
+   "sha256": "4c033cd7dd0be7d378fc28d60844e9cf23c66a617a1707d9f0f493e8e4e85e8c",
+   "rows_sha256": "bd0f77f00f4f42eab19ef27433f319820edc7c0775ad717e3da50698ac152733",
    "columns": [
     {
      "name": "category",
@@ -320,9 +320,9 @@
    "description": "City-wide requests by category, year and month.",
    "rows": 1349,
    "rows_withheld": 8,
-   "bytes": 5354,
-   "sha256": "49c3d0be7cd131e179510093bb7b3fb016f7a295f5e189dcd2bbac28b5cd4dc8",
-   "rows_sha256": "a2be9c90823453aa74e2d1a9db097221bb18731d6bfdbe969058d62cc6fff5af",
+   "bytes": 5296,
+   "sha256": "73624590abb162794b1ee2ea5f7238f4a7f737744885fda05b93784cf30fff3a",
+   "rows_sha256": "22381102efd4cbfcac9896a9b694610e11e0d0b0858a7f81a7eb229493f76b27",
    "columns": [
     {
      "name": "category",
@@ -357,9 +357,9 @@
    "description": "City-wide requests by category, month and channel.",
    "rows": 4365,
    "rows_withheld": 1159,
-   "bytes": 12956,
-   "sha256": "53b7cb7b900d3f3285e7fbd34dd5296790264c31b322024108559ba248fdd63f",
-   "rows_sha256": "3bfee1caf558c05ba076aafa15c2695ecdf1f70d01dd0e38775ad9ca9635207b",
+   "bytes": 12911,
+   "sha256": "2a988883cf92dcc9ab33d331bf524e663f898da20ee7129c1dd39ec8adcb5036",
+   "rows_sha256": "c0a96024dc3962bcf0fd19687f714f812f8c3d6147baaf9897362cf1c6246ac4",
    "columns": [
     {
      "name": "category",
@@ -398,10 +398,10 @@
    "file": "city_year_hour.parquet",
    "description": "City-wide requests by category, year, hour of day and channel.",
    "rows": 6723,
-   "rows_withheld": 2250,
-   "bytes": 20392,
-   "sha256": "31e39dbb6ebb7f8dc3e5d0eaf61e50acbf785210b22b272c2a7c1767e067cd83",
-   "rows_sha256": "1409d2c9f39184c6d401076624e0353a609b21e2380be953529657af6e2db27d",
+   "rows_withheld": 2248,
+   "bytes": 20368,
+   "sha256": "d560b42c7840921f35a761c90bfc98d621acbe5770449255e09b31ae2c19c12c",
+   "rows_sha256": "c60a289e8d7e5aa0587eca0e22343ab606aca55ad993a5333d8303da6a93bc00",
    "columns": [
     {
      "name": "category",
@@ -440,10 +440,10 @@
    "file": "city_year_dow.parquet",
    "description": "City-wide requests by category, year, day of week and part of the day.",
    "rows": 2983,
-   "rows_withheld": 281,
-   "bytes": 9910,
-   "sha256": "f1e2177b2bf3db02a7960505e3719160673a99fbe67767408a7f61887af585fa",
-   "rows_sha256": "2e5c48cae60dfcede601788c5f3ed2ee2217a6509379a2e492b9b3b8a666abf6",
+   "rows_withheld": 280,
+   "bytes": 9892,
+   "sha256": "30bd7810985929430bc666f710d268c10dcb9628ba1f1636796ed1a7177c1332",
+   "rows_sha256": "b27fe0195689f4792761f0e13dcf5d195a72b515eaa3526215877210357e1cad",
    "columns": [
     {
      "name": "category",
@@ -483,9 +483,9 @@
    "description": "Requests by category, local area and hour of day, pooled over two eras.",
    "rows": 6280,
    "rows_withheld": 1613,
-   "bytes": 18044,
-   "sha256": "8ab733b8376cfdeec1a3c39424f0737df18dcdae74cced625c52956826efd3b0",
-   "rows_sha256": "272415f26b2ee5e2488e65e9275109122189bfb0f9ba7926061eed6c8dcb2e2f",
+   "bytes": 18118,
+   "sha256": "9afd72c411f0faa959a93835828026f922b2b1857031e43ce83e7ee02800f55d",
+   "rows_sha256": "d135860bcac5cdae7526893c391d6ea509eb9cf0a871161d6c7d24bd6b9c491d",
    "columns": [
     {
      "name": "category",
@@ -525,9 +525,9 @@
    "description": "City-wide requests by the city's own service request type and year.",
    "rows": 2983,
    "rows_withheld": 207,
-   "bytes": 18853,
-   "sha256": "6df49a3f0275bdcd118dcdbaee8b97a5ba4e9ca9d3743c2e2710f6aa8151a2ef",
-   "rows_sha256": "ed60d450fba925d78c3cc6bf2d96aa23ea85a924ed291eb9475e96dcead96379",
+   "bytes": 18847,
+   "sha256": "b424a5739cc50244e7f3a86f51881bfaf8fe9cf19749364ce8895f8ba974f380",
+   "rows_sha256": "20b5e57a65542468586c391899672a0edd219e30b02bb57dfbbcca87d4ddcf8f",
    "columns": [
     {
      "name": "type",
@@ -562,9 +562,9 @@
    "description": "City-wide requests under each of the two noise types, by month and channel.",
    "rows": 1021,
    "rows_withheld": 262,
-   "bytes": 4502,
-   "sha256": "13371fc96dbda007838d2336572cec494b40646e72dcad37cbd137c33c73f54b",
-   "rows_sha256": "6650f6d0031c5826cc2e118170ef174aa78831c13718a44bdb81a38b39a3f4b3",
+   "bytes": 4439,
+   "sha256": "aadcaa2f45fc545a1a257bc008dccb8ff6703903a3ffd4f49c13fb8f21d11e6c",
+   "rows_sha256": "c820337e2918907e99bb83a4a05d31f3ce1084a6c237124a3cb00ce1a6c71530",
    "columns": [
     {
      "name": "type",
@@ -604,8 +604,8 @@
    "description": "One row per local area: 2021 census figures built from dissemination areas, and counts of licensed premises.",
    "rows": 22,
    "rows_withheld": 19,
-   "bytes": 3267,
-   "sha256": "233e7590325d77bcfdd58efcb681392325a7a6c1cdcfb86f7aaee4818b5daee2",
+   "bytes": 3268,
+   "sha256": "d94f2b9823d3022536e2b5bb14576dbe80ed3f530c5ecc5fc3d20f9966db1d0a",
    "rows_sha256": "dab0ae80f7cd33c659a9ee86890d3dff58897cbd6b2268fd076ccd04966cade7",
    "columns": [
     {
@@ -675,10 +675,10 @@
    "file": "area_year_permits.parquet",
    "description": "Building permits issued, by local area and year.",
    "rows": 220,
-   "rows_withheld": 20,
-   "bytes": 2643,
-   "sha256": "e135b5008fc7f61f1fc57ccff97659f5c0609c448e0661d3250390c28867b03a",
-   "rows_sha256": "ead208911508a8f18adc44b3246833cbe0f6873ea6b31defc0bd936c5021e120",
+   "rows_withheld": 18,
+   "bytes": 2585,
+   "sha256": "e2acb0c161e1509bc4cb624f00b31c0a7421edd952c0439e827ac3344e8c68aa",
+   "rows_sha256": "aa160cb3b8648c3a1f7e57aab7ca90b790e5ba70dfc1e8ef40f62fccdc5d25ff",
    "columns": [
     {
      "name": "area",
@@ -712,12 +712,12 @@
    "url": "https://opendata.vancouver.ca/api/explore/v2.1/catalog/datasets/3-1-1-service-requests/exports/parquet?select=department%2Cservice_request_type%2Cstatus%2Cclosure_reason%2Cservice_request_open_timestamp%2Cservice_request_close_date%2Clast_modified_timestamp%2Clocal_area%2Cchannel",
    "licence": "Open Government Licence - Vancouver",
    "licence_url": "https://opendata.vancouver.ca/pages/licence/",
-   "retrieved_at": "2026-12-24T21:42:08Z",
-   "portal_modified": "2026-12-24T15:06:53+00:00",
-   "portal_rows": 1357132,
-   "rows_downloaded": 1357132,
-   "bytes": 25998233,
-   "sha256": "9b44e2f0c20107553b7d0f68d6fafa62228d2cebc1048a32bc65602e78eee5b3",
+   "retrieved_at": "2026-12-28T23:54:42Z",
+   "portal_modified": "2026-12-28T15:11:29+00:00",
+   "portal_rows": 1358343,
+   "rows_downloaded": 1358343,
+   "bytes": 25985800,
+   "sha256": "2fad49f636d42340f110979145ddfb35d7af1fb4269bef4d332b5b62d7df3735",
    "fields_taken": [
     "channel",
     "closure_reason",
@@ -745,7 +745,7 @@
    "url": "https://opendata.vancouver.ca/api/explore/v2.1/catalog/datasets/3-1-1-service-requests-2009-2021/exports/parquet?select=department%2Cservice_request_type%2Cstatus%2Cclosure_reason%2Cservice_request_open_timestamp%2Cservice_request_close_date%2Clast_modified_timestamp%2Clocal_area%2Cchannel",
    "licence": "Open Government Licence - Vancouver",
    "licence_url": "https://opendata.vancouver.ca/pages/licence/",
-   "retrieved_at": "2026-12-24T21:45:46Z",
+   "retrieved_at": "2026-12-28T23:58:25Z",
    "portal_modified": "2024-04-24T20:08:41+00:00",
    "portal_rows": 2083091,
    "rows_downloaded": 2083091,
@@ -778,7 +778,7 @@
    "url": "https://opendata.vancouver.ca/api/explore/v2.1/catalog/datasets/local-area-boundary/exports/geojson?select=name%2Cgeom",
    "licence": "Open Government Licence - Vancouver",
    "licence_url": "https://opendata.vancouver.ca/pages/licence/",
-   "retrieved_at": "2026-12-24T21:45:49Z",
+   "retrieved_at": "2026-12-28T23:58:30Z",
    "portal_modified": "2023-06-24T12:22:11+00:00",
    "portal_rows": 22,
    "rows_downloaded": null,
@@ -801,12 +801,12 @@
    "url": "https://opendata.vancouver.ca/api/explore/v2.1/catalog/datasets/issued-building-permits/exports/csv?select=issueyear%2Cgeolocalarea%2Ctypeofwork%2Ccount%28%2A%29+as+n&group_by=issueyear%2Cgeolocalarea%2Ctypeofwork&delimiter=%2C",
    "licence": "Open Government Licence - Vancouver",
    "licence_url": "https://opendata.vancouver.ca/pages/licence/",
-   "retrieved_at": "2026-12-24T21:45:54Z",
-   "portal_modified": "2026-12-24T14:51:01+00:00",
-   "portal_rows": 53114,
+   "retrieved_at": "2026-12-28T23:58:33Z",
+   "portal_modified": "2026-12-28T14:52:00+00:00",
+   "portal_rows": 53170,
    "rows_downloaded": null,
-   "bytes": 48869,
-   "sha256": "e6f8a710a0fc2604a926b1e27b1599f37ab17a5c9b0ca41f9d5f37e3bb61a325",
+   "bytes": 48841,
+   "sha256": "7a364a5f81b5741de4053147abb153dbe16cc60c4d609aa24dfad41754f7c716",
    "fields_taken": [
     "geolocalarea",
     "issueyear",
@@ -841,12 +841,12 @@
    "url": "https://opendata.vancouver.ca/api/explore/v2.1/catalog/datasets/business-licences/exports/csv?select=folderyear%2Clocalarea%2Cbusinesstype%2Cstatus%2Ccount%28%2A%29+as+n&group_by=folderyear%2Clocalarea%2Cbusinesstype%2Cstatus&delimiter=%2C",
    "licence": "Open Government Licence - Vancouver",
    "licence_url": "https://opendata.vancouver.ca/pages/licence/",
-   "retrieved_at": "2026-12-24T21:45:57Z",
-   "portal_modified": "2026-12-24T14:49:04+00:00",
-   "portal_rows": 208366,
+   "retrieved_at": "2026-12-28T23:58:36Z",
+   "portal_modified": "2026-12-28T14:49:15+00:00",
+   "portal_rows": 208379,
    "rows_downloaded": null,
-   "bytes": 633339,
-   "sha256": "7edcd1a1662943c3831cd083a9b832aeafcc297590f2921c15b6515106699c47",
+   "bytes": 633375,
+   "sha256": "5be40b256d310b730606aa3bebe55eada3f5a0009ca3cfe4f7466809ee1c6370",
    "fields_taken": [
     "businesstype",
     "folderyear",

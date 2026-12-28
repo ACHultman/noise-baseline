@@ -1,5 +1,5 @@
 {
- "data_through": "2026-12-23",
+ "data_through": "2026-12-27",
  "first_full_year": 2011,
  "last_complete_year": 2025,
  "min_cell": 10,
@@ -306,23 +306,23 @@
   },
   {
    "year": 2026,
-   "general": 5029,
-   "construction": 641,
-   "noise": 5670,
-   "noise_phone_email": 1071,
-   "noise_online": 4594,
-   "noise_night": 1618,
-   "noise_no_area": 92,
-   "all_requests": 262583,
-   "all_online": 179591,
-   "all_no_area": 50698,
+   "general": 5051,
+   "construction": 645,
+   "noise": 5696,
+   "noise_phone_email": 1073,
+   "noise_online": 4618,
+   "noise_night": 1625,
+   "noise_no_area": 93,
+   "all_requests": 263794,
+   "all_online": 180535,
+   "all_no_area": 50867,
    "complete": false,
    "noise_per_1000_requests": 21.59,
-   "noise_online_share": 0.8102,
-   "noise_night_share": 0.2854,
-   "noise_no_area_share": 0.0162,
-   "all_online_share": 0.6839,
-   "all_no_area_share": 0.1931
+   "noise_online_share": 0.8107,
+   "noise_night_share": 0.2853,
+   "noise_no_area_share": 0.0163,
+   "all_online_share": 0.6844,
+   "all_no_area_share": 0.1928
   }
  ],
  "headline": {
@@ -878,7 +878,7 @@
   "alpha_null": 0.1887,
   "alpha_proxy": 0.1562,
   "alpha_main": 0.0459,
-  "alpha_full": 0.0396,
+  "alpha_full": 0.0397,
   "explained_proxy": 0.172,
   "explained_main": 0.757,
   "explained_full": 0.79,
@@ -886,7 +886,7 @@
    "null": 2089.8,
    "proxy": 2057.3,
    "main": 1854.9,
-   "full": 1838.4
+   "full": 1838.8
   },
   "proxy_only": {
    "term": "log_other_rate",
@@ -918,42 +918,42 @@
    {
     "term": "log_other_rate",
     "label": "Other requests per resident, per doubling",
-    "irr": 1.581,
-    "low": 1.255,
-    "high": 1.991,
+    "irr": 1.577,
+    "low": 1.254,
+    "high": 1.984,
     "p": 0.0001
    },
    {
     "term": "apartment_10",
     "label": "Share of dwellings in apartment buildings, per 10 points",
-    "irr": 1.045,
+    "irr": 1.046,
     "low": 0.971,
     "high": 1.126,
-    "p": 0.241
+    "p": 0.2359
    },
    {
     "term": "renter_10",
     "label": "Share of households renting, per 10 points",
     "irr": 1.029,
-    "low": 0.917,
-    "high": 1.154,
-    "p": 0.6284
+    "low": 0.918,
+    "high": 1.155,
+    "p": 0.6205
    },
    {
     "term": "log_hospitality_rate",
     "label": "Restaurants, bars and venues per resident, per doubling",
-    "irr": 1.038,
-    "low": 0.881,
-    "high": 1.223,
-    "p": 0.6537
+    "irr": 1.039,
+    "low": 0.882,
+    "high": 1.224,
+    "p": 0.643
    },
    {
     "term": "log_heavy_permit_rate",
     "label": "New-building and demolition permits per dwelling, per doubling",
-    "irr": 0.93,
-    "low": 0.858,
+    "irr": 0.931,
+    "low": 0.86,
     "high": 1.009,
-    "p": 0.0794
+    "p": 0.0806
    }
   ],
   "full_significant_terms": [
@@ -1181,15 +1181,15 @@
    "permutations": 9999
   },
   "within_permits": {
-   "irr": 1.0,
-   "low": 0.929,
-   "high": 1.076,
-   "p": 0.9949
+   "irr": 0.995,
+   "low": 0.938,
+   "high": 1.054,
+   "p": 0.8551
   },
   "within_other": {
-   "irr": 1.579,
-   "low": 1.299,
-   "high": 1.919,
+   "irr": 1.581,
+   "low": 1.317,
+   "high": 1.898,
    "p": 0.0
   },
   "construction_window": [
@@ -1198,27 +1198,27 @@
   ],
   "construction_requests": 8949,
   "within_permits_construction": {
-   "irr": 1.031,
-   "low": 0.912,
-   "high": 1.165,
-   "p": 0.6232
+   "irr": 1.073,
+   "low": 0.984,
+   "high": 1.17,
+   "p": 0.1093
   },
   "across_permits_construction": {
    "irr": 0.911,
-   "low": 0.865,
-   "high": 0.959,
-   "p": 0.0004
+   "low": 0.864,
+   "high": 0.961,
+   "p": 0.0006
   }
  },
  "quality": {
-  "rows": 3440223,
+  "rows": 3441434,
   "distinct_types": 315,
   "identical_rows": 27,
-  "noise_rows": 69731,
+  "noise_rows": 69757,
   "noise_first_month": "2010-07",
   "noise_identical_rows": 13,
-  "noise_assigned_to_inspector_share": 0.7737,
-  "noise_without_area": 2627,
+  "noise_assigned_to_inspector_share": 0.7736,
+  "noise_without_area": 2628,
   "noise_no_area_worst_year": 2021,
   "noise_no_area_worst_share": 0.1135,
   "noise_no_area_latest_share": 0.0126,
